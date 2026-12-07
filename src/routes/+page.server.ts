@@ -1,5 +1,8 @@
 import type { PageServerLoad } from './$types.js';
 import { loadContentGraph } from '$lib/content/loader.js';
+import { CHAPTERS, chapterProgress } from '$lib/audit/chapters.js';
+import { scoreAssessment } from '$lib/engine/scoring.js';
+import { createDefaultProfile } from '$lib/engine/store.js';
 import home from '#spectra-wiki/page/home';
 import { items } from '$lib/wiki/page.js';
 
@@ -16,5 +19,8 @@ export const load: PageServerLoad = () => {
     if (!item) throw new Error(`wiki/pages/home.md: card "${card.title}" names a step that is not in the corpus`);
     return { id: item.id, title: item.title, why: opening(item.threat_narrative), what: opening(item.description) };
   });
-  return { cards };
+  const fresh = scoreAssessment(graph, createDefaultProfile());
+  const progress = CHAPTERS.map(c => chapterProgress(c, fresh)).filter(c => c.total > 0)
+    .map(c => ({ id: c.chapter.id, name: c.chapter.name, done: 0, total: c.total }));
+  return { cards, progress };
 };
