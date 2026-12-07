@@ -2,7 +2,6 @@ User-agent: *
 Content-Signal: search=yes,ai-input=yes,ai-train=no
 Allow: /
 
-# Training crawlers — blocked
 
 User-agent: ClaudeBot
 Disallow: /
@@ -24,3 +23,5 @@ Disallow: /
 
 User-agent: meta-externalagent
 Disallow: /
+
+Sitemap: https://spectra.fpszero.com/sitemap.xml
