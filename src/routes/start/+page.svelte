@@ -90,8 +90,8 @@
 
 <div class="two max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-16" data-ready={ready ? 'true' : null}>
   <div>
-    <h1 class="text-3xl font-bold text-white mb-3">{text(start, 'heading')}</h1>
-    <p class="text-lg text-body max-w-[40ch]">{text(start, 'lead')}</p>
+    <h1 class="text-3xl font-bold text-white mb-3" data-iris="heading">{text(start, 'heading')}</h1>
+    <p class="text-lg text-body max-w-[40ch]" data-iris="lead">{text(start, 'lead')}</p>
   </div>
 
   <div class="panel p-6 sm:p-7">
@@ -100,9 +100,9 @@
       <div class="grid gap-1.5 mb-5" style="grid-template-columns: repeat({steps.length}, 1fr)" aria-hidden="true">
         {#each steps as _, i}<span class="h-1.5 rounded-full {i < at ? 'bg-teal' : 'bg-viz-off'}"></span>{/each}
       </div>
-      <p class="text-sm text-dim">{fill(start, 'position', { n: at + 1, total: steps.length })}</p>
-      <h2 class="mt-2 text-lg font-semibold text-bright min-h-[4.2em]" data-sentence data-question={s.id}>{s.question}</h2>
-      <div class="mt-6 grid grid-cols-3 gap-3">
+      <p class="text-sm text-dim" data-iris="position">{fill(start, 'position', { n: at + 1, total: steps.length })}</p>
+      <h2 class="mt-2 text-lg font-semibold text-bright min-h-[4.2em]" data-sentence data-question={s.id} data-iris="question">{s.question}</h2>
+      <div class="mt-6 grid grid-cols-3 gap-3" data-iris="answers">
         <button type="button" class="btn-ghost px-3" on:click={() => answer('yes')}>{text(start, 'yes')}</button>
         <button type="button" class="btn-ghost px-3" on:click={() => answer('no')}>{text(start, 'no')}</button>
         <button type="button" class="btn-ghost px-3" on:click={() => answer('unsure')}>{text(start, 'unsure')}</button>
@@ -158,5 +158,5 @@
 
 <style>
   .two { display: grid; gap: 2rem; align-items: start; }
-  @media (min-width: 900px) { .two { grid-template-columns: 1fr 1fr; gap: 2.5rem; } }
+  @media (min-width: 900px) { .two { grid-template-columns: 4fr 5fr; gap: 2.5rem; } }
 </style>
