@@ -60,7 +60,7 @@ verified_by:
   - org:eff.org
 sources:
   - url: https://www.techsafety.org/resources-survivors
-    title: Technology Safety Resources for Survivors — NNEDV TechSafety
+    title: 'Technology Safety Resources for Survivors: NNEDV TechSafety'
     type: primary
     accessed: '2026-03-06'
   - url: https://support.apple.com/guide/personal-safety/safety-check-iphone-ios-16-ips2aad835e1/web
@@ -101,31 +101,30 @@ changelog:
 ---
 
 ## Why
-Your location can reach someone else through a shared account, a family locator app, or sharing you agreed to once and never turned off. That sharing keeps running after trust between you ends, until someone turns it off. You cannot control who can find you until you know what is sharing it.
+Your location can reach someone else through a shared account, a family locator app, or sharing you agreed to once and never turned off. That sharing keeps running after you stop trusting someone, until it is turned off.
 ## What
-Go through every app and account that can report where you are, and switch off the sharing you did not intend. Chat apps, social apps, photo apps and the account your phone signs in with can all share a location, sometimes all the time. Between people who trust each other this is useful. When that trust ends, the sharing does not end with it.
+Go through every app and account that can share where you are, and switch off any sharing you didn't intend, after you have talked to someone you trust. Chat, social and photo apps, and the account your phone signs in with, can all share a location, sometimes all the time.
 ## How
 ### all
 Before you start
-If you may be in danger, talk to someone you trust before you change anything, because the person you are worried about may notice when sharing stops.
+If you think you might be in danger, talk to someone you trust before you change anything, because the person you are worried about may notice when sharing stops.
 
 Do this
-Check the five places that share your location, in your phone settings and your accounts, and switch off anything you did not choose.
+Start with the people you share your location with, then the apps that can see it. Turn off anything you did not choose.
 
-Five places to check
-- People you share with. iPhone: Safety Check lists everyone who can see your location. Search Settings for Safety Check, and look before you change anything. Google: open your Google Account. Location Sharing is under People & sharing, and it covers Maps, Messages and Find Hub.
-- Apps with location permission. Set games and shopping apps to Never, and the rest to While using the app. iPhone: search Settings for Location Services. Android: search Settings for App location permissions.
-- Location history, which is separate from sharing. A maps app can keep a record of the places you have been, often called Timeline or location history. On Android, search the Google Maps settings for Timeline; on iPhone, search Settings for Significant Locations. Turn it off and delete it there. Deleting it also deletes your own record of where you have been.
-- Photos you send. A photo can carry the place it was taken, and the person you send it to may be able to read it. To stop that, set your camera app's location permission to Never.
-- Devices signed in to your account. Safety Check on iPhone, or Your devices in your Google Account's security settings, shows every one. Remove anything you do not recognise or no longer use.
+People and apps
+- Start with the people you share with. On iPhone, open Safety Check, then Manage Sharing & Access. On Google, open your Google Account. Location Sharing is under People & sharing.
+- Next, check which apps can see your location. iPhone: search Settings for Location Services, then set apps that do not need location to Never and the few that do to While using the app. Android: open App location permissions, then set apps that do not need location to Don't allow and the few that do to Allow only while using the app.
 
-The one people miss
-A shared account shares your location with no app installed at all.
-If someone else knows your account password, none of the settings above will stop them.
-If it is safe to, change that password and turn on two-factor authentication.
+History and photos
+- A maps app can keep a record of places you have been. Search its settings for Timeline, or iPhone Settings for Significant Locations. If you might go to the police, note down the record first, because turning off and deleting Timeline removes your own copy too.
+- A photo can carry the place it was taken. Set your camera app's location access to Never. For photos you already have, remove the location before you share them.
+
+Your account password can share your location
+An account someone else can sign in to shares your location with no app at all. If someone knows your account password, none of the settings above stop them. To see which devices are signed in, open Your devices in your Google Account. When it is safe, sign out the devices you do not recognize, then change the password and turn on two-factor authentication. They may notice. A family plan with your phone company can share where you are too.
 ## By situation
 ### known_person_risk
 Before you switch this off
-Turning off location sharing is visible to whoever was receiving it, and for some readers that is the dangerous part rather than a side effect.
+The person who was receiving your location can see when you turn sharing off, and for some people that is the dangerous part.
 If the person who may react is someone close to you, make a safety plan before you change anything. A domestic abuse service will help you decide the order.
 The Coalition Against Stalkerware lists services that can help: stopstalkerware.org/resources/
