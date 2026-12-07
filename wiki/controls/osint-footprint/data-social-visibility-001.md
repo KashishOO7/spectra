@@ -76,7 +76,7 @@ verified_by:
   - org:eff.org
 sources:
   - url: https://ssd.eff.org/module/protecting-yourself-social-networks
-    title: Protecting Yourself on Social Networks — EFF SSD
+    title: 'Protecting Yourself on Social Networks: EFF SSD'
     type: primary
     accessed: '2026-08-26'
 emotional_register: null
@@ -102,23 +102,27 @@ lookups:
 ---
 
 ## Why
-Anything on a public profile can be seen by anyone, including someone trying to find you or to pretend to be you. Say your profile is public: a stranger can read your friend list for names to pretend to be, and your photos and workplace for where to find you. Your photos, your friend list and where you say you work or live can each tell a stranger where you are or who to contact.
+Anyone can see a public profile, including someone trying to find you or pretend to be you. A known scam is to use names from your friend list to make a fake account in a friend's name. Your photos can show where you were. Addresses, street signs or reflections in a photo can reveal where it was taken.
 ## What
-On a public profile, anyone can see your photos, your friends and where you say you work. So change the settings on each social media account so your posts, photos and friend list are seen only by people you approve, and so strangers cannot find you by your phone number or email address. Many apps have a privacy check-up that goes through these settings one by one.
+Set each social media account so your posts, photos and friend list are seen only by people you approve, and so strangers can't find you by your phone number or email address. Many apps have a privacy check-up that goes through these settings one by one.
 ## How
 ### all
 Do this
 Set your social accounts so only people you approve can see you.
 
 What to change
-Who can see you: your profile, your follower list, your posts and stories. Set each to approved contacts, not public.
-Who can find you: turn off being found by phone number or email, and turn off search engine listing.
-Who can contact you: limit messages and comments to people you follow.
-Where you are: turn off adding your location to posts.
-Then turn off the app's access to your contacts in your phone's settings, so it stops uploading your address book.
+- Who can see your profile, friend or follower list, posts and stories. Set each to people you approve.
+- Who can find you: turn off being found by phone number, email or search engines, where offered.
+- Who can contact you: limit messages and comments, where the app lets you.
+- Where you are: turn off adding your location to posts.
+
+Also
+- Review your old posts and set who can see them, where the app offers it. Privacy settings can change, so check them now and again.
+- Accept friend requests only from people you know. A second account in a friend's name is a known scam.
+- In your phone's settings, stop the app reading your contacts. It then can't suggest friends from them.
 
 If you need to be found
 If you use an account for work or so people can find you, keep that one public and keep your personal accounts private.
 
 Test it
-Open your profile's web address in a private browser window, where you are not signed in. What you can see there is roughly what a stranger sees, though some apps show more to anyone who is signed in.
+Ask a friend who doesn't follow you to look at your profile. What they see is roughly what a stranger sees.
