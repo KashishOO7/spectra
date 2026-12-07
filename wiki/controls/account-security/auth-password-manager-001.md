@@ -1,7 +1,7 @@
 ---
 id: auth-password-manager-001
 schema_version: 1.0.0
-version: 2.1.0
+version: 2.2.0
 title: Use a password manager
 category: account_security
 subcategory: authentication
@@ -58,17 +58,21 @@ verified_by:
   - org:privacytools.io
 sources:
   - url: https://privacyguides.org/en/passwords/
-    title: Password Managers — Privacy Guides
+    title: 'Password Managers: Privacy Guides'
     type: primary
     accessed: '2026-08-26'
-  - url: https://www.privacytools.io/secure-password-manager
-    title: Secure Password Managers — Privacy Tools
+  - url: https://www.ncsc.gov.uk/news/use-credential-stuffing-tools
+    title: "Use of credential stuffing tools: NCSC"
     type: supporting
-    accessed: '2026-08-26'
-  - url: https://owasp.org/www-community/attacks/Credential_stuffing
-    title: Credential stuffing | OWASP Foundation
+    accessed: '2026-12-07'
+  - url: https://www.ncsc.gov.uk/collection/passwords/password-manager-buyers-guide
+    title: "Password managers: buyers guide: NCSC"
     type: supporting
-    accessed: '2026-09-27'
+    accessed: '2026-12-07'
+  - url: https://www.eff.org/dice
+    title: "EFF Dice-Generated Passphrases"
+    type: supporting
+    accessed: '2026-12-07'
 emotional_register: null
 tags:
   - open_source_options
@@ -76,6 +80,10 @@ tags:
 created_at: '2026-02-25'
 created_by: github:KashishOO7
 changelog:
+  - version: 2.2.0
+    date: '2026-11-27'
+    changes: Rewritten in the comic voice after a gap pass and five readers; one thing at a time.
+    author: github:@KashishOO7
   - version: 2.1.0
     date: '2026-10-21'
     changes: Rewritten so each block opens on the reader's situation, then what to do, then an example.
@@ -89,29 +97,31 @@ lookups:
 ---
 
 ## Why
-If you use the same password for two accounts, a break-in at one opens both. When a website is broken into, the email addresses and passwords taken from it are tried on other websites, by machine, on dozens or hundreds of sites, which is called credential stuffing. For example, say you used one password for a shopping site and for your email: the shopping site is broken into, and someone is now signing in to your email with that password. A different password for every account means a break-in gives away only that one account.
+Websites get hacked, and the passwords stolen from them get tried on other sites. If your shopping site and your email share one password, a hack at the shopping site lets someone into your email. Trying stolen passwords on other sites like this is called credential stuffing.
 ## What
-If you use the same password on more than one site, one break-in opens all of them. So use a password manager: it makes a different password for every account, remembers them all and fills them in, so you only have to remember one. For example, if your shopping site is broken into, a password manager means your email still has its own password, so the thief gets one account, not everything. To pick one, see the guides.
+If you use the same password on more than one site, one hack lets someone into all of them. So use a password manager: it makes a different password for every account, remembers them all and fills them in for you, so you only remember one.
 ## How
 ### all
 Do this
-Install the password manager's browser extension on your computer and its app on your phone, and unlock both with your one password.
-On the phone, also turn on autofill for it in the phone's settings, or it cannot fill anything in. Then each time you sign in to an account, let it save the login, and change that password to a new one it makes.
+Get a password manager's app on your phone, and on your computer if you have one, and unlock it with your one password. To pick one, open the Where section below.
+On your phone, turn on autofill for it in the phone's settings, or it can't fill anything in.
+Then, each time you sign in somewhere, let it save the login. When you have a minute, change that password to a new one it makes for you.
+If your password manager has an online account, turn on two-factor authentication for it too, since it holds the passwords for everything else.
 
-Which kind
-Two kinds exist, and you do not have to pay for either: some well-reviewed password managers that sync are free.
-A syncing one keeps an encrypted copy of your passwords on the company's servers, so they are on every device you sign in on, and a lost phone does not lose them. Most people find this the easier kind.
-An offline one has no account with a company. Your passwords are kept in one encrypted file on your device. To use them on your phone too, you keep that file in a cloud drive you already use and open it from there on each device.
-Either way, only you should be able to unlock it. If the company could reset your one password and still give you back everything you saved, it could read your passwords too.
+Which kind?
+Some good password managers are free. There are two kinds.
+A syncing one keeps a locked copy of your passwords with the company, so they're on every device you sign in on. Lose your phone and you don't lose them. Most people find this kind easier.
+An offline one keeps your passwords in one locked file on your device, with no company account. To use it on another device, you copy that file there yourself.
+Either way, pick one where only you can unlock it. A service that can reset your one password may be able to open what you save, so pick one that cannot.
 
-The one password you memorise
-This is the one password you remember. Make it at least six random words, and let the password manager's generator pick them, because words you choose yourself are easier to guess. Each extra word multiplies the guesses someone needs by thousands, and real words stay easy to remember and type.
-In the generator, choose passphrase and set it to six words. If yours only offers the generator once you are signed in, set a password to get in first, then change your one password to the six words it makes.
-If you forget it, nobody can reset it for you, because a company that cannot read your passwords cannot recover them either. That is what keeps them private, and it is also the risk: forget it and everything inside is gone.
-So write it down once, on paper, and keep it with your important documents. Do not keep it in a file on your computer, or inside the password manager it unlocks.
+Your one password
+Your one password is the only one you remember. Use six random words. Let the password manager's generator pick them: words you choose yourself are easier to guess. Look for "passphrase" in the generator and set it to six words.
+If you forget it and the service cannot reset it, everything inside is gone.
+So write it down once, on paper, and keep it with your passport or other important documents. Don't keep it in a file on your phone or computer, or inside the password manager itself.
 
 Test it
-On your phone, open an app or website you saved a login for and tap the sign-in box. If the password manager offers your login, it is working on both devices.
+On your phone, open an app or website you saved a login for and tap the sign-in box. If the password manager offers your login, it's working.
+
 ## Where
 ### res-guide-passwords-001
 lists recommended password managers, synced and offline.
