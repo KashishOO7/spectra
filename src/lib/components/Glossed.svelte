@@ -1,3 +1,8 @@
+<script context="module" lang="ts">
+  import { writable } from 'svelte/store';
+  const openGloss = writable<object | null>(null);
+</script>
+
 <script lang="ts">
   import { getContext, onDestroy } from 'svelte';
   import { GLOSSARY_TERMS, type GlossaryEntry } from '$lib/audit/glossary.js';
@@ -10,7 +15,7 @@
   export let text: string;
   export let gloss: boolean = true;
 
-  type Part = { kind: 'text'; value: string } | { kind: 'term'; value: string; entry: GlossaryEntry };
+  type Part = { kind: 'text'; value: string } | { kind: 'link'; value: string; href: string } | { kind: 'term'; value: string; entry: GlossaryEntry };
 
   function termsIn(source: string): Set<string> {
     const out = new Set<string>();
@@ -27,11 +32,22 @@
   $: if (claims) claims.update(all => new Map(all).set(id, gloss ? termsIn(text ?? '') : new Set()));
   onDestroy(() => claims?.update(all => { const next = new Map(all); next.delete(id); return next; }));
 
-  function split(source: string, taken: Set<string>): Part[] {
-    if (!gloss || !source) return [{ kind: 'text', value: source ?? '' }];
-    const used = new Set(taken);
-    let parts: Part[] = [{ kind: 'text', value: source }];
+  const STEP_LINK = /\[([^\]\n]+)\]\(\/checklist\/([a-z0-9][a-z0-9-]*)\)/g;
+  function linked(source: string): Part[] {
+    const out: Part[] = [];
+    let at = 0;
+    for (const m of source.matchAll(STEP_LINK)) {
+      const i = m.index ?? 0;
+      if (i > at) out.push({ kind: 'text', value: source.slice(at, i) });
+      out.push({ kind: 'link', value: m[1], href: `/checklist/${m[2]}` });
+      at = i + m[0].length;
+    }
+    if (at < source.length) out.push({ kind: 'text', value: source.slice(at) });
+    return out;
+  }
 
+  function glossy(source: string, used: Set<string>): Part[] {
+    let parts: Part[] = [{ kind: 'text', value: source }];
     for (const { match, entry } of GLOSSARY_TERMS) {
       if (used.has(entry.term)) continue;
       const re = new RegExp(`(^|[^\\p{L}\\p{N}-])(${match.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})(?![\\p{L}\\p{N}-])`, 'iu');
@@ -54,24 +70,61 @@
     return parts;
   }
 
+  function split(source: string, taken: Set<string>): Part[] {
+    if (!source) return [{ kind: 'text', value: source ?? '' }];
+    const parts = linked(source);
+    if (!gloss) return parts;
+    const used = new Set(taken);
+    const out: Part[] = [];
+    for (const part of parts) {
+      if (part.kind !== 'text') out.push(part);
+      else out.push(...glossy(part.value, used));
+    }
+    return out;
+  }
+
   $: parts = split(text, new Set([...earlier($claims), ...(scope?.skip ?? [])]));
 
   let open: string | null = null;
   let pinned = false;
   let timer: ReturnType<typeof setTimeout> | null = null;
+  let claimed: object | null = null;
+
+  const stopShared = openGloss.subscribe(token => {
+    if (claimed && token !== claimed && open) {
+      open = null;
+      pinned = false;
+      if (timer) { clearTimeout(timer); timer = null; }
+      claimed = null;
+    }
+  });
+  onDestroy(() => stopShared());
 
   const AUTO_CLOSE_MS = 9000;
 
+  function claim() {
+    claimed = {};
+    openGloss.set(claimed);
+  }
+
+  function release() {
+    if (!claimed) return;
+    claimed = null;
+    openGloss.set(null);
+  }
+
   function show(key: string) {
     open = key;
+    claim();
     if (timer) clearTimeout(timer);
-    timer = setTimeout(() => { open = null; pinned = false; }, AUTO_CLOSE_MS);
+    timer = setTimeout(() => { open = null; pinned = false; release(); }, AUTO_CLOSE_MS);
   }
 
   function hide() {
     open = null;
     pinned = false;
     if (timer) { clearTimeout(timer); timer = null; }
+    release();
   }
 
   function pin(key: string) {
@@ -93,7 +146,17 @@
       let dx = 0;
       if (r.left < margin) dx = margin - r.left;
       else if (r.right > vw - margin) dx = (vw - margin) - r.right;
-      if (dx) node.style.transform = `translateX(${Math.round(dx)}px)`;
+      let dy = 0;
+      if (matchMedia('(max-width: 640px)').matches) {
+        const vh = document.documentElement.clientHeight;
+        if (r.bottom > vh - margin) dy = (vh - margin) - r.bottom;
+        else if (r.top < margin) dy = margin - r.top;
+      }
+      const move = [
+        dx ? `translateX(${Math.round(dx)}px)` : '',
+        dy ? `translateY(${Math.round(dy)}px)` : ''
+      ].filter(Boolean).join(' ');
+      if (move) node.style.transform = move;
     };
     fit();
     window.addEventListener('resize', fit);
@@ -113,7 +176,7 @@
 
 <svelte:window on:keydown={onKeydown} on:click={onDocumentClick} />
 
-{#each parts as part, i}{#if part.kind === 'text'}{part.value}{:else}<span class="gloss-wrap"><span
+{#each parts as part, i}{#if part.kind === 'text'}{part.value}{:else if part.kind === 'link'}<a href={part.href} class="link-inline text-teal-light">{part.value}</a>{:else}<span class="gloss-wrap"><span
       class="gloss-term"
       data-term={part.entry.term}
       role="button"
@@ -174,7 +237,13 @@
 
   @media (max-width: 640px) {
     .gloss-pop {
-      max-width: min(19rem, calc(100vw - 24px));
+      position: fixed;
+      top: auto;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      width: auto;
+      max-width: none;
       font-size: 0.9rem;
     }
   }
