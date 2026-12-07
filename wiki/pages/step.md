@@ -13,6 +13,60 @@ Why this matters
 ## how
 How to do it
 
+## doors-label
+Two ways in
+
+## door-story
+Show me how it happens
+
+## door-do
+Go straight to the steps
+
+## tick-done
+Done
+
+## tick-skip
+I don't use this
+
+## tick-all
+Show the whole list
+
+## tick-done-mark
+done
+
+## tick-skip-mark
+not for me
+
+## clue-hint
+Before you choose, click or tap anything on the phone that looks wrong.
+
+## clue-ready
+I'm ready
+
+## clue-miss
+That is not one of the clues. Keep looking.
+
+## clue-tally
+You found {n} of {all}
+
+## clue-missed
+The ones you missed are lit up on the phone. Click or tap one to read it.
+
+## clue-see
+See what happens →
+
+## other-answer
+See what the other answer does
+
+## phone-now
+now
+
+## phone-today
+Today
+
+## phone-label
+A practice phone
+
 ## where-to-find
 Where to find one
 
