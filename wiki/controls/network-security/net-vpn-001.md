@@ -58,7 +58,7 @@ verified_by:
   - org:privacyguides.org
 sources:
   - url: https://privacyguides.org/en/vpn/
-    title: VPN Services — Privacy Guides
+    title: 'VPN Services: Privacy Guides'
     type: primary
     accessed: '2025-02-01'
   - url: https://ssd.eff.org/module/choosing-vpn-thats-right-you
@@ -73,6 +73,10 @@ sources:
     title: Use captive Wi-Fi networks on your iPhone or iPad - Apple Support
     type: supporting
     accessed: '2026-09-27'
+  - url: https://www.eff.org/deeplinks/2017/08/deciphering-chinas-vpn-ban
+    title: "Deciphering China's VPN Ban | EFF"
+    type: supporting
+    accessed: '2026-12-04'
 emotional_register: null
 tags:
   - paid_options
@@ -95,47 +99,47 @@ lookups:
 ---
 
 ## Why
-Most websites now encrypt what you send, so someone else on the same wifi cannot read it. The people running the network can still see which sites you connect to. Say you read a health website on hotel wifi: the page is encrypted, but the hotel can still see that you visited that site. A VPN hides that from the network you are on and from your internet provider, but the VPN company can then see it instead.
+Most websites now encrypt what you send, so someone else on the same Wi-Fi cannot read it. The people running the network can still see which sites you connect to. Say you read a health website on hotel Wi-Fi: the page is encrypted, but the hotel can still see that you visited that site. A VPN hides that from the network you are on and from your internet provider, but the VPN company can then see it instead.
 ## What
-On wifi you do not own, like in a cafe, hotel or airport, the people running the wifi can see which sites you visit. So use a VPN you have checked: it stops them seeing which sites you visit, but the VPN company can then see them instead, so choose one you trust. At home, it hides them from your internet provider, but not from the VPN company.
+On Wi-Fi you do not own, like in a cafe, hotel or airport, use a VPN you have checked.
 ## How
 ### all
 Do this
-Turn on a VPN when you are using wifi you do not control, like a cafe, hotel or airport.
+Turn on a VPN when you are using Wi-Fi you do not control, like a cafe, hotel or airport.
 
 What it does, and what it does not
 A VPN stops the network you are on from seeing which sites you visit.
 A VPN does not make you anonymous, and the VPN company can see which sites you visit instead.
 
 Picking one
-A VPN moves who can see your sites from the network to the VPN company, so which company you pick is the most important part. Use the checks on this page, under how to judge a tool before you trust it, and weigh one of them heaviest: whether someone independent has published an audit of what the company keeps. A company saying it keeps no records is not the same as anyone having checked.
+A VPN moves who can see your sites from the network to the VPN company, so which company you pick is the most important part. Use the checks in this part and in the guide below. One important check is whether someone independent has published an audit of what the company keeps. A company saying it keeps no records is not the same as anyone having checked.
 Be careful with free ones. Running a VPN costs money, and some free ones pay for it by selling what they learn about your browsing.
 
-While you are in there
-Turn on the kill switch, so nothing is sent outside the VPN if it drops. On Android, if the app has no kill switch of its own, search Settings for VPN and turn on both Always-on VPN and Block connections without VPN. With it on, you have no internet while the VPN is not connected. Hotel and airport Wi-Fi can ask you to sign in on a web page first, so switch the kill switch off to sign in there, then back on.
+In the VPN app's settings
+Turn on the kill switch, so nothing is sent outside the VPN if it drops. On Android, if the app has no kill switch of its own, search Settings for VPN and turn on both Always-on VPN and Block connections without VPN. With it on, you have no internet while the VPN is not connected. Hotel and airport Wi-Fi can ask you to sign in on a web page first, so switch the kill switch off to sign in there, then back on. While it is off, the network can see what you do, so turn it back on before you open anything else.
 
 Test it
-With the VPN off, search the web for what is my IP and note the address it shows. Turn the VPN on and look again. If the address has changed, your traffic is going through the VPN.
+With the VPN off, search the web for what is my IP and note the address it shows. Turn the VPN on and look again. If the address has changed, your traffic is going through the VPN. That check only shows your address. Some requests that look up a site's address can still go outside the VPN, so run a DNS leak test if the app offers one.
 ## Where
 ### res-guide-vpn-001
 lists recommended VPN providers, and what a VPN does not do.
 ## Where you are
 ### vpn_restricted
 Check the law before you subscribe
-In some countries only government-approved VPNs are allowed, and using another one can be against the law or draw attention to you.
+In some countries VPNs are banned or need a government licence, and using one anyway can be against the law or draw attention to you.
 Find out what applies where you are before you sign up. This is one of the few steps on your list that can carry a legal risk.
 
 If VPNs are blocked where you are
-Tools that get around a block can still be detected, and where VPNs are controlled, standing out is itself the risk.
+A tool that gets around a block can still be detected, and where VPNs are controlled, being noticed is the main risk.
 Weigh whether you need this step at all. The other steps on your list do not depend on it.
 ### govt_monitors_traffic
 Who can see your traffic
-A VPN moves the view of your traffic from your internet provider to the VPN company. It does not make you anonymous.
+With a VPN, the VPN company can see your traffic instead of your internet provider. It does not make you anonymous.
 Where traffic is watched closely, what matters most is what the VPN company keeps about you, and whether anyone outside the company has checked.
 
 What to look for
 Look for an audit by an outside firm, with its report published. A company saying it keeps no records is not the same as someone outside confirming it.
-If it matters where you are, look for a way to pay that is not tied to your name.
+If it matters where you are, look for a company that lets you pay in a way that is not tied to your name.
 The guide below lists recommended providers and which ones accept that kind of payment.
 ## Law
 ### global
