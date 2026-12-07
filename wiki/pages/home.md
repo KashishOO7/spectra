@@ -8,10 +8,10 @@ Spectra is a free security playbook: guided steps for your accounts, money, devi
 Spectra is a free security playbook.
 
 ## lead
-Follow guided steps for your accounts, money, devices and privacy, so you know what to do first, before something goes wrong and right after it does.
+Clear steps to protect your accounts, money, devices and privacy. You can use them before anything goes wrong, or right after something has gone wrong.
 
 ## who-for
-Answer five short questions to get the first step worth doing. If something has already gone wrong, [see what to do right now](/incident).
+Answer five quick questions to find the step to do first. If something has already gone wrong, [see what to do right now](/incident).
 
 ## show-me-how
 Show me how
@@ -74,7 +74,7 @@ Click or tap a card to see how it happens and the step for it.
 Something already went wrong?
 
 ## help-box-lead
-Hacked, scammed, or something feels wrong.
+Were you hacked or scammed, or does something feel wrong?
 
 ## help-box-link
 See what to do right now →
@@ -115,17 +115,18 @@ Three bars: 12% for a general scam email, 54% for one written by experts, 54% fo
 
 ### ai-voice-clone-001
 4 of 6
-voice-cloning companies that were checked did not take basic steps to stop someone copying another person's voice.
+voice cloning products in a test made a cloned voice from recordings anyone could find online. All they asked for was a ticked box or a promise that the tester had the right to clone that voice.
 Six microphones. Four are open and two have a lock.
 2025-03-10
-[Consumer Reports, March 2025](https://innovation.consumerreports.org/new-report-do-these-6-ai-voice-cloning-companies-do-enough-to-prevent-misuse/)
+[Consumer Reports, March 2025: "For four of the six products in our test set, we were able to easily create a clone based on publicly available audio", with only "a box confirming that we had the legal right to clone the voice or make a similar self-attestation" (page published 2025-03-10)](https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf)
+[Consumer Reports' summary page, March 2025](https://innovation.consumerreports.org/new-report-do-these-6-ai-voice-cloning-companies-do-enough-to-prevent-misuse/)
 
-### location-exposure-001
-Nearly half
-of 7,600 people surveyed had faced abuse through technology in the past 12 months.
-A square of 100 dots, 46 of them filled.
+### stalkerware-check-001
+About 1 in 12
+of 7,600 people surveyed said they had been stalked through technology.
+A square of 100 dots, 8 of them filled.
 2026-05-19
-[Kaspersky survey, May 2026](https://www.kaspersky.com/about/press-releases/kaspersky-half-of-adults-have-experienced-tech-enabled-abuse-but-most-dont-recognize-it)
+[Kaspersky survey, May 2026: "nearly 8.5% of respondents had experienced digital stalking", 7,600 respondents](https://www.kaspersky.com/about/press-releases/kaspersky-half-of-adults-have-experienced-tech-enabled-abuse-but-most-dont-recognize-it)
 
 ## ai-bars
 12 A general scam email
@@ -139,7 +140,7 @@ Without two-factor authentication
 With two-factor authentication
 
 ## dots-caption
-7,600 people were surveyed. Each dot is 76 of them.
+7,600 people were surveyed. Each dot stands for 76 people.
 
 ## flip-front
 How does this happen?
@@ -162,3 +163,63 @@ Previous cards
 
 ## cards-next
 Next cards
+
+## door-setup
+Set up a new device
+
+## door-setup-go
+Start
+
+## door-wrong
+Something went wrong
+
+## door-wrong-text
+Were you hacked or scammed, or does something feel wrong?
+
+## door-checkup
+Do a checkup
+
+## ask-who
+Who is this for?
+
+## who-me
+Me
+
+## who-child
+My child
+
+## who-parent
+My parent
+
+## who-other
+Someone I help
+
+## ask-device
+Which device?
+
+## device-phone
+A phone
+
+## device-computer
+A computer
+
+## device-tablet
+A tablet
+
+## ask-count
+Question {n} of 2
+
+## ask-back
+Back
+
+## ask-start
+Start the steps
+
+## progress-heading
+Your progress
+
+## progress-none
+Nothing done yet
+
+## progress-count
+{done} of {total} steps done
