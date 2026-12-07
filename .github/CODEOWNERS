@@ -1,12 +1,7 @@
-# CODEOWNERS
 
-# The engine's types and scoring
 /src/lib/types.ts                   @KashishOO7
 /src/lib/engine/scoring.ts          @KashishOO7
 
-# Every word a reader sees: steps, guides, lookups, page words, playbooks, quiz and glossary.
-# Score weights and threat multipliers in the steps are also sealed by scripts/check-protected.ts.
 /wiki/                              @KashishOO7
 
-# CI
 /.github/                           @KashishOO7
