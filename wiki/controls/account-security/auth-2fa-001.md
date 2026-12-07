@@ -1,7 +1,7 @@
 ---
 id: auth-2fa-001
 schema_version: 1.0.0
-version: 2.1.0
+version: 2.2.0
 title: Turn on two-factor authentication
 category: account_security
 subcategory: authentication
@@ -67,21 +67,21 @@ verified_by:
   - org:eff.org
 sources:
   - url: https://privacyguides.org/en/basics/multi-factor-authentication/
-    title: Multi-Factor Authentication — Privacy Guides
+    title: Multi-Factor Authentication, Privacy Guides
     type: primary
     accessed: '2026-03-04'
   - url: https://ssd.eff.org/module/how-enable-two-factor-authentication
-    title: How to Enable Two-Factor Authentication — EFF Surveillance Self-Defense
+    title: How to Enable Two-Factor Authentication, EFF Surveillance Self-Defense
     type: supporting
     accessed: '2026-03-05'
-  - url: https://owasp.org/www-community/attacks/Credential_stuffing
-    title: Credential stuffing | OWASP Foundation
-    type: supporting
-    accessed: '2026-09-27'
   - url: https://support.google.com/accounts/answer/185839?hl=en
     title: Turn on 2-Step Verification - Google Account Help
     type: supporting
     accessed: '2026-09-27'
+  - url: https://www.ncsc.gov.uk/news/use-credential-stuffing-tools
+    title: "Use of credential stuffing tools: NCSC"
+    type: supporting
+    accessed: '2026-12-07'
 emotional_register: null
 tags:
   - foundation
@@ -89,6 +89,10 @@ tags:
 created_at: '2026-02-25'
 created_by: github:KashishOO7
 changelog:
+  - version: 2.2.0
+    date: '2026-11-27'
+    changes: Rewritten in the comic voice from the approved final mock; one account at a time, the sign-in question and fake pages added to the how-to.
+    author: github:@KashishOO7
   - version: 2.1.0
     date: '2026-10-21'
     changes: Rewritten so each block opens on the reader's situation, then what to do, then an example.
@@ -100,40 +104,41 @@ changelog:
 ---
 
 ## Why
-If you reuse a password, a stolen one will be tried on all your accounts. Websites are broken into all the time, and the usernames and passwords taken from them are tried on other sites by machine to see which still work. With two-factor authentication on, a stolen password alone does not get someone into your account, because the site also asks for a second proof, such as a code from your phone. For example, say your password leaks from an old forum: without two-factor authentication the thief signs in to your email, and with it the thief reaches a screen asking for a code that only your phone makes. A code sent by text message is the weakest kind, because someone can take over your phone number (a SIM swap) and because it needs signal.
+Websites get hacked all the time, and the passwords stolen from them get tried on other sites. If you used the same password on an old shopping site and on your email, a hacker who steals that password can sign in to both.
 ## What
-If someone steals your password, they can sign in as you. So turn on two-factor authentication, which asks for a second proof after your password, such as a code from your phone. For example, if your email password leaks, a thief who has it still cannot open your email without the code from your phone. Use an authenticator app rather than SMS: the app generates codes on the device itself, works with no signal, and some can keep an encrypted copy of your codes, so you can move them to a new phone. Turn it on for your email first, because most other accounts let you reset their password through your email. To pick an app, see the guides.
+If a hacker gets your password, they can sign in as you. So turn on two-factor authentication: after your password, the site also asks for a code from your phone.
 ## How
 ### all
 Do this
-Turn on two-factor authentication in each important account's security settings. Some sites call it two-step verification.
-Start with these, in this order:
-1. Your email
-2. The Apple, Google or Microsoft account that backs up your files
-3. Social media and messaging apps
-4. Anything with money in it, and your password manager
-If the account offers backup codes while you set it up, save them straight away, somewhere you can reach without your phone. They are how you get back in if you lose it.
+Open an account's security settings and turn on two-factor authentication. Some apps call it two-step verification. It's the same thing. Go one account at a time, in this order:
+1. Your email. If you only do one today, make it this one: most of your other accounts send their password resets to your email.
+2. The account that backs up your phone's photos and files, if you use one
+3. Your social media and chat apps, if you use them
+4. Your password manager, if you use one
+5. Anything with money in it: your bank, payment apps, shopping websites with a saved card
+While you set it up, the account may show you backup codes: a short list of spare codes for when you don't have your phone. Write them down and keep the list with your important papers, not on your phone.
 
-Which kind
-Use an authenticator app for the codes, not text messages.
-A text code can be stolen without touching your phone. Someone tricks your mobile provider into giving them your phone number, and your texts go to them. The codes in an authenticator app are made on your phone, not sent to your number, so whoever takes the number does not get them.
-If an account offers only text messages, turn that on anyway. It still stops someone who has only your password.
-Neither kind stops someone who runs a fake sign-in page. Say a message sends you to a page that looks like your email's, and it asks for your password and then your code. If you type both, the person behind the page types them into the real site at that moment and gets in. So type a code only into a site or app you opened yourself.
+Which kind of code?
+If you can, pick an authenticator app: a free app that makes the codes on your phone. Look for "authenticator" in your phone's app store, or see the guides below. Its codes work with no signal. If an account only offers codes by text message, turn that on anyway. It still stops a hacker who only has your password.
+
+"Are you trying to sign in?"
+Some accounts ask this on your phone instead of sending a code. Anyone who has your password can make that question appear. Only tap Yes if you're signing in right now. If you didn't just try to sign in, tap No, then change the password for that account.
+
+Fake sign-in pages
+A message sends you to a page that looks like your email's sign-in. If you type your password and code there, the person behind that page types them into the real site straight away, and gets in. So never sign in from a link in a message. Open the app yourself, or type the address.
+
+Why an app beats text messages
+A text goes to your phone number. A hacker can trick your phone company into giving them your phone number. That trick is called a SIM swap. After that, your texts go to their phone, codes included. An authenticator app's codes aren't sent to your number, so a SIM swap doesn't send them to the hacker.
 
 Passkeys
-A passkey is a sign-in key your phone or computer creates for one site and keeps on your devices. Your device offers it only to that site, so a fake sign-in page gets nothing it could use to sign in as you. You sign in by unlocking it with your fingerprint, your face or your screen lock PIN, and on some sites it replaces both the password and the code.
-Where an account offers a passkey, use it: look for passkeys in the account's security settings. Keep your backup codes as well, for signing in from a device that does not have your passkey.
+Some accounts offer a passkey. With a passkey, you unlock your phone with your face, fingerprint or PIN, and your phone confirms it is you to the real site. A passkey only works on the real site, so a fake page can't use it. If you see the option in the account's security settings, turn it on, and keep your backup codes too.
 
-Sign-in prompts
-Some accounts can instead send a sign-in prompt to your phone, asking whether it is you trying to sign in, with Yes and No. It comes through the account's app, not your phone number, so a SIM swap does not move it.
-Tap Yes only when you have just tried to sign in yourself, because someone who has your password can set off a prompt too.
-
-Already using an authenticator app?
-Keep using the app you already have. You do not need to switch to another one.
-Check two things in its settings: that it backs up your codes, and, if it lets you, that the backup has a password only you know. If it cannot back up, your saved backup codes are what get you back in when you lose the phone.
+Already have an authenticator app?
+Keep using it. Open its settings and check that it backs up your codes, and that the backup is end-to-end encrypted. That way a new phone doesn't erase your codes. If the app can't back up, your backup codes get you back in.
 
 Test it
-Once your backup codes are saved, sign out of one of those accounts, then sign back in from a private browser window. You should be asked for a code, or for the other proof you set up.
+Have your backup codes with you first. If the account remembers this device, it may not ask for a code. Test on a device or browser the account does not remember.
+
 ## Where
 ### res-guide-mfa-001
 lists recommended authenticator apps.
