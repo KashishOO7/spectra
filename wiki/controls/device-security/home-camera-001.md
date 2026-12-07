@@ -63,6 +63,14 @@ sources:
     title: "From smart cars to tracking devices: Technology's increasing role in coercive control and family and domestic violence | eSafety Commissioner"
     type: supporting
     accessed: '2026-10-19'
+  - url: https://support.google.com/googlehome/answer/9304271?hl=en
+    title: "Share access to your home | Google Home and Nest Help"
+    type: supporting
+    accessed: '2026-12-04'
+  - url: https://www.techsafety.org/smart-home
+    title: "Smart Home | Safety Net Project"
+    type: supporting
+    accessed: '2026-12-04'
 emotional_register: null
 tags:
   - free
@@ -78,29 +86,29 @@ changelog:
 ---
 
 ## Why
-A smart camera or video doorbell usually sends its video through its maker's servers to an app, and anyone signed in to your account, or given access to it, can watch your home live in the app, see when you come and go, and often look back through recordings. Strangers get into camera accounts with weak or reused passwords. People you know may still have access because they were added once and never removed, such as a former partner or someone who used to live with you.
+A smart camera or video doorbell usually sends its video through the servers of the company that made it to an app. Anyone signed in to your account, or given access to it, can watch your home live in the app, see when you come and go, and often look back through recordings. Strangers get into cameras that still have the password they came with, or an easy one. People you know may still have access because they were added once and never removed, such as a former partner or someone who used to live with you.
 
 ## What
-Check who can see your cameras and doorbell, take away access from anyone who should not have it, and protect the account that controls them. Most camera apps let the owner give other people access, some with full control and some only to watch, and that access usually lasts until the owner removes it.
+Check who can see your cameras and doorbell, take away access from anyone who should not have it, and protect the account that controls them. Many camera apps let the owner give other people access, some with full control and some only to watch, and that access usually lasts until the owner removes it.
 
 ## How
 ### all
 Before you start
-If you may be in danger, talk to someone you trust before you change anything, because the person you are worried about may notice when they can no longer see the cameras.
+If you think you might be in danger, talk to a friend, a family member or a support service before you change anything, because the person you are worried about may notice when they can no longer see the cameras.
 
 Do this
 In the camera or doorbell app, open the list of people who have access.
 
 Where to look
-The list is usually in the app's settings, under a name like shared users, members or household. If someone is on it you did not expect, take screenshots of the list and of the app's activity history first, because the history can show when they watched. Then remove anyone who should no longer see your home. Also look for the list of phones and computers signed in to your account, often under security, and sign out any that are not yours.
+The list is usually in the app's settings, in a section for family, guests or sharing. If someone is on it you did not expect, take screenshots of the list and of the app's activity history first, because the history can show when they watched. Then remove anyone who should no longer see your home. Also look in the account or security settings for the list of phones and computers signed in to your account, and sign out any that are not yours.
 
 Protect the account
 Change the password, especially if anyone else has ever known it, to one you have not used on any other website, because passwords stolen from one website are tried on others. Turn on two-factor authentication if the app offers it, and turn on automatic updates for the camera and the app.
 
 Share less
-- When you give someone access, give only what they need. Some apps let a person watch without changing any settings, or watch only at certain times.
+- When you give someone access, give only what they need. Some apps let you choose how much each person can do.
 - If you only watch the cameras at home, look for a setting that turns off viewing from outside your home. Not every camera has one, and turning it off may also stop motion alerts reaching your phone while you are out.
 - Avoid pointing a camera at a bedroom or bathroom, because everyone with access sees whatever is in view.
 
 Before you sell or give away a camera
-Remove it from your account, then factory reset it, so it is no longer linked to you.
+Remove it from your account, then factory reset it, so it is no longer linked to you. If you cannot remove it because someone else controls the account, change that account's password if you can, and ask the company that made the camera for help.
