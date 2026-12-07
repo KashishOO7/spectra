@@ -84,24 +84,23 @@ changelog:
 ---
 
 ## Why
-Someone who wants to find or trick you can start with what a search already shows: your address, your phone number, old accounts and past leaks. Say you search your name and your town and a page shows your home address and phone number: that page is where someone who means you harm would start. You cannot fix what you have not seen, and you see it by searching for yourself the way they would.
-
+Someone who wants to find or trick you can start with what a search already shows: your address, your phone number, old accounts and past leaks. If a search for your name and town shows your home address, that page is where they would start.
 ## What
-Someone who wants to find you starts with a search, so search for yourself first, the way a stranger would, and keep a list of what you find. Try your name and any old names, your email addresses, your phone number, and your name with each town you have lived in. You cannot clean up a page you have not seen.
+A search for yourself shows what a stranger can find. The list tells you what to ask sites to remove.
 ## How
 ### all
 Do this
 Look yourself up the way a stranger would, and write down what you find.
 
 What to search
-1. Your full name, in quotes.
-2. Your name with your town.
-3. Your phone number, and each email address you use, in quotes.
+1. Your full name, in quotes. Do the same for any earlier name, such as a name you used before you married.
+2. Your name with each town you've lived in.
+3. Your phone number in several formats, with and without spaces or dashes, and each email address you use, in quotes.
 4. Your usual username. Old accounts you forgot about can still hold old details.
+5. Your profile photo, with a reverse image search, to find accounts using it.
 
 Also check
-Put your main email into Have I Been Pwned at haveibeenpwned.com.
-Searching is free and needs no account, and it tells you which known leaks your address turned up in.
+Put your main email into Have I Been Pwned at haveibeenpwned.com, a free site that lists the known data leaks your email turned up in. It needs no account. If you used the password from one of those sites on other accounts, change it on those accounts too.
 
 What to do with the list
-What you find here sets the order you clean things up in. Start with anything that could lead someone to your home, then whatever surprised you most.
+Deal first with anything that could lead someone to your home, then whatever surprised you most. The [data broker step](/checklist/data-broker-optout-001) shows how to ask sites to remove you.
