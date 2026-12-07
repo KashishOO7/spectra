@@ -64,13 +64,25 @@ verified_by:
   - org:eff.org
 sources:
   - url: https://ssd.eff.org/module/protecting-yourself-social-networks
-    title: Protecting Yourself on Social Networks — EFF SSD
+    title: 'Protecting Yourself on Social Networks: EFF SSD'
     type: primary
     accessed: '2026-08-26'
   - url: https://news.mit.edu/2015/identify-from-credit-card-metadata-0129
     title: "Privacy challenges | MIT News"
     type: primary
     accessed: '2026-09-27'
+  - url: https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/
+    title: "Getting copies of your information (SAR) | ICO"
+    type: supporting
+    accessed: '2026-12-04'
+  - url: https://oag.ca.gov/privacy/ccpa
+    title: "California Consumer Privacy Act | Office of the Attorney General"
+    type: supporting
+    accessed: '2026-12-04'
+  - url: https://www.techsafety.org/financial-abuse-and-technology
+    title: "Financial Abuse and Technology | Safety Net Project"
+    type: supporting
+    accessed: '2026-12-04'
 emotional_register: null
 tags:
   - free
@@ -96,26 +108,25 @@ lookups:
 What you pay for shows where you live, work, eat and travel, and who you spend time with. MIT researchers took three months of card records for 1.1 million people, with names removed, and found that the dates and places of four purchases were enough to single out 90 percent of them. Anyone who can see a shared payment account can follow your movements through it.
 
 ## What
-What you buy shows where you live, where you eat and who you see. So turn off the marketing and data-sharing settings in the apps you pay with, so that only the app you pay through keeps your purchases. Look in each app's own privacy settings and switch the sharing off.
+What you buy shows where you live, where you eat and who you see. So turn off the marketing and data-sharing settings in the apps you pay with, so that each app stops the sharing that those settings control. Look in each app's own privacy settings and switch the sharing off.
 ## How
 ### all
 Do this
-Turn off data sharing and marketing in the payment and banking apps you use.
+In the payment and banking apps you use, turn off offers picked for you, sharing with partners, and the use of what you buy to suggest things.
 
 What to look for
-In each app's settings, look under Privacy or Marketing. If the app has no such section, look in your account on the provider's website.
+In each app's settings, look for a section about privacy and data sharing. Apps name it differently. If you cannot find one, sign in to your account on the provider's website and look there.
 Turn off offers picked for you, sharing with partners, and anything about using what you buy to suggest things. You will see fewer offers chosen for you.
-Remove cards and accounts you no longer use while you are in there. Check first that no subscription or regular payment still uses one, because that payment will fail once it is removed.
 
 Worth knowing
-Do not assume a payment app passes nothing on. Read its privacy policy, which says what it shares, and with what kinds of company.
+Do not assume a payment app passes nothing on. Privacy policies are hard to read, so read only the parts that say what the company shares, with whom, and how to opt out.
 
 Test it
-If the app, or the account you sign in to it with, has an ads or interests page, open it. If it lists shops or brands you know, your purchases may be used to choose ads.
+If the app, or the account you sign in to it with, has an ads or interests page, open it. The page may show interests based on your activity. If you see a shop or brand you know, turn off the setting that chooses ads for you.
 ## By situation
 ### known_person_risk
 If someone you know can see the account
-A shared or family payment account shows the other person what you buy and where. If that person may be a risk to you, they may notice when you change or leave the account, so plan it first with someone you trust or a service that supports people being stalked or abused.
+A shared or family payment account shows the other person what you buy and where. If that person could be a danger to you, they might notice when you change or leave the account, so plan it first with someone you trust or a service that supports people being stalked or abused. When it is safe to do so, check the app's list of people on the account and remove anyone who should not be there. If the account is held jointly, you may need to close it and open a new one.
 ## Where you are
 ### has_data_protection_rights
 You can ask what they hold and who else has it
@@ -127,4 +138,4 @@ Ask two things plainly: what do you hold about me, and who have you shared it wi
 Where to send it is in the privacy section of their site or app, usually as a form or an address for their data protection contact.
 ## Law
 ### global
-Rules on what banks and payment apps may share differ from country to country, and in some countries you can opt out of some of that sharing. This is general information, not legal advice.
+The rules on what banks and payment apps may share depend on where you live. In some places you can opt out of some of that sharing. Your provider's privacy notice says what it must do. This is general information, not legal advice.
