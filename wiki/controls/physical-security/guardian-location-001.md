@@ -58,7 +58,7 @@ verified_by:
   - org:eff.org
 sources:
   - url: https://www.eff.org/issues/privacy
-    title: EFF — Privacy Issues
+    title: 'EFF: Privacy Issues'
     type: primary
     accessed: '2026-03-01'
   - url: https://support.apple.com/guide/iphone/control-the-location-information-you-share-iph3dd5f9be/ios
@@ -117,8 +117,8 @@ On iPhone, Screen Time also has parental controls for the apps your child can us
 
 Also check
 Family and find-my-device features share location between accounts. They are easy to set up once and forget.
-Check who is on that list and whether it is still who you expect. On Android, open your Google Account. Location Sharing is under People & sharing.
-Sharing your child's location with you in a family feature is not what this step is about, when your child knows it is on.
+Check who each of these features shares with, and whether that is still who you expect. On Android, open your Google Account. Location Sharing is under People & sharing.
+If your child knows their location is shared with you in a family feature, that is fine. This step is not about that.
 
 Test it
-Open your child's location settings and look for anything set to Always, or Allow all the time on Android. That is the list worth going through.
+Open your child's location settings and look for anything set to Always, or Allow all the time on Android. Those are the apps to go through first.
