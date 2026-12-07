@@ -45,7 +45,7 @@ Open your playbook
 What gets past you
 
 ## past-lead
-Tricks that got past you in Real or scam or the quiz. The steps that protect you from them now come earlier in your playbook.
+These are the tricks that got past you in Real or scam, or that your quiz answers showed could work on you. The steps that protect you from them now come earlier in your playbook.
 
 ## past-none-yet
 Play a round of Real or scam or take the quiz to see which tricks work on you. Your answers only change the order of your playbook.
@@ -63,7 +63,7 @@ Nothing has got past you so far.
 What your steps protect
 
 ## protect-lead
-Each risk Spectra covers, and how many of its steps you have done.
+This lists each risk Spectra covers, and how many of its steps you have done.
 
 ## count
 {done} of {total}
@@ -78,7 +78,7 @@ Covered
 Your setup
 
 ## setup-lead
-Your setup can add steps for your situation, such as looking after a child, and changes their order. You can also save a copy, move it to another device, or start over here.
+Your setup can add steps for your situation, such as looking after a child. It also changes the order of your steps. You can also save a copy, move it to another device, or start over here.
 
 ## more-heading
 Your journey, and your playbook on paper
