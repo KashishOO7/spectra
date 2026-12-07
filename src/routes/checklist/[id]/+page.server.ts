@@ -3,6 +3,8 @@ import { error } from '@sveltejs/kit';
 import { loadContentGraph } from '$lib/content/loader.js';
 import type { ContentGraph } from '$lib/types.js';
 import { CHAPTERS, chapterOf } from '$lib/audit/chapters.js';
+import scenes from '#spectra-wiki/scenes';
+import { parseScene } from '$lib/comic/scene.js';
 
 export const prerender = true;
 
@@ -14,6 +16,7 @@ function graph(): ContentGraph {
 }
 
 export const entries: EntryGenerator = () => {
+  for (const id of Object.keys(scenes)) if (!graph().items.has(id)) throw new Error(`wiki/scenes/${id}.md: no step has the id ${id}`);
   return [...graph().items.keys()].map(id => ({ id }));
 };
 
@@ -46,7 +49,9 @@ export const load: PageServerLoad = ({ params }) => {
     related: named(item.related_items),
     guides,
     chapter: { id: chapter.id, name: chapter.name, story: chapter.story.includes(item.id) },
+    calm: !!item.sensitive || chapter.id === 'if-something-happens',
     prev: near(order[at - 1]),
-    next: near(order[at + 1])
+    next: near(order[at + 1]),
+    scene: scenes[item.id] ? parseScene(scenes[item.id], `wiki/scenes/${item.id}.md`) : null
   };
 };
