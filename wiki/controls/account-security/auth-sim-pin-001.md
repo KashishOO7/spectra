@@ -1,7 +1,7 @@
 ---
 id: auth-sim-pin-001
 schema_version: 1.0.0
-version: 1.0.0
+version: 1.1.0
 title: Add a PIN to your mobile account
 category: account_security
 subcategory: account_recovery
@@ -35,7 +35,7 @@ threat_model_multipliers:
   targeted_individual: 1.5
   criminal_org: 1.3
 multiplier_reasons:
-  targeted_individual: 'Moving a number to a new SIM needs your number and personal details, so it is aimed at one person, and the PIN blocks it.'
+  targeted_individual: 'A SIM swap needs your number and your personal details, so it is aimed at one person, and the PIN makes it harder.'
   criminal_org: 'Fraud groups do this to reach bank and crypto accounts that send codes by text; they choose victims, so below the targeted case.'
 compensating_controls: []
 depends_on: []
@@ -61,6 +61,10 @@ created_at: '2026-09-29'
 created_by: github:KashishOO7
 changelog:
   - version: 1.1.0
+    date: '2026-11-27'
+    changes: Rewritten in the comic voice after a gap pass and five readers; one thing at a time.
+    author: github:@KashishOO7
+  - version: 1.1.0
     date: '2026-10-21'
     changes: Rewritten so each block opens on the reader's situation, then what to do, then an example.
     author: github:@KashishOO7
@@ -71,25 +75,23 @@ changelog:
 ---
 
 ## Why
-If someone calls your mobile provider, says your phone was lost and asks for your number on a new SIM card (the small chip that holds your number) in their own phone, your calls and texts go to them from then on, including the codes that sign you in to your email and your bank. Someone who knows a little about you can do this. For example, say a stranger knows your name and a few details: they pretend to be you on the phone and take your number, and the sign-in code for your bank arrives on their phone, not yours.
+A SIM swap is when a scammer tricks your phone company into giving them your phone number. They may already have details about you from what you shared online or from a phishing message. Then they call your phone company, say your phone was lost or damaged, and ask for a new SIM card connected to your number on a phone they own. If the company believes it, your calls and texts go to the scammer's phone, including the codes that sign you in to your email and your bank. It can cost you a lot.
 ## What
-If someone tricks your mobile provider into moving your number to their SIM card, they get your calls, texts and sign-in codes. So ask your provider to put a PIN or password on your account, which makes it harder for anyone to trick the provider into giving your number away. For example, with a PIN on your account, a caller who only knows your name and address also has to know the PIN.
+If someone tricks your phone company into giving them your number, they get your calls, texts and sign-in codes. So ask your phone company to put a PIN or password on your account. Then someone pretending to be you also has to know the PIN. It makes the trick harder, not impossible: a dishonest worker at the company can still ignore it.
 ## How
 ### all
 Do this
-Set up a PIN or password on your mobile phone account. Your provider's website or app says how, or ask when you call it.
-
-Choose and keep it
-Make the PIN a number you do not use for anything else.
-Keep the PIN somewhere safe, such as your password manager. Your provider may ask for the PIN when you get a new SIM or switch to another provider.
+Set up a PIN or password on your phone company account. Its website or app says how, or ask when you call it.
+Pick a number you don't use for anything else, and keep it somewhere safe, like your password manager. The company may ask for it when you get a new SIM or switch to another company.
+Also ask whether it can lock your number, so no one can put it on a new SIM card or take it to another phone company until you unlock it. Ask whether it can message you when someone tries to move your number. Not every phone company offers these.
 
 Signs someone has taken your number
-Your phone suddenly has no signal, data, texts or calls where it normally does.
-Your provider tells you your number is now on a new SIM card, and you did not ask for one.
+- Your phone suddenly has no signal: no calls, no texts, no data, where it normally works. Check whether other phones nearby have signal; if they do, treat it as urgent. A network fault or a broken SIM can look the same, so check right away.
+- Your phone company tells you your number is now on a new SIM card, and you didn't ask for one.
 
 If that happens
-Contact your provider straight away, from another phone, to take your number back.
-Then change your email password first, and check your bank and card accounts for payments you did not make.
+Contact your phone company right away, from another phone or a friend's, to get your number back.
+Then change your email password and the passwords for your other accounts, and check your bank and card accounts for payments you didn't make. If you think they got other personal details, report it to your country's identity theft service and follow its steps.
 
 Codes by text
-A code sent by text goes to whoever has your number. Where an account offers an authenticator app or a security key, add one, as the step linked below, Turn on two-factor authentication, explains.
+A code sent by text goes to whoever has your number. Where an account offers an authenticator app, a free app that makes the codes on your phone, or a security key, use that instead. Where you can, don't use your phone number as the way to reset your important accounts. The step [Turn on two-factor authentication](/checklist/auth-2fa-001), in this chapter, shows how.
