@@ -40,7 +40,7 @@ threat_model_multipliers:
   ai_automated: 1.6
 multiplier_reasons:
   targeted_individual: 'Sharing an intimate image without consent is aimed at one person, so this step matters most here.'
-  intimate_partner: 'Most intimate images shared without consent come from a partner or ex, which is why this step exists.'
+  intimate_partner: 'Intimate images are often shared without consent by a partner or ex, which is why this step exists.'
   ai_automated: 'AI can make a fake intimate image of anyone from ordinary photos, and this step covers what to do when one is shared.'
 compensating_controls: []
 depends_on: []
@@ -61,7 +61,7 @@ verified_by:
   - org:eff.org
 sources:
   - url: https://stopncii.org
-    title: StopNCII — Non-Consensual Intimate Image Platform
+    title: 'StopNCII: Non-Consensual Intimate Image Platform'
     type: primary
     accessed: '2026-03-01'
   - url: https://cybercivilrights.org/ccri-safety-center/
@@ -80,6 +80,34 @@ sources:
     title: "Criminals Use Generative Artificial Intelligence to Facilitate Financial Fraud"
     type: primary
     accessed: '2026-09-27'
+  - url: https://www.techsafety.org/resources-survivors/images-consent-abuse
+    title: "Images, Consent and Abuse | Safety Net Project"
+    type: supporting
+    accessed: '2026-12-04'
+  - url: https://www.missingkids.org/blog/2025/can-you-remove-nudes-from-the-internet
+    title: "Can You Remove Nudes from the Internet? | NCMEC"
+    type: supporting
+    accessed: '2026-12-04'
+  - url: https://support.google.com/websearch/answer/13650142?hl=en
+    title: "Get help removing explicit or intimate personal images | Google Search Help"
+    type: supporting
+    accessed: '2026-12-04'
+  - url: https://www.iwf.org.uk/resources/ai-child-abuse-imagery-parent-guide/
+    title: 'Protect your child from AI image abuse, parent and carer guide: Internet Watch Foundation and National Crime Agency'
+    type: supporting
+    accessed: '2026-12-06'
+  - url: https://www.iwf.org.uk/faqs/
+    title: 'FAQs: Internet Watch Foundation'
+    type: supporting
+    accessed: '2026-12-06'
+  - url: https://www.childnet.com/parents-and-carers/get-help/
+    title: 'Get help, parents and carers: Childnet'
+    type: supporting
+    accessed: '2026-12-06'
+  - url: https://www.techsafety.org/documentationtips
+    title: "Documentation tips for survivors: NNEDV Safety Net"
+    type: supporting
+    accessed: '2026-12-07'
 emotional_register: null
 tags:
   - free
@@ -100,30 +128,31 @@ changelog:
 Intimate images shared without consent, or the threat to share them, are used to control, pressure and hurt people. AI tools can now make a fake intimate image of a real person from ordinary photos, so this can happen even if you never shared one. The routes for getting an image blocked or removed exist now, and some of them work before anything is posted.
 
 ## What
-Learn how to get a private image taken down before you need to. Sharing one without consent, or threatening to, is abuse, and it is not your fault for having shared it. There are set routes for getting it removed, and you can use some of them before anything is posted.
+Learn how to get a private image taken down before you need to. Sharing a private image without consent, or threatening to, is abuse. It is never your fault, even if you chose to send the picture to someone. There are set routes for getting it removed, and you can use some of them before anything is posted.
 ## How
 ### all
-Before you start
-You have done nothing wrong, and there are people whose whole job is this.
-
 Do this
-You can ask the platforms that take part to find and remove an intimate image, without sending anyone the image.
+Ask to have the image blocked on sites and apps, without sending the image to anyone. Which service you use depends on your age when the image was taken.
 
-How that works
-For images taken when you were 18 or over, StopNCII.org turns the picture into a digital fingerprint, called a hash, on your own device, and sends only the hash.
-Platforms that take part use the hash to find matching uploads, then review them under their own rules on intimate images.
-The picture itself never leaves your device.
-If you still have the image on your device, you can do it before anything is shared, as well as afterwards.
-For images taken when you were under 18, takeitdown.ncmec.org does the same thing.
+The two services
+- 18 or over when it was taken: StopNCII.org.
+- Under 18 when it was taken: takeitdown.ncmec.org.
 
-Also
-Search engines run their own removal request, separate from the platforms, so a picture can be taken out of search results while it is still on a site. Search the engine's own name together with remove intimate images, and use only a result on that search engine's own web address.
-If the image was taken when you were under 18, do not download, screenshot, send or share it, even to report it. Keep the web address instead.
-Before you report anything already posted, keep a dated record of it: the web address, the account that posted it and the date. Reporting often makes the post disappear, and the proof of what was there goes with it.
+How it works
+- You choose the image on your own device. The service turns it into a hash, a digital fingerprint of the picture, and sends only the hash. The image itself never leaves your device.
+- The sites and apps that work with the service use the hash to find copies, then check each one under their own rules on intimate images.
+- You can do this before anything is shared, as well as afterwards, as long as you still have the image.
+- StopNCII gives you a case number and a PIN. Write both down, because you need them to check your case later.
+
+If it is already posted
+- Before you report it, write down the web address, the account that posted it and the date. Reporting can get the post removed, and the proof of what was there goes with it.
+- Then ask the site to remove it, with its report button or form.
+- Search engines have their own removal request, so a picture can be taken out of search results while it is still on a site. Search the engine's name together with remove intimate images, and open the removal page only on that search engine's own site, not on a company that charges to remove images.
+- If the image was taken when you were under 18, do not download, screenshot, send or share it, even to report it, because making, sharing or keeping one is a crime in many countries. Give the web address instead, and after you report it, do not go back to the page to check.
 
 Where to get help
-If you are in danger or being threatened, contact your local police, and tell someone you trust.
-The Cyber Civil Rights Initiative has a help page for people whose images were shared: cybercivilrights.org/ccri-safety-center/
+- If you are in danger or being threatened, contact your local police, and tell a friend, a family member or a support service.
+- The Cyber Civil Rights Initiative has a help page for people whose images were shared: cybercivilrights.org/ccri-safety-center/
 ## Law
 ### global
 Sharing intimate images without consent is a crime in many countries. What you can do, and against whom, depends on where you live, and a lawyer can explain your options. This is general information, not legal advice.
