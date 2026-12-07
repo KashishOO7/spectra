@@ -102,7 +102,7 @@ verified_by:
   - "org:TODO"
 sources:
   - url: "https://TODO"
-    title: "TODO — primary source"
+    title: "TODO: primary source"
     type: "primary"      # at least one primary source is REQUIRED for active items
     accessed: "${today}"
 resources: []
@@ -150,7 +150,7 @@ ${D}No grade, vocabulary or length rule decides a sentence. These are the rules 
                             thing, no consequence bolted onto a definition.
   ${Y}Keep the hard word.${X}       Define it in wiki/glossary/ instead of deleting it. Deleting
                             it costs the fact the sentence existed to carry.
-  ${Y}Say the whole thing.${X}      "A stolen password is enough" — enough for what? A comparison
+  ${Y}Say the whole thing.${X}      "A stolen password is enough": enough for what? A comparison
                             with nothing to compare to is a sentence the reader has to finish.
   ${Y}Nothing that rots.${X}        No tool names to go and get, no menu paths, no version numbers,
                             no years, no law sections, no "currently", no pricing. Companies change
