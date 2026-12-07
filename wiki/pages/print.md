@@ -9,7 +9,7 @@ Your steps as a printable page, so you can hand them to someone on paper.
 Print your playbook
 
 ## intro
-Choose what goes on the sheet, then print it or save it as a PDF. Made for handing to someone who would rather work from paper than from a website.
+Choose what goes on the sheet, then print it or save it as a PDF. It is made for handing to someone who would rather work from paper than from a website.
 
 ## from-link
 This is the setup that came in the link you opened. Nothing was saved to this device.
@@ -35,7 +35,7 @@ Already done
 Kept here as a record of what is set up.
 ### aside
 Set aside
-Marked as not applying. Here in case that changes.
+Steps you marked as not applying to you. They are here in case that changes.
 
 ## with-detail
 Include how to do each one
@@ -62,7 +62,7 @@ Working it out.
 Nothing to print with those choices.
 
 ## count-todo-one
-{count} thing to do, most useful first. Tick them off as you go.
+{count} thing to do, most useful first. Tick it off as you go.
 
 ## count-todo-many
 {count} things to do, most useful first. Tick them off as you go.
@@ -81,3 +81,12 @@ Made with Spectra. spectra.fpszero.com
 
 ## not-advice
 Educational information, not legal or professional security advice.
+
+## start-here
+Start here
+
+## glossary-heading
+Glossary
+
+## page-of
+Page {n} of {total}
