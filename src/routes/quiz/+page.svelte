@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { showTop } from '$lib/comic/motion.js';
   import { onMount, tick } from 'svelte';
   import type { PageData } from './$types.js';
   import { loadProfile, saveSEQuizResult, addTimelineEvent, saveProgress } from '$lib/engine/store.js';
@@ -19,6 +20,10 @@
   let finished = false;
   let ready = false;
   let revealEl: HTMLDivElement;
+  let questionEl: HTMLDivElement;
+  let situationEl: HTMLParagraphElement;
+  let endEl: HTMLDivElement;
+  let endHeading: HTMLHeadingElement;
 
   onMount(async () => {
     try {
@@ -67,9 +72,17 @@
   }
 
   async function next() {
-    if (at < SITUATIONS.length - 1) { at += 1; void keep(); return; }
+    if (at < SITUATIONS.length - 1) {
+      at += 1;
+      void keep();
+      await tick();
+      showTop(questionEl, situationEl);
+      return;
+    }
     finished = true;
     const result = quizResult(previous, picks);
+    await tick();
+    showTop(endEl, endHeading);
     await saving;
     try {
       await saveSEQuizResult(result);
@@ -111,8 +124,10 @@
     <div class="mt-4 flex gap-2" aria-hidden="true">
       {#each SITUATIONS as _, i}<span class="h-2 w-8 rounded-full {i < at || (i === at && picked !== undefined) ? 'bg-teal' : 'bg-viz-off'}"></span>{/each}
     </div>
-    <p class="mt-5 text-sm text-dim">{fill(tricks, 'position', { n: at + 1, total: SITUATIONS.length })}</p>
-    <p class="mt-2 text-lg text-bright" data-situation={s.id}>{s.text}</p>
+    <div class="scroll-mt-24" bind:this={questionEl}>
+      <p class="mt-5 text-sm text-dim">{fill(tricks, 'position', { n: at + 1, total: SITUATIONS.length })}</p>
+      <p class="mt-2 text-lg text-bright focus:outline-none" tabindex="-1" bind:this={situationEl} data-situation={s.id}>{s.text}</p>
+    </div>
 
     <p class="mt-6 text-base font-semibold text-bright">{text(tricks, 'ask')}</p>
     <div class="mt-3 grid gap-2.5" role="group" aria-label={text(tricks, 'ask')}>
@@ -153,8 +168,8 @@
     {/if}
 
   {:else}
-    <div class="mt-4 panel p-6 sm:p-8" data-quiz-end>
-      <h2 class="text-2xl font-semibold text-bright" data-sentence>{fill(tricks, 'end', { right: safest, total: SITUATIONS.length })}</h2>
+    <div class="mt-4 panel p-6 sm:p-8 scroll-mt-24" data-quiz-end bind:this={endEl}>
+      <h2 class="text-2xl font-semibold text-bright focus:outline-none" tabindex="-1" bind:this={endHeading} data-sentence>{fill(tricks, 'end', { right: safest, total: SITUATIONS.length })}</h2>
       {#if lastRun}<p class="mt-2 text-sm text-dim" data-last-run>{fill(tricks, 'last-run', { date: date(lastRun) })}</p>{/if}
       {#if openTo.length}
         <p class="mt-5 text-sm font-semibold text-dim">{text(tricks, 'end-missed')}</p>
