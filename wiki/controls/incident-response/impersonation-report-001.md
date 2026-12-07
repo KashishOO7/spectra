@@ -60,6 +60,10 @@ sources:
     title: 'PEN America Online Harassment Field Manual: Defining Online Abuse, a Glossary of Terms'
     type: primary
     accessed: '2026-09-07'
+  - url: https://www.techsafety.org/documentationtips
+    title: "Documentation tips for survivors: NNEDV Safety Net"
+    type: supporting
+    accessed: '2026-12-07'
 emotional_register: null
 tags:
   - free
@@ -81,7 +85,7 @@ changelog:
 ## Why
 Someone can open an account with your name and your photo and use it to talk to your friends, family or colleagues as if they were you. It may be done to ask your contacts for money, embarrass you, damage your reputation or turn other people against you.
 ## What
-Take screenshots of the fake account before you report it, then report it through the app or website it is on. A removed account takes its posts with it, so the screenshots are your record of what was posted.
+Take screenshots of the fake account before you report it, then report it through the app or website it is on. Once the account is removed, you may no longer be able to see its posts, so the screenshots are your record of what was posted.
 ## How
 ### all
 Screenshot it first
