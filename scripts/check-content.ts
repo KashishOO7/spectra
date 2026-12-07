@@ -287,12 +287,12 @@ function smoke(): number {
   for (const [rule, field, text] of cases) {
     const hits = inspect([{ file: 'content/items/smoke.yaml', id: 'smoke', field, text }], []);
     const fired = hits.some(h => h.rule === rule);
-    console.log(`  ${fired ? G + '✓' : R + '✗'}${X} ${rule.padEnd(22)} ${D}${fired ? 'fires' : 'DID NOT FIRE — the rule is broken'}${X}`);
+    console.log(`  ${fired ? G + '✓' : R + '✗'}${X} ${rule.padEnd(22)} ${D}${fired ? 'fires' : 'DID NOT FIRE: the rule is broken'}${X}`);
     if (!fired) failed++;
   }
 
   const revived = inspect([], [], ['smoke']).some(h => h.rule === 'ONE_DESCRIPTION');
-  console.log(`  ${revived ? G + '✓' : R + '✗'}${X} ${'ONE_DESCRIPTION'.padEnd(22)} ${D}${revived ? 'fires' : 'DID NOT FIRE — the rule is broken'}${X}`);
+  console.log(`  ${revived ? G + '✓' : R + '✗'}${X} ${'ONE_DESCRIPTION'.padEnd(22)} ${D}${revived ? 'fires' : 'DID NOT FIRE: the rule is broken'}${X}`);
   if (!revived) failed++;
 
   const clean = inspect([{ file: 'content/items/smoke.yaml', id: 'smoke', field: 'description', text: 'Turn on two-step login for your email.' }], []);
@@ -379,7 +379,7 @@ for (const rule of rules) {
   if (delta > 0) {
     added += delta;
     for (const f of findings.filter(x => x.rule === rule).slice(0, 3)) {
-      console.log(`       ${Y}·${X} ${f.id} ${D}${f.field}${X} — ${f.detail}`);
+      console.log(`       ${Y}·${X} ${f.id} ${D}${f.field}${X}: ${f.detail}`);
       if (f.text) console.log(`         ${D}${f.text}…${X}`);
     }
   }
