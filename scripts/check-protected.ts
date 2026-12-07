@@ -256,7 +256,7 @@ for (const key of Object.keys(baseline.fields)) {
 const protectedFiles = new Set(fileOf.values()).size;
 
 if (added.length) {
-  console.log(`${Y}${BOLD}NEW protected values (${added.length}) — not blocking${X}`);
+  console.log(`${Y}${BOLD}NEW protected values (${added.length}): not blocking${X}`);
   console.log(`${D}New content arrives with a weight and a date, which is normal. Printed so the`);
   console.log(`calibration is reviewed rather than assumed.${X}`);
   for (const a of added) console.log(`  ${Y}+${X}  ${a}`);
@@ -264,7 +264,7 @@ if (added.length) {
 }
 
 if (changed.length || removed.length) {
-  console.log(`${R}${BOLD}PROTECTED FIELDS MOVED (${changed.length + removed.length}) — blocking${X}\n`);
+  console.log(`${R}${BOLD}PROTECTED FIELDS MOVED (${changed.length + removed.length}): blocking${X}\n`);
   for (const c of changed) console.log(`  ${R}✗${X}  ${c}`);
   for (const r of removed) console.log(`  ${R}✗${X}  removed: ${r}`);
   console.log(`\n${R}${BOLD}These three fields do not change as a side effect of other work.${X}`);
