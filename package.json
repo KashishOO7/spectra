@@ -1,6 +1,6 @@
 {
   "name": "spectra",
-  "version": "2.1.0",
+  "version": "3.0.0",
   "description": "A free security playbook by FPS Zero",
   "license": "AGPL-3.0-only AND CC-BY-SA-4.0",
   "private": true,
@@ -11,7 +11,7 @@
     "dev": "vite dev",
     "build": "tsx scripts/check-internals.ts && vite build",
     "preview": "vite preview",
-    "validate": "tsx scripts/validate.ts && tsx scripts/check-internals.ts && tsx scripts/check-protected.ts && tsx scripts/check-prose.ts && tsx scripts/check-note-reads.ts",
+    "validate": "tsx scripts/validate.ts && tsx scripts/check-internals.ts && tsx scripts/check-protected.ts && tsx scripts/check-note-reads.ts && tsx scripts/check-retired.ts",
     "check:content": "tsx scripts/check-content.ts",
     "maintain": "tsx scripts/maintain.ts",
     "new:item": "tsx scripts/new-item.ts",
