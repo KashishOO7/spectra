@@ -110,7 +110,7 @@ Someone you play an online game with has been friendly for weeks and given you f
 Sign in on that website. They have been generous, so it seems fair.
 Sign in, then change your password straight after.
 Turn the gift down, and only ever sign in through the game itself.
-When someone gives you something first, you feel you owe them something back, which makes it harder to say no to what they ask next. A sign-in page on a link someone sends you can look exactly like the game's real one, and the password you type into it goes straight to whoever made the page. Some scammers sign in within half an hour of getting a password and change it so you cannot get back in, which is why changing your password afterwards can be too late.
+When someone gives you something first, you feel you owe them something back, which makes it harder to say no to what they ask next. A sign-in page on a link someone sends you can look exactly like the game's real one, and the password you type into it goes straight to whoever made the page. Some scammers sign in quickly after getting a password and change it so you cannot get back in, which is why changing your password afterwards can be too late.
 
 ### social
 Everyone in a group chat you are in is talking about an investment app that they say doubled their money. A friend posts a picture of their earnings.
