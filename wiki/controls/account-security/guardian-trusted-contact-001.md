@@ -52,6 +52,10 @@ sources:
     title: Set up a recovery contact for your Apple Account - Apple Support
     type: primary
     accessed: '2026-10-19'
+  - url: https://support.google.com/accounts/answer/183723
+    title: "Set recovery phone and email: Google Account Help"
+    type: supporting
+    accessed: '2026-12-07'
 tags:
   - family_safety
   - guardian_action
@@ -66,25 +70,25 @@ changelog:
 ---
 
 ## Why
-A bank or investment firm that has the name of someone its customer trusts is in a better position to protect the account when it thinks the customer is being scammed or cannot reach them. And when an older relative is locked out of the account on their phone, someone they trust can help them get back in.
+A bank or investment firm that has the name of someone its customer trusts can protect the account better when it thinks the customer is being scammed or cannot reach them. And when an older relative is locked out of the account on their phone, someone they trust can help them get back in.
 ## What
-Help your relative name you, or another person they trust, as a trusted contact at their bank or investment firm if it offers this, and as a recovery contact for their phone's account. Neither is meant to let that person move money or get into the account.
+Help your relative name you, or another person they trust, as a trusted contact at their bank or investment firm if it offers this, and as a recovery contact for their Apple Account, if they use an Apple device. Neither is meant to let that person move money or get into the account.
 ## How
 ### all
 Do this
 Sit down with your relative, ask their bank or investment firm about adding a trusted contact, then, on an Apple device, add a recovery contact.
 
 At their bank or investment firm
-In some countries, investment firms, and some banks, ask customers to name a trusted contact, whom they may call if they cannot reach the customer or think the account is being misused. Where they do, the contact is usually not allowed to see the balance, move money or make decisions, and your relative can change or remove the name at any time. Ask about it on the number on your relative's card or statement, not through a link in an email.
+Some investment firms and banks ask customers to name a trusted contact. They may call that person if they can't reach the customer or think the account is being misused. Where they do, the contact is usually not allowed to see the balance, move money or make decisions, and your relative can change the name as often as they like. Ask about it on the number on your relative's card or statement, not through a link in an email.
 
 On an iPhone, iPad or Mac
-A recovery contact can give your relative a code to reset their Apple Account password, and gets no access to the account. Your relative adds up to five in Settings, or System Settings on a Mac, under their name, then Sign-In & Security. Each person they choose needs an Apple device too.
+A recovery contact can give your relative a code to reset their Apple Account password, and gets no access to the account. Your relative can add up to five recovery contacts. They do it in Settings, or System Settings on a Mac, under their name, then Sign-In & Security, then Recovery Contacts, then Add Recovery Contact. Each person they choose needs an Apple device too. They also need to accept the invitation they are sent, and iMessage has to be turned on for both of you.
 
 On other phones and email accounts
-Check that the recovery phone number and email address are ones your relative still uses. A recovery number is not the same as a recovery contact: whoever holds it can reset the password, so add your own only if your relative asks you to.
+Check that the recovery phone number and email address are ones your relative still uses. A code sent to the recovery number can be used to get back into the account, so only add your own number if your relative asks you to.
 
 Agree a plan together
 Agree what your relative does when someone they did not expect asks for money by phone, message or video call: stop, and call you or the trusted person they chose before paying anything.
 
 What a trusted contact is not
-A trusted contact is not a power of attorney, the legal arrangement that in many countries lets someone manage another person's money.
+A trusted contact cannot make decisions for your relative. If your relative needs someone to manage their money, that is a separate legal arrangement.
