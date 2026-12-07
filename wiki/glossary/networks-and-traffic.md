@@ -16,7 +16,7 @@ A service that encrypts your internet traffic between your device and a server r
 ## internet provider
 also: ISP
 
-The company that provides your internet connection, whether over Wi-Fi or the mobile network.
+The company that provides your internet connection, at home or on your phone.
 
 ## public wifi
 
@@ -42,7 +42,7 @@ A second Wi-Fi network on your router, with its own name and password, kept apar
 ## WPA3
 also: WPA2
 
-The security standards that encrypt your Wi-Fi, so people nearby who do not have the password cannot read what your devices send over it. WPA3 is the newer one.
+The security standards that encrypt your Wi-Fi, so people nearby who do not have the password should not be able to read what your devices send over it. WPA3 is the newer one.
 
 ## WPS
 
@@ -50,4 +50,4 @@ A router feature that lets a device join your Wi-Fi when someone presses a butto
 
 ## UPnP
 
-A router feature that lets devices on your network open the router to connections from the internet without asking you.
+A router feature that means a device on your network can be reached from the internet without asking you.
