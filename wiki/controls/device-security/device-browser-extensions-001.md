@@ -87,28 +87,27 @@ changelog:
 ---
 
 ## Why
-A browser extension is a small add-on that gives your browser a new feature, such as blocking ads or checking your spelling. Many ask for permission to read and change everything on the websites you visit, which includes your bank and your email when you open them. Say a free extension for saving coupons asks to read every website you open: it can then read your bank's page too. Most extensions are made by honest developers, but a few are made to collect what you do in the browser, and the browser's extension store does not catch every one. So keep only the extensions you use and trust.
+A browser extension is a small add-on that gives your browser a new feature, such as blocking ads or finding coupons. Many ask to read and change everything on the websites you visit, your bank and your email included. Some are made to collect what you do.
 ## What
-A browser extension can read the pages you open, and a few collect what you do. So keep only the extensions you use and trust, and only the permissions they need: the fewer extensions that can read your pages, the fewer companies can see them. To add a content blocker against tracking, see the step linked below.
+Keep only the extensions you use and trust, with only the access they need. Each one that can read your pages is one more company that can see them.
 ## How
 ### all
 Do this
-Open your browser's list of extensions, remove the ones you do not use, and check what each of the others is allowed to see.
+Open your browser's list of extensions, remove the ones you don't use, and check what each of the others is allowed to see.
 
 Where to look
-On a computer, open the browser's menu and look for Extensions or Add-ons. The list lets you turn each extension off or remove it. In Safari on a Mac, the list is in Safari's settings, under Extensions.
-On an iPhone or iPad, Safari extensions come as apps. You can turn each one off in the Settings app, in Safari's settings, under Extensions, and you remove one by deleting its app.
-On an Android phone, some browsers allow extensions and many do not. If yours does, they are in its menu, as on a computer.
+- Computer: find Extensions or Add-ons in the browser's menu, and open each one's details to see what it can read.
+- iPhone or iPad: search Settings for Extensions to turn them off. Each one comes with an app. Delete that app to remove it.
+- Android: open your browser's menu and look for Extensions. If your browser has no Extensions item, there is nothing to do here.
 
 Which ones to keep
-Keep an extension only if you use it and trust whoever made it.
-Check that what it asks for fits what it does. If an extension asks for your location, for example, its description should say which of its features uses your location.
-Some extensions need to read every page to work, such as a password manager or a content blocker. Keep the ones you chose on purpose, and remove any other extension with this access unless its feature clearly needs it.
-Some browsers also let you allow an extension only on the websites you pick, or only when you click or tap it.
+- Keep one only if you use it, you know who made it, and you got it from your browser's own extension store.
+- What it asks for should fit what it does. A coupon finder doesn't need your location.
+- Some, like a password manager, need to read every page. Keep one only if it is the official one from its maker's own site or your browser's extension store.
+- Some browsers let you allow an extension only on the websites you pick.
 
 When you add one
-Install a new extension only from your browser's own extension store, and read what it asks to see before you agree. Check how many people use it and what they say about it.
-If an extension asks for new permissions when it updates and you cannot see why it needs them, remove it.
+Install only from your browser's own extension store, and read what it asks to see before you agree. If an update asks for new access and you can't see why, remove it.
 
 What stops working
-Removing an extension removes its feature and the settings saved in it. If you are not sure you need one, turn it off first instead: you can turn it back on from the browser's list of extensions.
+Removing one removes its feature and its saved settings. If you're not sure you need one, turn it off instead. You can turn it back on from the same list.
