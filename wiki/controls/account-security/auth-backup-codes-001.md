@@ -1,7 +1,7 @@
 ---
 id: auth-backup-codes-001
 schema_version: 1.0.0
-version: 1.1.0
+version: 1.2.0
 title: Save your backup codes
 category: account_security
 subcategory: recovery
@@ -45,7 +45,7 @@ verified_by:
   - org:privacyguides.org
 sources:
   - url: https://privacyguides.org/en/basics/multi-factor-authentication/
-    title: Multi-Factor Authentication — Privacy Guides
+    title: Multi-Factor Authentication, Privacy Guides
     type: primary
     accessed: '2026-08-26'
   - url: https://ssd.eff.org/module/how-enable-two-factor-authentication
@@ -64,6 +64,10 @@ tags:
 created_at: '2025-01-01'
 created_by: github:@KashishOO7
 changelog:
+  - version: 1.2.0
+    date: '2026-11-27'
+    changes: Rewritten in the comic voice after a gap pass and five readers; one thing at a time.
+    author: github:@KashishOO7
   - version: 1.1.0
     date: '2026-10-21'
     changes: Rewritten so each block opens on the reader's situation, then what to do, then an example.
@@ -75,26 +79,23 @@ changelog:
 ---
 
 ## Why
-If the phone that makes your sign-in codes is lost or broken, two-factor authentication can lock you out of your own accounts, and some accounts have no other way back in. For example, say your phone falls in a lake: the code you need to sign in to your email was made on that phone. Backup codes are the way in that does not need that phone.
+Your sign-in codes are made on your phone, or sent to it. If your phone is lost, broken or stolen, the code you need for your email goes with it, and some accounts have no other way back in. Backup codes get you in without that phone.
 ## What
-If you lose the phone that makes your codes, you can be locked out of your own accounts. So save your backup codes somewhere you can reach without your phone. For example, print your email's backup codes and keep them with your passport: if your phone falls in a lake, you type one in and get back into your email. Backup codes are one-time codes an account gives you when you turn on two-factor authentication, and each one lets you sign in once in place of the code from your phone.
+If you lose the phone that makes your codes, you can be locked out of your own accounts. So save your backup codes somewhere you can reach without your phone. They're a short list of spare codes an account gives you when you turn on two-factor authentication. Each one signs you in once, in place of the code from your phone.
 ## How
 ### all
 Do this
-Save the backup codes for your important accounts where you can reach them without your phone.
-
-Where to find them
-In the security settings of any account with two-factor authentication, look for backup codes or recovery codes. Not every account offers them.
+Open your email account's security settings, then the two-step or two-factor section. Look for "backup codes" or "recovery codes". Print them or write them down, and keep them with your passport or other important documents.
+Then do the same for your password manager, and for your other important accounts. Not every account offers them.
 
 How they work
-You get a list of them, and each code works once. Cross one off as you use it.
-When you are down to the last one or two, go back to that same screen and generate a fresh list. That cancels the old list, so replace whatever you had saved.
-No one who calls or messages you ever needs a backup code. Type one only on the account's own sign-in page.
+Each code works once. When you use one, cross it off your paper list.
+When you're down to the last one or two, or if you think someone saw them, go back to the same screen and make a fresh list. That cancels the old list with most providers; check that the old codes no longer work, then throw the old paper away and keep the new one.
+Nobody who calls or messages you ever needs a backup code. Type one only into the account's own sign-in page.
 
-Where to put them
-Do not keep your backup codes in your email, or in a note on the phone that makes your codes: losing that phone or that inbox is the day you need them.
-Keep the codes for your email and your password manager on paper, with your important documents, because you need those two to get into everything else.
-Codes for your other accounts can go in your password manager's notes.
+Where to keep them
+Don't keep them in your email or in a note on the phone that makes your codes. You need them exactly when that phone or that inbox is gone.
+Keep the codes for your email and your password manager on paper, because those two unlock most of your other accounts. Keep every backup code out of the phone that makes your codes; use paper or a second device.
 
 Test it
 Imagine your phone is gone right now. Could you still get into your email? If not, print your email's backup codes now.
