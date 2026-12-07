@@ -8,9 +8,10 @@ export interface Wiki {
   glossary: Record<string, GlossaryEntry[]>;
   pages: Record<string, WikiPage>;
   playbooks: Record<string, WikiPage>;
+  scenes: Record<string, WikiPage>;
 }
 
-export const WIKI_FOLDERS = ['glossary', 'pages', 'playbooks'] as const;
+export const WIKI_FOLDERS = ['glossary', 'pages', 'playbooks', 'scenes'] as const;
 
 export function readWiki(root: string, watch: (file: string) => void = () => {}): Wiki {
   const notes = <T>(dir: string, parse: (raw: string, name: string) => T): Record<string, T> => {
@@ -25,6 +26,7 @@ export function readWiki(root: string, watch: (file: string) => void = () => {})
   return {
     glossary: notes('glossary', parseGlossary),
     pages: notes('pages', parsePage),
-    playbooks: notes('playbooks', parsePage)
+    playbooks: notes('playbooks', parsePage),
+    scenes: notes('scenes', parsePage)
   };
 }
