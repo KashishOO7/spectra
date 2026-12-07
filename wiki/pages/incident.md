@@ -10,6 +10,9 @@ Something happened
 ## lead
 Pick the closest match to get the steps to take right now.
 
+## danger
+If you are in danger now, call your local emergency number.
+
 ## skip
 Skip this and go to your full playbook
 
@@ -18,12 +21,6 @@ Skip this and go to your full playbook
 
 ## right-now
 Do these right now
-
-## plain
-Plain words
-
-## technical
-Technical words
 
 ## once-safe
 Once you are safe, do these too
