@@ -147,11 +147,11 @@ A removed account takes its posts with it, so the screenshots are your record of
 
 ### Someone will not leave me alone online. What do I do?
 Save the messages and the posts now, before any of them are deleted: take a screenshot of each one, and save the link to the post or profile as well.
-A screenshot with no link behind it is weaker evidence later, and a service, your workplace and the police all need this record. [Read the full step](/checklist/harassment-document-001).
+A screenshot with no link behind it is weaker evidence later, and a service, the police, or a lawyer may need this record. [Read the full step](/checklist/harassment-document-001).
 
 ### I think someone is tracking my phone. What do I do?
 If you think software on your phone or computer is watching you, read this on a different device that the person has never touched.
-Do not confront them and do not delete anything yet, because removing it tells them you know, and that is when these situations often get worse. [The guide](/incident) says what to do first and who can help.
+Do not confront the person, and do not delete anything yet, because removing it tells them you know, and that is when these situations often get worse. [The guide](/incident) says what to do first and who can help.
 
 ### My phone or laptop was lost or stolen. What do I do?
 From another device, mark it as lost as soon as you can: in Find My or at icloud.com/find for an Apple device, in the Find Hub app for Android, or at account.microsoft.com/devices for Windows, where the option is called Lock. If it is offline, it locks the next time it goes online.
@@ -180,7 +180,7 @@ You get seven everyday situations and pick what you would most likely do, not wh
 
 ### Do my answers change my list?
 Your answers in the game and the quiz change only the order of your list, never which steps are in it.
-A scam that gets past you, or an answer showing a trick could work on you, moves the step for that trick earlier. A step is never moved later, and your answers stay in your browser.
+If a scam gets past you, or an answer shows that a trick could work on you, the step for that trick moves earlier. A step is never moved later, and your answers stay in your browser.
 
 ## trust
 ### Is Spectra professional, legal or security advice?
