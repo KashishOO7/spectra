@@ -34,7 +34,7 @@ def severity_emoji(level: str) -> str:
 
 def build_issue_body(report: dict, validate_output: str) -> str:
     lines = []
-    lines.append(f"# Spectra Audit Report — {report['date']}\n")
+    lines.append(f"# Spectra Audit Report: {report['date']}\n")
     lines.append(
         f"**Items scanned:** {report['item_count']}  \n"
         f"**Findings:** {report['finding_count']}\n"
@@ -65,7 +65,7 @@ def build_issue_body(report: dict, validate_output: str) -> str:
             lines.append(f"## {label}\n")
             for f in check_findings:
                 emoji = severity_emoji(f["level"])
-                lines.append(f"- {emoji} **{f['id']}** — {f['detail']}")
+                lines.append(f"- {emoji} **{f['id']}**: {f['detail']}")
                 lines.append(f"  `{f['file']}`\n")
             lines.append("")
 
@@ -128,7 +128,7 @@ def main():
     report = load_report()
     validate_output = load_validate_output()
     finding_count = report.get("finding_count", 0)
-    title = f"[Audit] Spectra content audit — {report['date']} ({finding_count} finding{'s' if finding_count != 1 else ''})"
+    title = f"[Audit] Spectra content audit: {report['date']} ({finding_count} finding{'s' if finding_count != 1 else ''})"
     body = build_issue_body(report, validate_output)
     post_issue(title, body)
 
