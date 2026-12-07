@@ -1,7 +1,7 @@
 ---
 id: ai-phishing-detect-001
 schema_version: 1.0.0
-version: 1.2.0
+version: 1.3.0
 title: Check who a message is really from, however well written
 category: ai_threats
 subcategory: ai_phishing_detection
@@ -67,21 +67,37 @@ verified_by:
   - org:arxiv.org
 sources:
   - url: https://arxiv.org/abs/2305.06972
-    title: Spear Phishing With Large Language Models — Julian Hazell
+    title: 'Spear Phishing With Large Language Models: Julian Hazell'
     type: primary
     accessed: '2026-09-02'
   - url: https://support.google.com/mail/answer/180707?hl=en
     title: Check if your Gmail message is authenticated - Gmail Help
     type: supporting
     accessed: '2026-09-27'
-  - url: https://www.acma.gov.au/about-register
-    title: About the register | ACMA
-    type: supporting
-    accessed: '2026-09-27'
   - url: https://www.fcc.gov/consumers/guides/spoofing
     title: Caller ID Spoofing | Federal Communications Commission
     type: supporting
     accessed: '2026-09-27'
+  - url: https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/password-managers
+    title: 'NCSC: Top tips for staying secure online, Managing your passwords'
+    type: supporting
+    accessed: '2026-11-28'
+  - url: https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams
+    title: 'FTC Consumer Advice: How To Recognize and Avoid Phishing Scams'
+    type: supporting
+    accessed: '2026-11-28'
+  - url: https://consumer.ftc.gov/articles/how-avoid-scam
+    title: 'FTC Consumer Advice: How To Avoid a Scam'
+    type: supporting
+    accessed: '2026-11-28'
+  - url: https://www.ic3.gov/PSA/2022/PSA221221
+    title: 'FBI IC3: Cyber Criminals Impersonating Brands Using Search Engine Advertisement Services to Defraud Users'
+    type: supporting
+    accessed: '2026-12-06'
+  - url: https://www.ncsc.gov.uk/collection/passwords/password-manager-buyers-guide
+    title: "Password managers: buyers guide: NCSC"
+    type: supporting
+    accessed: '2026-12-07'
 emotional_register: null
 tags:
   - behavioral
@@ -89,6 +105,10 @@ tags:
 created_at: '2026-02-25'
 created_by: github:KashishOO7
 changelog:
+  - version: 1.3.0
+    date: '2026-11-28'
+    changes: Rewritten in the comic voice after a gap pass, five readers, a gatekeeper and the sources opened; one thing at a time.
+    author: github:@KashishOO7
   - version: 1.2.0
     date: '2026-10-21'
     changes: Rewritten so each block opens on the reader's situation, then what to do, then an example.
@@ -102,22 +122,34 @@ lookups:
 ---
 
 ## Why
-Anyone can give an AI tool what you have posted publicly, like your job, your employer or last week's trip, and get back a scam message written for you. Say you posted about a trip last week: a message arrives that names the trip, says it is from your airline, and asks you to confirm your card details through a link. In a study, a researcher used AI to write a personal scam email for each of more than 600 members of a national parliament, to test how easily it could be done. Each email cost almost nothing to produce, and simple instructions were enough to bypass the AI's built-in protections against this.
+Many scam messages had bad spelling and a greeting like "Dear customer" that could be for anyone. Now AI tools write them for scammers with no mistakes. They can also add real details about you, like things you have posted publicly. In one study, AI wrote a personal scam email for each of over 600 politicians, for almost nothing each.
 ## What
-AI tools now write scam messages with correct spelling, and they can use your real name, so a well-written message is no longer a sign that it is genuine. So check who a message is really from and how it reached you, not how well it is written. Scam messages used to be easy to spot because they had spelling mistakes and began with a general greeting like "Dear customer".
+A message with perfect spelling and your real details can still be a scam. Its link, attachment, number and reply address can all lead to the scammer. So check with the company itself, never through the message.
 ## How
 ### all
 Do this
-Check where a message came from before you act on it, even when it is well written.
+When a message asks you to click, pay, sign in or send details, don't use anything in it. Open the company's own app, type its web address yourself, or call the number on your card, and check there.
 
-How to see who really sent it
-The name shown at the top of a message proves nothing on its own: on an email the sender types it in, and on a text or call the number behind it can be faked.
-- Email: read the whole address, including the part after the @. On a phone it is often hidden until you tap the sender's name, or the details link under it. Scammers often use a lookalike address that changes one letter or adds a word, and reading it closely catches many of those. A correct address is still not proof. The account may have been broken into, and some messages carry a forged address. Some email apps show a question mark or a warning beside the sender when they cannot confirm who sent it.
-- Text message or call: the name or number shown can be faked, even to match a company or a person you have saved, and a scam text can appear in the same conversation as real ones from that company. In some countries, company names on texts are registered, and a text from an unregistered name is marked as unverified.
-- Chat apps: anyone can make an account with any name and photo.
-So never check a message using anything inside it: do not open its link, call its number or reply to it. Contact the organisation yourself.
+Who really sent it?
+Anyone can type any name as the sender.
+- Email: tap the sender's name to see the address. A fake address can look very close to the real one, so read all of it.
+- Some email apps put a question mark by a sender they couldn't check. If there's no mark, that still doesn't prove it's real.
+- Texts, calls and chats: the name, number and photo can be faked.
+
+Searching for a company's website
+Criminals pay for adverts in search results that lead to copies of real sites. The copy's web address has a small typo or one letter changed.
+- Before you open a result, read its whole web address.
+- If you know the address, type it yourself.
+- An ad blocker, a browser extension that hides adverts, also hides them in search results.
+
+If you use a password manager
+It normally fills in your password only on the real website. If it offers nothing on a page that looks like your bank, check the web address before you type anything.
+
+Already clicked or typed something?
+- If you typed a password, change it on the real site and anywhere else you used it.
+- If you gave card or bank details, call your bank now to block the card.
+- If you opened an attachment on a computer, run a full scan with its built-in security app, like Windows Security.
+- Report the message as phishing in your app.
 
 Test it
-Next time a message says there is a problem with an account, do not use its link.
-Open the company's own app, or type its web address yourself, or use your saved bookmark.
-Sign in there and look for the problem the message described, such as a blocked payment or a locked account. If your account shows no sign of it, do not trust the message, and do not use its link.
+Next time a message says an account has a problem, open the company's app yourself instead and sign in. If there's no problem there, don't trust the message.
