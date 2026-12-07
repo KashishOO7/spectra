@@ -8,8 +8,7 @@ export interface IncidentPlaybook {
   title: string;
   subtitle: string;
   severity: 'critical' | 'high';
-  immediateSteps: string[];
-  simpleSteps: string[];
+  steps: string[];
   relatedItemIds: string[];
   doNotText: string;
 }
@@ -48,6 +47,12 @@ const DECIDED: Decided[] = [
     relatedItemIds: ['auth-2fa-001', 'auth-password-manager-001', 'human-urgency-001', 'human-verify-001']
   },
   {
+    id: 'child_contacted',
+    icon: '◎',
+    severity: 'critical',
+    relatedItemIds: ['guardian-manipulation-001', 'guardian-gaming-chat-001', 'guardian-social-privacy-001']
+  },
+  {
     id: 'data_breach',
     icon: '●',
     severity: 'high',
@@ -55,7 +60,7 @@ const DECIDED: Decided[] = [
   }
 ];
 
-const notes = notesFor(playbooks, 'wiki/playbooks', DECIDED.map(d => d.id), ['title', 'subtitle', 'do-not', 'technical', 'plain']);
+const notes = notesFor(playbooks, 'wiki/playbooks', DECIDED.map(d => d.id), ['title', 'subtitle', 'do-not', 'steps']);
 
 export const INCIDENT_PLAYBOOKS: IncidentPlaybook[] = DECIDED.map(decided => {
   const note = notes[decided.id];
@@ -64,7 +69,6 @@ export const INCIDENT_PLAYBOOKS: IncidentPlaybook[] = DECIDED.map(decided => {
     title: text(note, 'title'),
     subtitle: text(note, 'subtitle'),
     doNotText: text(note, 'do-not'),
-    immediateSteps: plainLines(note, 'technical'),
-    simpleSteps: plainLines(note, 'plain')
+    steps: plainLines(note, 'steps')
   }));
 });
