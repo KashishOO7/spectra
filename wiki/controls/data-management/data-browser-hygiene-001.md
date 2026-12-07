@@ -59,11 +59,11 @@ verified_by:
   - org:eff.org
 sources:
   - url: https://privacyguides.org/en/desktop-browsers/
-    title: Desktop Browsers — Privacy Guides
+    title: 'Desktop Browsers: Privacy Guides'
     type: primary
     accessed: '2026-03-04'
   - url: https://ssd.eff.org/module/how-to-manage-your-digital-footprint
-    title: How to Manage Your Digital Footprint — EFF Surveillance Self-Defense
+    title: 'How to Manage Your Digital Footprint: EFF Surveillance Self-Defense'
     type: supporting
     accessed: '2026-03-06'
   - url: https://coveryourtracks.eff.org/learn
@@ -78,6 +78,10 @@ sources:
     title: Browse the web privately in Safari on iPhone - Apple Support
     type: supporting
     accessed: '2026-10-18'
+  - url: https://support.google.com/chrome/answer/187443?hl=en
+    title: "Install and manage extensions | Google Chrome Help"
+    type: supporting
+    accessed: '2026-12-04'
 emotional_register: null
 tags:
   - privacy_preserving
@@ -98,20 +102,20 @@ lookups:
 ---
 
 ## Why
-When you open a website, its advertising code and hidden trackers can make your browser contact dozens of other companies, and each one learns something about you, such as your settings and your time zone. Say you open a news article: before you have read a line, your browser has told dozens of other companies that you were there. Those companies link your visits into a profile, using cookies or browser fingerprinting, which recognises your browser by its settings even without cookies.
+When you open a website, its advertising code and hidden trackers can send requests from your browser to dozens of other companies, and each company learns something about you, such as your settings and your time zone. Say you open a news article: before you have read a line, dozens of other companies receive a request saying you were there. Those companies link your visits into a profile, using cookies or browser fingerprinting, which recognises your browser by its settings even without cookies.
 ## What
-When you open a website, trackers tell other companies which sites you visit. So turn your browser's tracking protection up, and add a content blocker. How much a browser blocks by default differs from one to another, and most let you turn that protection up. A content blocker added to the browser blocks many trackers on top of that. To choose a browser or a blocker, see the guides.
+When you open a website, trackers tell other companies which sites you visit. So turn your browser's tracking protection up, and add a content blocker. How much a browser blocks by default differs from one to another, and most let you turn that protection up. A content blocker added to the browser blocks many trackers on top of that. To choose a browser or a blocker, see the guide listed under Where.
 ## How
 ### all
 Do this
 Turn your browser's tracking protection up to its strictest setting, then add a content blocker.
 
 Where to look
-Open the browser's settings and look under Privacy. Browsers call it tracking protection, tracking prevention, prevent cross-site tracking, or blocking third-party cookies. Choose the strictest setting offered. For Safari on an iPhone, the setting is in the phone's Settings app, under Safari.
+Open the browser's settings and look under Privacy. Browsers call it tracking protection, tracking prevention, prevent cross-site tracking, or blocking third-party cookies. Where there is a choice of levels, choose the strictest one. For Safari on an iPhone, the setting is in the phone's Settings app, under Apps, then Safari: turn on Prevent Cross-Site Tracking.
 
 Adding a content blocker
-A content blocker is a small add-on you install into the browser itself, from the browser's own add-ons or extensions page. On a computer, open the browser's menu and look for Extensions or Add-ons. On a phone, only some browsers allow add-ons at all.
-The guide below lists recommended ones. Install one, not several, since they do the same job.
+A content blocker is a small add-on you install into the browser itself, from the browser's own add-ons or extensions page. On a computer, open the browser's menu and look for Extensions or Add-ons. On a phone, some browsers do not allow add-ons.
+The guide below lists recommended ones. Use one blocker. Extra add-ons can become part of your browser's fingerprint and make it easier to recognise.
 
 If a site breaks
 Turn protection down for that one site rather than switching it off everywhere.
