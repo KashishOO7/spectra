@@ -75,7 +75,7 @@ verified_by:
   - org:eff.org
 sources:
   - url: https://ssd.eff.org/module/how-to-get-to-know-android-privacy-and-security-settings
-    title: Android Privacy and Security Settings — EFF Surveillance Self-Defense
+    title: 'Android Privacy and Security Settings: EFF Surveillance Self-Defense'
     type: primary
     accessed: '2026-04-01'
   - url: https://ssd.eff.org/module/protecting-yourself-social-networks
@@ -86,6 +86,18 @@ sources:
     title: Find & erase your Google Search history - Google Search Help
     type: supporting
     accessed: '2026-09-27'
+  - url: https://support.google.com/accounts/answer/10549751
+    title: "Turn activity settings on or off: Google Account Help"
+    type: supporting
+    accessed: '2026-12-07'
+  - url: https://support.google.com/accounts/answer/6139018
+    title: "Find and control your Web & App Activity: Google Account Help"
+    type: supporting
+    accessed: '2026-12-07'
+  - url: https://support.google.com/My-Ad-Center-Help/answer/12155764
+    title: "Customize your ads experience: My Ad Center Help"
+    type: supporting
+    accessed: '2026-12-07'
 emotional_register: null
 tags:
   - free
@@ -108,9 +120,9 @@ lookups:
 ---
 
 ## Why
-The accounts you sign in with know more about you than any single app, because they see you across all of it. Say your main account keeps your search history, the places you have been and your voice recordings. Anyone who gets into that account gets all of it, not just the login, and what is shared with advertisers cannot be taken back. That holds whichever provider you use, which is why the fix is the same everywhere: open the dashboard and see for yourself.
+The companies behind the accounts you sign in with can see more of what you do than any single app. Say your main account keeps your search history and the places you have been. Anyone who gets into that account gets all of it, not just the login. That is true of the big account providers, though the settings differ, so open the dashboard and see for yourself.
 ## What
-The big account providers keep a history of what you do and use it to pick ads, and you will not know what is switched on until you look. So open the privacy dashboard or privacy check-up of the accounts you use most, and switch off what you never chose. The settings for activity history, ad personalisation, location history and voice recordings are usually there, and some accounts also have one for whether your data is used to train AI.
+The big account providers keep a history of what you do and use it to pick ads, and you will not know what is switched on until you look. So open the privacy dashboard or privacy check-up of the accounts you use most, and switch off what you never chose. The settings for activity history, ad personalisation, location history and voice recordings are usually there.
 ## How
 ### all
 Do this
@@ -124,12 +136,12 @@ Start with your main email and the main account your phone signs in to, such as 
 
 What to turn off
 - Ads picked for you, also called personalised ads, interest-based ads, or ads based on your activity.
-- History keeping: web and app activity, location history, voice recordings, watch and search history. Turn off the ones you do not use. Turning history off stops new history being kept but does not delete what is already stored, and it also turns off the suggestions built from it, and deleting is permanent, so for history you do use, choose automatic deletion of older activity where the account offers it.
+- History keeping: web and app activity, location history, voice recordings, watch and search history. Turn off the ones you do not use. Turning that off stops new history being kept, but it does not delete what is already stored. It also turns off the suggestions built from it. Deleting removes it from your view, though some data may be kept for legal or business reasons, so for history you do use, choose automatic deletion of older activity if the account offers it.
 - Activity shared between the different products you use under one account.
 - Sharing with partners and advertisers.
 
 Leave these alone
-Sign-in alerts, and your recovery phone number and email. Alerts tell you about new or unusual sign-ins, so you notice one that is not yours, and the recovery number and email are how you get back in if you are locked out, so keep all of them.
+Do not change the sign-in alerts, or your recovery phone number and email. Alerts tell you about new or unusual sign-ins, so you notice one that is not yours. The recovery number and email are how you get back in if you are locked out.
 
 Test it
-Find the ad settings page in one of them. If it lists interests you never picked, ads are still being aimed at you.
+Find the ad settings page in one of them. If it shows topics you never picked, ads may be chosen for you from them.
