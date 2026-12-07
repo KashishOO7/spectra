@@ -26,6 +26,7 @@ export default {
           2: token('surface-2')
         },
         border: token('border'),
+        line: token('line'),
         muted: token('muted'),
         dim: token('dim'),
         body: token('body'),
@@ -54,7 +55,8 @@ export default {
         }
       },
       fontFamily: {
-        sans: ['Public Sans', 'system-ui', 'sans-serif'],
+        sans: ['Atkinson Hyperlegible Next', 'system-ui', 'sans-serif'],
+        display: ['Bricolage Grotesque', 'system-ui', 'sans-serif'],
         mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Consolas', 'monospace']
       },
       backgroundImage: {
