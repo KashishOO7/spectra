@@ -63,7 +63,7 @@ multiplier_reasons:
   data_broker: 'Apps with location access are a main source of the location data brokers buy and sell.'
   domestic_government: 'Location data from apps can be bought or requested, so a small rise.'
   foreign_government: 'No particular rise; a foreign service has better ways in.'
-  ai_automated: 'Copied voices and faces come from public recordings and photos, not from app permissions, so no rise. Was 1.5 until 2026-10-19.'
+  ai_automated: 'Cloned voices and deepfakes come from public recordings and photos, not from app permissions, so no rise. Was 1.5 until 2026-10-19.'
 compensating_controls: []
 depends_on: []
 related_items:
@@ -78,11 +78,11 @@ verified_by:
   - org:privacyguides.org
 sources:
   - url: https://ssd.eff.org/module/how-to-get-to-know-android-privacy-and-security-settings
-    title: Android Privacy and Security Settings — EFF Surveillance Self-Defense
+    title: 'Android Privacy and Security Settings: EFF Surveillance Self-Defense'
     type: primary
     accessed: '2026-03-06'
   - url: https://privacyguides.org/en/android/
-    title: Android — Privacy Guides
+    title: 'Android: Privacy Guides'
     type: supporting
     accessed: '2026-02-25'
   - url: https://support.google.com/android/answer/9431959
@@ -120,25 +120,23 @@ lookups:
 ---
 
 ## Why
-An app you allow to use your camera, microphone, location, contacts or photos can use them whenever that permission lets it, and some apps ask for more than they need to work. Say a torch app asks for your location and your contacts: it can use both whenever the permission lets it, though a torch needs neither. Taking back what an app does not need limits what it can collect about you.
+An app you allow to use your camera, microphone, location, contacts or photos can use them any time you have allowed. Some apps ask for more than they need. A flashlight app that asks for your location and contacts needs neither.
 ## What
-An app you allow to use your camera, microphone or location can use it whenever the permission lets it, even if it does not need it to work. So go through the apps on your phone and turn off camera, microphone, location, contacts and photo access for any app that does not need it to do its job. Your phone can also show you which apps used them recently.
+Go through the apps on your phone and turn off camera, microphone, location, contacts and photo access for any app that doesn't need it.
 ## How
 ### all
 Do this
-Go through the apps on your phone and take back the permissions they do not need.
+Go through the apps on your phone and take back the permissions they don't need.
 
 Where to find them
 - iPhone: search Settings for Privacy & Security, then tap Camera, Microphone, Location Services or Contacts to see which apps have each.
 - Android: search Settings for Permission manager, then tap a permission to see which apps have it.
 
 The question to ask
-If you cannot say why an app needs your camera, microphone, contacts or location to do its actual job, turn it off.
-A torch app does not need to know where you are.
-If a feature you use stops working, turn that permission back on in the same place.
+If you cannot say why an app needs a permission to do its job, turn that permission off. If a feature you use stops working, turn that permission back on in the same place.
 
 Location especially
-Change location from always to only while you are using the app. Very few apps need it when you are not using them.
+Change location from Always to only while using the app, or Ask every time. Very few apps need your location when you're not using them.
 
 Test it
 Your phone can show which apps used your camera, microphone or location recently.
