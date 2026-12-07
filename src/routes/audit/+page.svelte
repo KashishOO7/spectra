@@ -16,6 +16,7 @@
     backfillImplementedVersions
   } from '$lib/engine/store.js';
   import { scoreAssessment } from '$lib/engine/scoring.js';
+  import { upNext } from '$lib/engine/next.js';
   import { buildIndex, route } from '$lib/engine/router.js';
   import { deserializeGraph } from '$lib/content/deserialize.js';
   import { assessment, profileVersion } from '$lib/engine/session.js';
@@ -53,7 +54,6 @@
   let isReconfiguring = false;
 
   let incidentScenario: string | null = null;
-  let isSimpleMode = true;
 
   let easyMode = true;
 
@@ -107,6 +107,8 @@
     return [...result.all_items];
   })();
 
+  $: upNextId = result ? (upNext(orderedItems)?.id ?? null) : null;
+
   $: routerIndex = graph ? buildIndex(graph) : null;
   $: routed = searchQuery.trim().length > 1 && routerIndex
     ? route(searchQuery, routerIndex, { maxItems: 5 })
@@ -135,35 +137,42 @@
     if ($page.url.searchParams.get('view') === 'quiz') { await goto('/quiz', { replaceState: true }); return; }
     if ($page.url.searchParams.get('view') === 'results') { await goto('/you', { replaceState: true }); return; }
 
-    const urlMode = $page.url.searchParams.get('mode');
-    if (urlMode === 'incident') mode = 'incident';
-    else if (urlMode === 'guardian') mode = 'guardian';
+    try {
+      const urlMode = $page.url.searchParams.get('mode');
+      if (urlMode === 'incident') mode = 'incident';
+      else if (urlMode === 'guardian') mode = 'guardian';
 
-    const from = $page.url.searchParams.get('from');
+      const from = $page.url.searchParams.get('from');
 
-    profile = await loadProfile();
-    if (!profile) {
-      profile = createDefaultProfile();
-      await saveProfile(profile);
+      profile = await loadProfile();
+      if (!profile) {
+        profile = createDefaultProfile();
+        await saveProfile(profile);
+      }
+      easyMode = profile.easy_mode ?? true;
+
+      await backfillImplementedVersions(id => graph.items.get(id)?.version);
+      profile = (await loadProfile()) ?? profile;
+
+      if (from === 'harms') prefilledHarms = [...(profile.harms ?? [])];
+
+
+      const savedPlatforms = (profile.platforms ?? []).filter(p => p !== 'all') as Platform[];
+      if (savedPlatforms.length > 0) activePlatform = savedPlatforms[0];
+
+      recalculate();
+
+      if (mode === 'incident') {
+        view = 'incident';
+      }
+    } catch {
+      profile = profile ?? createDefaultProfile();
+      easyMode = profile.easy_mode ?? true;
+      recalculate();
+    } finally {
+      loading = false;
     }
-    easyMode = profile.easy_mode ?? true;
 
-    await backfillImplementedVersions(id => graph.items.get(id)?.version);
-    profile = (await loadProfile()) ?? profile;
-
-    if (from === 'harms') prefilledHarms = [...(profile.harms ?? [])];
-
-
-    const savedPlatforms = (profile.platforms ?? []).filter(p => p !== 'all') as Platform[];
-    if (savedPlatforms.length > 0) activePlatform = savedPlatforms[0];
-
-    recalculate();
-
-    if (mode === 'incident') {
-      view = 'incident';
-    }
-
-    loading = false;
     const asked = takeAsk();
     if (asked) searchQuery = asked;
     await tick();
@@ -266,6 +275,7 @@
   async function reverifyItem(itemId: string) {
     const item = graph.items.get(itemId);
     if (!item) return;
+    await markImplemented(itemId, true, item.version);
     await addTimelineEvent({
       type: 'implemented',
       item_id: itemId,
@@ -318,13 +328,12 @@
       if (fromItem) {
         navHistory = [...navHistory, { id: fromId, title: fromItem.title, category: fromItem.category }];
       }
-
-      selectedCategory = 'all';
-    } else if (category) {
-      selectedCategory = category;
     }
+    searchQuery = '';
+    selectedCategory = !category || fromId ? 'all' : category;
     view = 'checklist';
     queueOpen = true;
+    if (isSkipped(id)) skippedOpen = true;
     await tick();
     if (!expandedItems.has(id)) {
       expandedItems.clear();
@@ -335,7 +344,8 @@
     }
     expandedItems = expandedItems;
     await tick();
-    const el = document.getElementById(`item-${id}`) ?? document.getElementById('action-card');
+    const el = document.getElementById(`item-${id}`)
+      ?? (id === upNextId ? document.getElementById('action-card') : null);
     if (el) {
       el.scrollIntoView({ behavior: 'smooth', block: 'center' });
       highlightedItem = id;
@@ -375,6 +385,7 @@
   }
 
   let queueOpen = false;
+  let skippedOpen = false;
 
   let expandedPlatforms = new Set<string>();
   function togglePlatformExpand(id: string) {
@@ -421,7 +432,6 @@
 {:else if view === 'incident'}
 <IncidentView
   bind:incidentScenario
-  bind:isSimpleMode
   {graph}
   implemented={profile?.implemented ?? {}}
   onScrollToItem={scrollToItem}
@@ -435,8 +445,9 @@
   {toggleItem} {toggleSkip} {toggleSnooze} {toggleExpand} {toggleDetails} {togglePlatformExpand} {orderedItems}
   {toggleEasyMode} {startReconfigure} {prefilledHarms}
   {searchRefused} {routedOutsideList}
+  sceneIds={data.sceneIds}
   bind:selectedCategory bind:searchQuery bind:itemPlatformTab
-  bind:noteValues bind:navHistory bind:queueOpen
+  bind:noteValues bind:navHistory bind:queueOpen bind:skippedOpen
   onViewIncident={() => view = 'incident'} />
 {/if}
 
