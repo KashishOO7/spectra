@@ -59,49 +59,53 @@ verified_by:
   - org:privacyguides.org
 sources:
   - url: https://privacyguides.org/en/data-broker-removals/
-    title: Data Removal Services — Privacy Guides
+    title: 'Data Removal Services: Privacy Guides'
     type: primary
     accessed: '2026-03-04'
   - url: https://www.eff.org/deeplinks/2025/09/opt-out-october-daily-tips-protect-your-privacy-and-security
-    title: 'Opt Out October: Daily Tips to Protect Your Privacy — EFF'
+    title: 'Opt Out October: Daily Tips to Protect Your Privacy: EFF'
     type: supporting
     accessed: '2026-03-05'
   - url: https://onlineharassmentfieldmanual.pen.org/protecting-information-from-doxing/
-    title: Managing Your Online Footprint and Protecting from Doxing — PEN America
+    title: 'Managing Your Online Footprint and Protecting from Doxing: PEN America'
     type: supporting
     accessed: '2026-09-25'
   - url: https://www.consumerreports.org/electronics/personal-information/services-that-delete-data-from-people-search-sites-review-a2705843415/
-    title: Services That Delete Your Data From People-Search Sites Don't Work Very Well, Study Finds — Consumer Reports
+    title: "Services That Delete Your Data From People-Search Sites Don't Work Very Well, Study Finds: Consumer Reports"
     type: supporting
     accessed: '2026-09-25'
   - url: https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/right-to-erasure/
-    title: Right to erasure — ICO
+    title: 'Right to erasure: ICO'
     type: supporting
     accessed: '2026-09-25'
   - url: https://oag.ca.gov/privacy/ccpa
-    title: California Consumer Privacy Act (CCPA) — State of California Department of Justice
-    type: supporting
-    accessed: '2026-09-25'
-  - url: https://privacy.ca.gov/drop/how-drop-works/
-    title: How DROP works — privacy.ca.gov
+    title: 'California Consumer Privacy Act (CCPA): State of California Department of Justice'
     type: supporting
     accessed: '2026-09-25'
   - url: https://www.government.nl/faq/how-do-i-prevent-a-copy-of-my-id-being-used-for-fraudulent-activities
-    title: How do I prevent a copy of my ID being used for fraudulent activities? — Government.nl
+    title: 'How do I prevent a copy of my ID being used for fraudulent activities?: Government.nl'
     type: supporting
     accessed: '2026-09-28'
   - url: https://en.wikipedia.org/wiki/Machine-readable_passport
-    title: Machine-readable passport — Wikipedia
+    title: 'Machine-readable passport: Wikipedia'
     type: supporting
     accessed: '2026-09-28'
   - url: https://en.wikipedia.org/wiki/PDF417
-    title: PDF417 — Wikipedia
+    title: 'PDF417: Wikipedia'
     type: supporting
     accessed: '2026-09-28'
   - url: https://support.apple.com/guide/preview/annotate-a-pdf-prvw11580/mac
-    title: Annotate a PDF in Preview on Mac — Apple Support
+    title: 'Annotate a PDF in Preview on Mac: Apple Support'
     type: supporting
     accessed: '2026-09-28'
+  - url: https://privacy.ca.gov/drop/
+    title: "DROP: Delete Request and Opt-out Platform: California Privacy Protection Agency"
+    type: supporting
+    accessed: '2026-12-07'
+  - url: https://www.privacyguides.org/en/data-broker-removals/
+    title: "Data broker removals: Privacy Guides"
+    type: supporting
+    accessed: '2026-12-07'
 emotional_register: null
 tags:
   - privacy
@@ -124,31 +128,31 @@ changelog:
 ---
 
 ## Why
-A search for your name and town can bring up a people-search site showing your home address, your phone number and the names of your relatives, often for free. Stalkers, scammers and identity thieves can start from that one page.
-
+A search for your name and town can bring up a people-search site (also called a data broker) showing your home address, your phone number and the names of your relatives, often for free. Stalkers, scammers and identity thieves can start from that one page.
 ## What
-A people-search site can show your address, phone number and relatives' names to anyone who types in your name. So ask those sites to remove the page about you. People-search sites collect details about people from public records, other websites and other companies. Which of these sites list you depends on the country you live in, so search your own name to find them. Removing your page is free, and it usually has to be done again later, because the sites keep collecting new records and a removed page can reappear.
+Ask those sites to remove the page about you. It's usually free. It often has to be done again, because the sites keep collecting new records.
 ## How
 ### all
 Do this
-Search your full name in quotes, followed by your town. Note each people-search site that shows your address or phone number.
-One company often runs several sites, so one opt-out can remove you from all of them.
-On each site that lists you, look for a link with words like opt out, remove or privacy, often at the bottom of the page.
-If you cannot find one, search the site's name with the words opt out, and use only a result on that site's own web address. Search results can show adverts and look-alike sites first.
-Open the page about you and copy its web address. Then fill in the site's opt-out form. Many forms ask for the web address of your page, and an email address or phone number to confirm the request.
+Search your full name in quotes with your town. On each people-search site that shows your address or phone number, find the opt-out link on that site. In its form, paste your page's web address from the address bar.
 
-Before you send a request
-The site's own opt-out is usually free, and most do not ask you to make an account or buy anything to use it.
-Send a request only to a site that already lists you, so you do not give your details to a site that did not have them.
-Some sites will not remove you without a copy of your ID. The copy tells the site more about you than it may already have, so you can decide to leave that site out, though your page there then stays up.
-If you send one, cover the ID number, your photo and your signature with strips of paper before you take the photo. Many IDs repeat the number in two or three lines of letters, numbers and < signs along the bottom, or in a barcode on the back, so cover those too.
-A black box drawn over a PDF with a markup tool can often be moved off again after the file is saved, so paper over the card itself is safer.
-Write across the copy the site's name, the date, and that it is only for removing your page, so the copy is harder to use for anything else.
-A paid removal service sends these requests for you and repeats them, which saves you the work, but it can only reach the sites it covers.
-In a Consumer Reports test that tried to remove 32 volunteers' details from 13 people-search sites, requests sent by hand had removed more after four months than any of the seven paid services tested.
+Finding the form
+- Some companies run several sites, and one opt-out may cover them all.
+- If you cannot find a link, search the site's name with opt out, and open only a result on that site's own web address.
 
-Test it
-Search your name and town again a few weeks after you send the requests. If a page about you is still there, or a new site lists you, send an opt-out to that site. After that, search again about twice a year, or more often if someone is trying to find you, because removed pages can come back.
+Before you send
+- A site's own opt-out is usually free. Some may ask for an email address to confirm, so use a separate one if you have it.
+- Ask only sites that already show a page about you.
+- Some sites want a copy of your ID. You can skip them, but your page there stays up.
+
+If you send a copy of your ID
+- Before you take the photo, cover the ID number, photo and signature with paper. On a passport, also cover the lines of < signs along the bottom; on a card, any barcode.
+- Use paper: a black box added in an app can often be removed.
+- Write the site's name and the date across the copy.
+
+Check it worked
+Search again a few weeks later. If your page is still up, or a site now shows one, send an opt-out to that site. Then search about twice a year. A paid service sends requests for you, but only to sites it covers. In a Consumer Reports test, requests sent by hand removed more after four months than each of seven paid services.
+
 ## By situation
 ### known_person_risk
 If someone is trying to find you now
