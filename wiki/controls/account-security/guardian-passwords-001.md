@@ -58,7 +58,7 @@ verified_by:
   - org:eff.org
 sources:
   - url: https://ssd.eff.org/module/creating-strong-passwords
-    title: Creating Strong Passwords — EFF Surveillance Self-Defense
+    title: 'Creating Strong Passwords: EFF Surveillance Self-Defense'
     type: primary
     accessed: '2026-03-06'
 emotional_register: null
@@ -80,7 +80,7 @@ lookups:
 ---
 
 ## Why
-If your child uses one password everywhere, anyone who learns it, from a friend they told or a website that leaked it, can get into every account that uses it and asks for nothing more than the password, including their email and games.
+If your child uses one password everywhere, anyone who learns it can get into every account that uses it and asks for nothing more than the password, including their email and games. They could learn it from a friend the child told, or from a website that leaked it.
 ## What
 Sit with your child and give each of their accounts its own password, kept in a password manager so they do not have to remember most of them.
 ## How
@@ -89,18 +89,19 @@ Do this
 Help your child use a different password for every account, kept in one place.
 
 How
-The password manager already built into your phone or browser is enough for a younger child.
-An older teen who wants their own may prefer one they control.
+A built-in password manager is a simple start. Check that it locks with the device and is not shared.
+If an older teen wants their own password manager, help them choose one with their own account and a strong master password.
 Sit with them for the first few. After that they carry on, because it is easier than remembering.
 
 What to teach
-Let the password manager make each password, so no two are the same.
-For the few passwords they have to remember, such as the one for their email and the one that opens a separate password manager, use a passphrase of six random words. Write them down and keep them somewhere safe at home. Some password managers cannot reset a forgotten password, and everything saved in the manager is then lost.
-A password is not something to share with friends.
+- Let the password manager make each password, so no two are the same.
+- They will still need to remember a few passwords, like the one for their email and the one that opens a separate password manager. Make each one a passphrase of six random words. Write them down and keep them with your important documents at home. Some password managers cannot reset a forgotten password, and everything saved in the manager is then lost.
+- Turn on two-factor authentication for their email and for the password manager, if it offers it.
+- A password is not something to share with friends.
 
 Test it
 Ask your child what happens if their game account leaks.
-If the answer is that someone would have their email too, there is still work to do.
+If they say someone would get into their email too, you still have more to do.
 ## Where
 ### res-guide-passwords-001
 lists recommended password managers, synced and offline.
