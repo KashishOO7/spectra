@@ -8,7 +8,7 @@ Your own record of what you have completed and when, kept in your browser. Nothi
 Your journey
 
 ## lead
-What you have done so far, recorded only in this browser.
+This shows what you have done so far. It is recorded only in this browser.
 
 ## continue
 - [Continue your playbook →](/audit)
@@ -20,10 +20,7 @@ Loading your journey…
 Nothing here yet
 
 ## empty
-When you mark a step as done, or play a round of Real or scam or the quiz, it shows here.
-
-## empty-start
-- [Open your playbook →](/audit)
+Each time you mark a step as done, or play a round of Real or scam or the quiz, a new entry appears here.
 
 ## items-done
 steps done
