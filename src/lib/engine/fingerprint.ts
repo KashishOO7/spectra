@@ -75,6 +75,7 @@ export interface ProfileFingerprint {
   implemented: Record<string, boolean>;
   skipped: Record<string, string>;
   snoozed: Record<string, string>;
+  setupOnly?: boolean;
   mappedTracks: Array<{ from: string; to: Track }>;
 }
 
@@ -220,26 +221,29 @@ export function decodeFingerprint(code: string): ProfileFingerprint | null {
   if (bytes[0] !== FINGERPRINT_VERSION) return null;
 
   const isSetupOnly = bytes.length === SETUP_CODE_BYTES;
-  const expected = isSetupOnly ? SETUP_CODE_BYTES : 1 + 2 + 1 + 2 + 2 + v2ItemBytes + 1;
-  if (bytes.length !== expected) return null;
+  const oldestV2ItemBytes = itemBytesFor(V2_ITEM_IDS.slice(0, 35));
+  const fixedFullBytes = 1 + 2 + 1 + 2 + 2 + 1;
+  const itemBytes = isSetupOnly ? 0 : bytes.length - fixedFullBytes;
+  if (!isSetupOnly && (itemBytes < oldestV2ItemBytes || itemBytes > v2ItemBytes)) return null;
 
   const body = [...bytes.slice(0, bytes.length - 1)];
   if (checksum(body) !== bytes[bytes.length - 1]) return null;
 
   const harms = unpackBits(V2_HARMS, read(2));
   const tracks = unpackBits(V2_TRACKS, read(1));
-  if (isSetupOnly) return assemble(harms, tracks, [], [], 0n, V2_ITEM_IDS);
+  if (isSetupOnly) return assemble(harms, tracks, [], [], 0n, V2_ITEM_IDS, [], true);
 
   const platforms = unpackBits(PLATFORMS, read(2));
   const adversariesManual = unpackBits(ADVERSARIES, read(2));
-  const items = read(v2ItemBytes);
+  const items = read(itemBytes);
   return assemble(harms, tracks, platforms, adversariesManual, items, V2_ITEM_IDS);
 }
 
 function assemble(
   harms: Harm[], tracks: Track[], platforms: Platform[],
   adversariesManual: AdversaryType[], items: bigint, ids: readonly string[],
-  mappedTracks: Array<{ from: string; to: Track }> = []
+  mappedTracks: Array<{ from: string; to: Track }> = [],
+  setupOnly = false
 ): ProfileFingerprint {
   const implemented: Record<string, boolean> = {};
   const skipped: Record<string, string> = {};
@@ -254,7 +258,7 @@ function assemble(
 
   if (!tracks.includes('general')) tracks.unshift('general');
 
-  return { harms, tracks, platforms, adversariesManual, implemented, skipped, snoozed, mappedTracks };
+  return { harms, tracks, platforms, adversariesManual, implemented, skipped, snoozed, mappedTracks, setupOnly };
 }
 
 export function fingerprintDrift(liveItemIds: string[]): { added: string[]; removed: string[] } {
