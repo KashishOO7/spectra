@@ -1,7 +1,7 @@
 ---
 id: auth-old-accounts-001
 schema_version: 1.0.0
-version: 1.0.0
+version: 1.1.0
 title: Delete accounts you no longer use
 category: account_security
 subcategory: data_deletion
@@ -62,6 +62,10 @@ created_at: '2026-10-19'
 created_by: github:KashishOO7
 changelog:
   - version: 1.1.0
+    date: '2026-11-27'
+    changes: Rewritten in the comic voice after a gap pass and five readers; one thing at a time.
+    author: github:@KashishOO7
+  - version: 1.1.0
     date: '2026-10-21'
     changes: Rewritten so each block opens on the reader's situation, then what to do, then an example.
     author: github:@KashishOO7
@@ -72,27 +76,27 @@ changelog:
 ---
 
 ## Why
-If you opened an account on a website years ago and never used it again, it still holds your name, your email address and perhaps a password you used somewhere else. For example, say you ordered prints from a website once and never went back: it still holds what you gave it that day. If the website is ever broken into, your details and that password are taken with everyone else's, and you may never hear about it.
+Say you bought something from a website once and never went back. That account still has your name, your email address, and maybe a password you use somewhere else. If that website ever gets hacked, your details are stolen along with everyone else's, and you might never hear about it.
 ## What
-An account you no longer use still holds your details, and it can still be broken into. So find the accounts you no longer use and delete them. For example, if you ordered prints from a website once, delete that account: then a break-in at the website finds nothing of yours. Deleting the app from your phone does not close the account: you have to delete the account itself, usually in its settings.
+An account you don't use any more still holds your details, and it can still be hacked. So find the accounts you no longer use and delete them. Deleting an app from your phone doesn't close the account: you delete the account itself, usually in its settings.
 ## How
 ### all
 Do this
-Make a list of the accounts you no longer use, then sign in to each one and delete it.
+Make a list of accounts you don't use any more. Sign in to each one and delete it.
 
 Where to find them
-The passwords saved in your browser, or in a password manager if you use one, show many of the websites you have signed up to.
-Search your email for words such as "welcome to", "new account" or "confirm your email".
-If you signed in to other apps with a social media account, you can see a list of them in its settings. Delete the accounts you no longer use on those apps first, then remove them from that list.
+- The passwords saved in your browser or password manager show many of the sites you signed up to.
+- Search your email for "welcome to", "new account" or "confirm your email".
+- If you signed in to other apps with a social media account, its settings list them. Delete the accounts you don't use on those apps first, then remove them from that list.
 
 Which ones first
-Start with accounts on websites that have had a data breach, and then the ones that hold a card or bank details. Breach monitoring, a step linked below, shows which known data breaches included your email address.
+Start with accounts on sites that have been hacked, then the ones holding a card or bank details. The step [Get a warning when your email is in a leak](/checklist/incident-breach-monitor-001) tells you when your email appears in a known leak.
 
 Before you delete one
-Download anything you want to keep, such as photos or messages, because once a deleted account is gone, you usually cannot get it back.
-Remove any card or bank details saved in the account.
-Check whether you sign in to other apps with this account, using a button such as "Sign in with Google". If you still use any of those apps, set up another way to sign in to them first, such as an email address and password, or deleting the account will lock you out of them.
-Before you delete an email account, go to every account that sends password reset links to that address and change the reset address to one you still use.
+- Download anything you want to keep, like photos or messages. Once it's gone, it usually can't come back.
+- Remove any card or bank details saved in it.
+- If you sign in to other apps with this account, with a button such as "Sign in with...", set up another way to sign in to them first, like an email address and password. If you don't, you won't be able to get into them.
+- Before you delete an email account, change the reset address on every account that sends resets to it.
 
-If you cannot delete one
-Change its password to a new one you use nowhere else, remove whatever details it lets you remove, and keep the new password somewhere safe, such as a password manager.
+If you can't delete one
+Give that account a new password you use nowhere else, remove whatever details it lets you, and keep the password in your password manager.
