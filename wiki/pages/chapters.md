@@ -21,8 +21,8 @@ Smart home
 
 ## stories
 ### lock-your-accounts
-A site you signed up to years ago is broken into, and your password is taken.
-A program tries that password on your email and on other sites.
+A website you joined years ago gets hacked, and your password leaks.
+A hacker tries that password on your email and on other sites.
 With two-factor authentication on, the password alone is not enough to get in.
 ### spot-a-scam
 A message says your account will be closed today unless you act now.
@@ -35,7 +35,7 @@ You ask for your family's secret word, and the caller cannot give it.
 ### protect-your-phone
 Your phone is left behind on a train.
 Whoever picks it up finds a lock screen that asks for your passcode.
-With encryption on, what is stored on the phone cannot be read without that code.
+With encryption on, what is stored on the phone is much harder to read without that code.
 ### who-can-find-you
 Someone searches for your name and your town.
 A people-search site shows your address, phone number and relatives' names.
