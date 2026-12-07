@@ -66,7 +66,7 @@ verified_by:
   - org:privacyguides.org
 sources:
   - url: https://privacyguides.org/en/cloud/
-    title: Cloud Storage — Privacy Guides
+    title: 'Cloud Storage: Privacy Guides'
     type: primary
     accessed: '2026-03-01'
 emotional_register: null
@@ -88,7 +88,7 @@ changelog:
     changes: |
       Major rewrite. Previous version led with Cryptomator, creating a friction gap
       that most users won't clear. New approach: Tier 1 = switch to a zero-knowledge
-      provider by default (Proton Drive, Filen.io, Internxt — all free tiers, E2EE
+      provider by default (Proton Drive, Filen.io, Internxt, all free tiers, E2EE
       by design, zero additional steps). Tier 2 = Cryptomator for users locked into
       existing providers. Tier 3 = self-hosted/CLI. Updated difficulty from 2hr to
       30min (Tier 1 setup is just app install + sign in). Added iCloud Advanced Data
@@ -103,31 +103,31 @@ lookups:
 ---
 
 ## Why
-With many cloud storage services you have to trust the company not to look at your files, because it holds the key that unlocks them. Say you keep your tax papers in a cloud drive like that: anyone who gets the company's copy, through a break-in or a legal demand, can read them too. A service that encrypts your files on your own device before they upload never has that key, so that is the kind to back up to.
+If your phone breaks or is stolen, the photos and messages on it go with it, unless there's a backup. And many cloud backups can be unlocked by the company that stores them. If that company is hacked, your files can be read.
 ## What
-If a backup service holds the key to your files, anyone who gets its copy can read them. So back up your files somewhere the service itself cannot read them. Some services encrypt your files on your own device before they upload, so the company stores copies it cannot read. If yours does not, you can encrypt a folder yourself before it syncs.
+Turn on your phone's backup first. Then, where you can, make it end-to-end encrypted: your files are encrypted on your own phone before they upload, so only your password or recovery key can open them.
 ## How
 ### all
 Do this
-Back up your files somewhere the provider cannot read them.
+Turn on your phone's backup. Then check whether the company can read it.
+
+Turn it on
+- iPhone: search Settings for iCloud Backup and turn it on. Apple can unlock a normal iCloud backup. To stop that, search Settings for Advanced Data Protection, if your iPhone offers it. To use it, you set up either a recovery contact, which is a person you trust, or a recovery key, which is a long code.
+- Android: search Settings for Backup and turn it on.
 
 What to look for
-Wording like end-to-end encrypted, or zero-knowledge, which should mean the provider holds no key to your files. Check that it covers all your files, not only one folder.
-A backup only you can open is lost with its password. Keep that password, and any recovery key the service gives you, where you can reach them without this device.
-If you want to keep the storage you already pay for, encrypt the files yourself before they go up.
-A tool that does this gives you a folder that looks ordinary on your own machine and is unreadable to everyone else. You save into that folder, and the scrambled copy is what gets uploaded. The guide below lists current ones.
+Look for wording like end-to-end encrypted, which means the provider cannot read your files. Check that it covers all your files, not only one folder. If your backup can't do this, the guide below lists tools that encrypt your files before they upload.
+If only you can open the backup, you lose it when you lose the password. Keep that password, and any recovery key the service gives you, where you can reach them without this device.
 
 Also
-Keep one copy somewhere not connected to the internet. A drive in a drawer survives things a cloud account does not, such as a locked account or files deleted by mistake. Turn on the drive's encryption, or anyone who takes it can read it.
+It also helps to keep one copy somewhere not connected to the internet, like a USB stick or an external drive in a drawer, if you have one. It survives a locked account or files deleted by mistake. Turn on the drive's encryption, or anyone who takes it can read it. Keep its password with your recovery key.
 
 Test it
-Look up what the provider does if you forget your password. Search its help pages for forgotten password or password reset.
-If it can restore your files for you, it could read them all along. If it says the files are lost for good, nobody there holds a key to them.
+Look on the company's help pages for what happens if you forget your password. If the company can give you every file back without a recovery key or contact you set up, it holds a key. If not, nobody there can unlock them.
 ## Where
 ### res-guide-cloud-001
 lists storage that cannot read your files, and tools that encrypt before upload.
 ## Law
 ### global
-Encrypting your own files is legal in most countries, though some countries restrict strong
-encryption. This step is about your personal files. This is general information, not legal advice.
+This step is about your personal files. This is general information, not legal advice.
 
