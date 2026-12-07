@@ -8,7 +8,7 @@ Four messages a round. Say whether each is real or a scam, and see which trick e
 Real or scam
 
 ## lead
-Each round has four messages. For each one, say whether it is real or a scam. Nothing is timed.
+Each round has four messages. For each one, say whether it is real or a scam. There is no timer, so take as long as you like.
 
 ## position
 Message {n} of {total}
@@ -82,7 +82,7 @@ Sponsored
 Text message from an unknown number
 Unknown number
 Your parcel is on hold. Pay the 1.99 redelivery fee within 12 hours or it goes back to the sender: parcel-redelivery-help.com
-The message sets a short deadline and asks for a small fee, and it never says which delivery company sent it, which a real delivery message does. The deadline is there to make you pay before you check. To check a delivery, open the delivery company's own app or website yourself.
+The message sets a short deadline and asks for a small fee, and it never says which delivery company sent it, which a real delivery message usually does. The deadline is there to make you pay before you check. To check a delivery, open the delivery company's own app or website yourself.
 
 ### msg-authority
 Email from "IT Support"
@@ -99,7 +99,7 @@ The message says it is from your child, but it comes from a number you have neve
 ### msg-fear
 Text message from "Your Bank"
 Your Bank
-We have stopped a payment of 950 from your account. If this was not you, call us now on 555 0199 to protect your money.
+We have stopped a payment of 950 from your account. If this was not you, call us now on the number in this message to protect your money.
 The text tells you about a payment you did not make, to frighten you, and gives you a number to call. If you call that number, you speak to whoever sent the text, not to your bank. Call the number on the back of your card, from another phone if you can, or open your bank's app, instead.
 
 ### msg-scarcity
