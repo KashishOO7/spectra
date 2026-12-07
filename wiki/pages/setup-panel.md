@@ -45,7 +45,7 @@ See everything, in detail
 Setting this up for someone else
 
 ## someone-else-lead
-A kid's first phone, a parent, a friend. The playbook is ordered for them, with the steps for looking after someone added.
+You might set this up for a child with a first phone, a parent or a friend. The playbook is ordered for them, with the steps for looking after someone shown next to your own; your own playbook is unchanged.
 
 ## family-setup
 - [Open family setup](/audit?mode=guardian)
@@ -54,10 +54,10 @@ A kid's first phone, a parent, a friend. The playbook is ordered for them, with 
 Worth re-checking
 
 ## recheck-one
-One thing you've marked done has changed. Worth a re-read.
+One thing you've marked done has changed. It's worth reading again.
 
 ## recheck-many
-{count} things you've marked done have changed. Worth a re-read.
+{count} things you've marked done have changed. They're worth reading again.
 
 ## life-open
 Add a change in your life
@@ -69,7 +69,7 @@ Adds {names}
 Applied ✓
 
 ## sensitive-confirm
-This adds the steps for when someone you know may be a risk to you, and changes the order of your playbook. Your journey will not name it: its entry says “Your setup updated”. Your situation and “Add a change in your life” still show it until you undo it here, and a copy you save or a link you send carries it too.
+This adds the steps for when someone you know may be a risk to you, and changes the order of your playbook. Your journey will not name it: its entry says “Your setup updated”. Your situation and “Add a change in your life” still show it until you undo it here, and if you save a copy or send a link, that carries your choice too.
 
 ## apply
 Apply
@@ -87,7 +87,7 @@ Each one changes your playbook. Your journey records it by name, except “Going
 Save a copy
 
 ## save-lead
-Saves a file to your device. Nothing is sent anywhere, but the file describes your situation, so think about who else can open that device or folder.
+This saves a file to your device. Nothing is sent anywhere, but the file describes your situation, so think about who else can open that device or folder.
 
 ## export
 ↓ Save the file
@@ -144,7 +144,7 @@ Copy failed
 Copy code
 
 ## link-private
-The code sits after the {hash} in that link, and browsers never send that part to a server. Ours never receives it. Whatever you send the link {through} can still see it.
+The code sits after the {hash} in that link, and browsers never send that part to a server. Spectra's website never receives it. The app or service you send the link {through} can still see it.
 
 ## through
 through
