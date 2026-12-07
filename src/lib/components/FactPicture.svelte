@@ -7,7 +7,7 @@
 
   const dots = (on: number) => Array.from({ length: 100 }, (_, i) => i < on);
   const KNOWN = ['auth-password-manager-001', 'recovery-email-first-001', 'auth-2fa-001',
-                 'ai-phishing-detect-001', 'ai-voice-clone-001', 'location-exposure-001'];
+                 'ai-phishing-detect-001', 'ai-voice-clone-001', 'stalkerware-check-001'];
   if (!KNOWN.includes(id)) throw new Error(`FactPicture: no drawing for "${id}"`);
 </script>
 
@@ -72,9 +72,9 @@
         </g>
       {/each}
     </svg>
-  {:else if id === 'location-exposure-001'}
+  {:else if id === 'stalkerware-check-001'}
     <div class="grid gap-[3px]" style="grid-template-columns: repeat(20, 6px)" aria-hidden="true">
-      {#each dots(46) as filled}<i class="block w-[6px] h-[6px] rounded-full {filled ? 'bg-viz' : 'bg-viz-off'}"></i>{/each}
+      {#each dots(8) as filled}<i class="block w-[6px] h-[6px] rounded-full {filled ? 'bg-viz' : 'bg-viz-off'}"></i>{/each}
     </div>
   {/if}
   {#if caption}<p class="text-xs text-dim" aria-hidden="true">{caption}</p>{/if}
