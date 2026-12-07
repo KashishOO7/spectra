@@ -61,6 +61,14 @@ sources:
     title: "Delegate & collaborate on email - Computer - Gmail Help"
     type: primary
     accessed: '2026-09-27'
+  - url: https://www.techsafety.org/email-evidence
+    title: "Email Evidence | Safety Net Project"
+    type: supporting
+    accessed: '2026-12-04'
+  - url: https://www.techsafety.org/documentationtips
+    title: "Documentation tips for survivors: NNEDV Safety Net"
+    type: supporting
+    accessed: '2026-12-07'
 emotional_register: null
 tags:
   - free
@@ -76,32 +84,32 @@ changelog:
 ---
 
 ## Why
-Harassment online is common, and it does not only come from someone you know. It can come from a stranger, or from someone at school or work. Whatever you decide to do about it later, reporting it to a service, telling your work or going to the police, starts with a record of what happened.
+Harassment online is common, and it does not only come from someone you know. It can come from a stranger, or from someone at school or work. Whatever you decide to do about it later, reporting it to the app, telling your workplace or school, or going to the police, all start with a record of what happened.
 ## What
-Start keeping a record now, before any of it is deleted. Saving the messages is the last thing you want to do when you want it to stop, but asking a service to act, telling your work and going to the police all need it.
+Start keeping a record now, before any of it is deleted. Saving the messages can be hard when you just want it to stop. But reporting it to the app or website, telling your employer and going to the police all need that record.
 ## How
 ### all
 Save it before it goes
-Take screenshots, and save the link to each post or profile as well. Posts get deleted, by the person or by the service, and a screenshot with no link behind it is weaker evidence later.
-Keep the messages themselves rather than forwarding them on. Forwarding can strip information that is attached to the original.
+Take screenshots, and save the link to each post or profile as well. Posts can be deleted, by the person or by the service, and the link lets someone check where the screenshot came from.
+Keep the messages themselves rather than forwarding them on. A forwarded message can lose details of the original, such as who really sent it and when.
 
 Save your own replies too
-If you answered angrily, save that too. A record with your own replies removed can be used against you later, and you do not have to have behaved perfectly to be entitled to act.
+If you answered angrily, save that too. A record with your own replies removed can be used against you later, and you can still report it even if you replied angrily.
 
 Let somebody else do it if you can
-Going through it repeatedly is its own harm. If there is someone you trust, ask them to collect it for you. If it arrives by email, some services, Gmail among them, let you give another person access to your account for this without sharing your password. That person can then read, send and delete email in your account, so remove their access once the record is done.
+Going through it repeatedly is its own harm. If there is someone you trust, ask them to collect it for you. If it arrives by email, some services, Gmail among them, let you give another person access to your account without sharing your password. In Gmail this is set up on a computer, not in the app: open Settings, then See all settings, then Accounts and Import. Under Grant access to your account, choose Add another account and type their email address. They accept the invitation in their own Gmail within a week. They can then read, send and delete email in your account, but they can't change your password. Choose someone you trust fully, because they will see all your email, not only the harassment. When the record is done, remove their access in the same place with Delete.
 
 Why the record is worth the effort
 A record shows the pattern. One message can be dismissed, but forty from the same person are hard to ignore.
-A record also helps show that a new account belongs to the same person, when someone who was blocked comes back under a different name.
+A record can also help show a pattern, for example when someone who was blocked comes back under a different name.
 
 Then block, and tell the people close to you
-Block the account. Expect it not to be the end of it, and keep saving what arrives from any new account.
-Tell the people around you what is happening. If it has reached your work, tell them before they hear it from somewhere else.
+Block the account. Don't expect that to be the end of it, and keep saving what arrives from any new account.
+Tell the people around you what is happening. If it has reached your workplace or school, tell them what is happening.
 
 If you feel unsafe
 Take it seriously and trust that feeling rather than talking yourself out of it. Getting somewhere you feel safe comes before any of the above.
 If you are in danger now, call your local emergency number. The record is what you will need if you decide to involve the police.
 ## Law
 ### global
-What counts as harassment, and what a service or a court will act on, differs from country to country. This is general information, not legal advice, and someone qualified where you live can tell you your rights.
+What counts as harassment, and what a service or a court will act on, differs from country to country. This is general information, not legal advice, and a lawyer where you live can tell you your rights.
