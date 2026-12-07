@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 520" width="1040" height="520" data-drawing="" aria-hidden="true"><rect width="1040" height="520" fill="#E3DCF4"/><ellipse cx="520" cy="478" rx="280" ry="14" fill="#000" opacity="0.12"/><g transform="translate(250 56) rotate(-3) scale(1.7)"><g>
+<clipPath id="dt-pn5001s"><path d="M30 6H290a24 24 0 0 1 24 24V214a24 24 0 0 1-24 24H30a24 24 0 0 1-24-24V30A24 24 0 0 1 30 6Z"/></clipPath><clipPath id="dt-pn5001sb"><rect x="270" y="6" width="44" height="232"/></clipPath><path d="M30 6H290a24 24 0 0 1 24 24V214a24 24 0 0 1-24 24H30a24 24 0 0 1-24-24V30A24 24 0 0 1 30 6Z" fill="#34456B"/><g clip-path="url(#dt-pn5001s)"><rect x="270" y="6" width="44" height="232" fill="#27345A"/><path clip-path="url(#dt-pn5001sb)" d="M270 6L154 238M279 6L163 238M288 6L172 238M297 6L181 238M306 6L190 238M315 6L199 238M324 6L208 238M333 6L217 238M342 6L226 238M351 6L235 238M360 6L244 238M369 6L253 238M378 6L262 238M387 6L271 238M396 6L280 238M405 6L289 238M414 6L298 238M423 6L307 238" stroke="#18233F" stroke-width="2" fill="none"/></g><path d="M30 6H290a24 24 0 0 1 24 24V214a24 24 0 0 1-24 24H30a24 24 0 0 1-24-24V30A24 24 0 0 1 30 6Z" fill="none" stroke="#17181C" stroke-width="5" stroke-linejoin="round"/>
+<rect x="26" y="26" width="256" height="192" rx="8" fill="#BCDDF6"/>
+<clipPath id="dt-pn6001"><rect x="26" y="26" width="256" height="192" rx="8"/></clipPath>
+<g clip-path="url(#dt-pn6001)"><circle cx="212" cy="80" r="28" fill="#FFD84D" stroke="#17181C" stroke-width="4"/>
+<path d="M26 190L90 112L140 160L186 124L282 200V218H26Z" fill="#7FC29B" stroke="#17181C" stroke-width="4" stroke-linejoin="round"/>
+<path d="M26 218L110 150L160 196L200 170L282 218Z" fill="#3DB59A" stroke="#17181C" stroke-width="4" stroke-linejoin="round"/>
+<path d="M44 60q10-12 24-6q12-12 28 0q14-2 14 10H44Z" fill="#FFFDF7" stroke="#17181C" stroke-width="3.5" stroke-linejoin="round"/></g>
+<rect x="26" y="26" width="256" height="192" rx="8" fill="none" stroke="#17181C" stroke-width="4"/>
+<path d="M26 26H100L40 218H26Z" fill="#fff" opacity=".2"/>
+<circle cx="296" cy="122" r="5" fill="#18233F" stroke="#17181C" stroke-width="2"/>
+</g></g></svg>
