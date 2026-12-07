@@ -1,9 +1,6 @@
 name: Weekly URL Health Check
 
 on:
-  # Disabled: dead-link checking now runs locally via `npm run check:links`.
-  # schedule:
-  #   - cron: '0 9 * * 1'
   workflow_dispatch:
 
 jobs:
@@ -17,5 +14,4 @@ jobs:
           node-version: '20'
           cache: 'npm'
       - run: npm ci
-      # The same check as `npm run check:links`, which reads every source in the notes in wiki/.
       - run: npx tsx scripts/check-links.ts
