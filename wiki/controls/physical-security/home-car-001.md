@@ -57,6 +57,14 @@ sources:
     title: "Smart devices: using them safely in your home | National Cyber Security Centre"
     type: supporting
     accessed: '2026-10-19'
+  - url: https://www.eff.org/deeplinks/2024/07/modern-cars-can-be-tracking-nightmares-abuse-survivors-need-real-solutions
+    title: "Modern Cars Can Be Tracking Nightmares | EFF"
+    type: supporting
+    accessed: '2026-12-04'
+  - url: https://www.techsafety.org/connected-cars-privacy
+    title: "Connected Cars | Safety Net Project"
+    type: supporting
+    accessed: '2026-12-04'
 emotional_register: null
 tags:
   - free
@@ -80,15 +88,15 @@ Check who has access to your car's app and account, take away access from anyone
 ## How
 ### all
 Before you start
-If you may be in danger, talk to someone you trust before you change anything, because the person you are worried about may notice when they can no longer see or unlock the car.
+If you think you might be in danger, talk to someone you trust before you change anything, because the person you are worried about may notice when they can no longer see or unlock the car.
 
 Do this
 Open your car's app and find the list of drivers, users and digital keys.
 
 Where to look
-- In the app, if someone is on the list you did not expect, take screenshots of the list first, and of the app's record of remote unlocks and location checks if it has one. Then remove anyone who should no longer have access, and sign out any phones that are not yours.
+- In the app, if someone is on the list you did not expect, take screenshots of the list first if it is safe to take the time, and of the app's record of remote unlocks and location checks if it has one. Then remove anyone who should no longer have access, and sign out any phones that are not yours.
 - In the car, check the settings on its screen for paired phones and user profiles, and delete any that are not yours or no longer used.
-- If you are not sure who has access, ask the dealer or the car maker to show you and to remove former users.
+- If you are not sure who has access, ask the dealer or the car maker to show you the list of users and to remove former users.
 
 Protect the account
 Change the account's password to one you use nowhere else, especially if anyone else has ever known it, and turn on two-factor authentication if the app offers it.
