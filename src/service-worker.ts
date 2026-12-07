@@ -8,7 +8,9 @@ import { build, files, prerendered, version } from '$service-worker';
 const sw = self as unknown as ServiceWorkerGlobalScope;
 const CACHE_NAME = `spectra-${version}`;
 
-const PRECACHE = [...build, ...files, ...prerendered];
+const RECORDINGS = '/voice/';
+const isRecording = (path: string) => path.startsWith(RECORDINGS);
+const PRECACHE = [...build, ...files, ...prerendered].filter(path => !isRecording(path));
 
 sw.addEventListener('install', (event) => {
   event.waitUntil(
@@ -47,6 +49,22 @@ sw.addEventListener('fetch', (event) => {
 async function respond(request: Request): Promise<Response> {
   const url = new URL(request.url);
   const cache = await caches.open(CACHE_NAME);
+
+  if (isRecording(url.pathname)) {
+    const played = await cache.match(url.pathname);
+    if (played) return played;
+    try {
+      const response = await fetch(request);
+      if (response.status === 200) cache.put(url.pathname, response.clone());
+      return response;
+    } catch {
+      return new Response('Offline. No cached version available.', {
+        status: 503,
+        headers: { 'Content-Type': 'text/plain' }
+      });
+    }
+  }
+
   const isPrecached = PRECACHE.includes(url.pathname);
 
   if (isPrecached) {
