@@ -7,7 +7,7 @@ Scrambling data so that it can be read only with the right key.
 ## full-disk encryption
 also: FDE
 
-Encryption of everything stored on a device, so that while it is turned off, nothing on it can be read without your password. Once you switch the device on and sign in, the data can be read again.
+Encryption of everything stored on a device, so that while it is turned off, nothing on it can be read without your password, PIN, recovery key or other unlock method. Once you switch the device on and sign in, the data can be read again.
 
 ## booting
 also: boot, boots
