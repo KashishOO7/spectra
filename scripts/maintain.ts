@@ -170,7 +170,7 @@ function main() {
     }
   }
 
-  console.log(`\n${BOLD}Spectra content health${X} ${D}— ${items.length} items, ${threats.length} threats, ${controls.length} controls, ${resources.length} resources${X}\n`);
+  console.log(`\n${BOLD}Spectra content health${X} ${D}- ${items.length} items, ${threats.length} threats, ${controls.length} controls, ${resources.length} resources${X}\n`);
 
   const failures = findings.filter((f) => HARD_CHECKS.has(f.check));
   const warnings = findings.filter((f) => !HARD_CHECKS.has(f.check));
@@ -186,16 +186,16 @@ function main() {
     console.log(`${R}${BOLD}FAILURES (${failures.length})${X}`);
     for (const [check, fs] of byCheck(failures)) {
       console.log(`\n  ${R}${check}${X}`);
-      for (const f of fs) console.log(`    ${emoji(f.level)} ${f.id} — ${f.detail} ${D}${f.file}${X}`);
+      for (const f of fs) console.log(`    ${emoji(f.level)} ${f.id}: ${f.detail} ${D}${f.file}${X}`);
     }
     console.log('');
   }
 
   if (warnings.length) {
-    console.log(`${Y}${BOLD}WARNINGS (${warnings.length})${X} ${D}(staleness / missing primary source — review, not blocking)${X}`);
+    console.log(`${Y}${BOLD}WARNINGS (${warnings.length})${X} ${D}(staleness / missing primary source: review, not blocking)${X}`);
     for (const [check, fs] of byCheck(warnings)) {
       console.log(`\n  ${Y}${check}${X}`);
-      for (const f of fs) console.log(`    ${emoji(f.level)} ${f.id} — ${f.detail} ${D}${f.file}${X}`);
+      for (const f of fs) console.log(`    ${emoji(f.level)} ${f.id}: ${f.detail} ${D}${f.file}${X}`);
     }
     console.log('');
   }
