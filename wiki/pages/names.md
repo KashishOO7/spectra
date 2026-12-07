@@ -2,7 +2,7 @@
 ## who
 ### opportunistic
 Automated bots & scammers
-Scam messages sent to millions, stolen passwords tried in bulk, harmful software left lying around. Not aimed at you, aimed at whoever answers.
+Scam messages sent to millions, stolen passwords tried in bulk, and harmful software left lying around. They are not aimed at you in particular. They reach whoever answers.
 ### data_broker
 Data brokers
 Companies that collect and sell personal details, usually ones you have never heard of.
@@ -11,13 +11,13 @@ Organised criminals
 Groups that lock up your files and demand money, and fraud rings with real resources behind them.
 ### ai_automated
 AI-powered attacks
-Scam messages written for you personally, copied voices, faked video. Automated, and increasingly convincing.
+Scam messages written for you personally, cloned voices, deepfake video. AI makes them fast and cheap.
 ### targeted_individual
 Someone targeting me
 One particular person who has decided to come after you, whether skilled or simply persistent.
 ### intimate_partner
 A current or former partner
-Someone with physical access, relationship trust, and possibly your passwords already.
+Someone who can touch your devices, who you trust, and who may already know your passwords.
 ### employer
 My employer or school
 Monitoring of work accounts, and management software on any device your employer or school controls.
@@ -29,7 +29,7 @@ My own government
 Law enforcement or intelligence agencies in your country.
 ### foreign_government
 A foreign government
-Foreign intelligence services. Very capable, and they choose their targets.
+Spies working for another country. They are very capable, and they choose who they go after.
 
 ## situations
 ### caring_for_someone
@@ -46,7 +46,7 @@ I use work devices or company accounts
 Work laptops, company logins, and the data that sits behind them.
 ### ai_focused
 I want deep coverage of AI threats
-AI-written scams, copied voices, faked video, and AI used to gather what is already public about you.
+AI-written scams, cloned voices, deepfake video, and AI used to gather what is already public about you.
 
 ## platforms
 ### windows
@@ -70,7 +70,7 @@ Desktop
 ### router
 Router
 ### iot
-IoT
+Smart home devices
 
 ## places
 ### encrypted_comms_restricted
@@ -148,13 +148,13 @@ Complete for now
 
 ## progress-band-lines
 ### 1
-The essentials are still open.
+You still have the basic steps to do.
 ### 2
 The common attacks are handled.
 ### 3
 Most of what Spectra covers is done.
 ### 4
-A few items left.
+You have a few steps left.
 ### 5
 You have finished everything Spectra currently covers. More items are being written.
 
