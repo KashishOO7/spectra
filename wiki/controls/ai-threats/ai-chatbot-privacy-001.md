@@ -1,7 +1,7 @@
 ---
 id: ai-chatbot-privacy-001
 schema_version: 1.0.0
-version: 1.0.0
+version: 1.2.0
 title: Keep private details out of AI chat apps
 category: ai_threats
 subcategory: ai_data_exposure
@@ -67,6 +67,10 @@ tags:
 created_at: '2026-09-29'
 created_by: github:KashishOO7
 changelog:
+  - version: 1.2.0
+    date: '2026-11-28'
+    changes: Rewritten in the comic voice after a gap pass, five readers, a gatekeeper and the sources opened; one thing at a time.
+    author: github:@KashishOO7
   - version: 1.1.0
     date: '2026-10-21'
     changes: Rewritten so each block opens on the reader's situation, then what to do, then an example.
@@ -78,20 +82,25 @@ changelog:
 ---
 
 ## Why
-What you type into an AI chat app is kept by the company that runs the app. Say you paste a bank statement into one to ask what a charge is: the statement, with your account details, is now held by that company. At some companies people who work there, or for them, read some chats to check the answers and look for misuse. Many apps also use your chats to train their AI models unless you turn that off. At least one maker's own help page, listed under this step, asks people not to type anything confidential.
+What you type into an AI chat app goes to the company behind it, which keeps a copy. Paste in a bank statement to ask about a charge, and that company now holds your account number. At some companies, people read some chats to check the answers. Many companies use your chats to train their AI model, so the AI learns from them, unless you switch that off. One company that makes these apps asks you, on its own help page, not to type anything private, because those people may read it.
 ## What
-What you type into an AI chat app is kept by the company that runs it, and may be read or used to train its AI. So do not type passwords, card numbers or other private details into one, and turn off the app's setting that lets the company use your chats to train its models.
+Leave out passwords, card numbers and other private details, and switch off the setting that lets the company train its AI model on your chats.
 ## How
 ### all
 Do this
-Before you paste something into an AI chat app, take out anything private: passwords and codes, card and bank numbers, ID numbers, health details, and other people's names and messages. Then turn off training on your chats in the app's settings.
+Before you paste or upload something, take out anything private: passwords and codes, card and bank numbers, ID numbers, health details, other people's names and messages, and work files you haven't been told you can share. Then switch off training in settings.
 
 Turn off training
-Open the app's settings and look for a switch about using your chats to train or improve its models, often under Data controls, Privacy or Activity. Turn the switch off. From then on, the company says your new chats are not used for training.
-In some apps the same switch also stops your new chats being saved to your history, so you cannot go back to them later.
+Open the app's settings and find the switch about using your chats to train or improve its models, often under Data controls, Privacy or Activity. Turn it off. The company still keeps your chats.
+- If you use it by voice, there may be a separate switch.
+- In some apps the same switch also stops saving your chat history.
 
-A temporary chat
-Where an app offers a temporary chat, use it for anything you would rather not have saved. A temporary chat is not saved to your history and not used for training, though the company may still keep a copy for days or weeks to check for misuse.
+Memory and temporary chats
+- Some apps remember things like your name for later chats. That's a separate setting: look for Memory or Personalisation to see it, delete things or turn it off.
+- If the app offers a temporary chat, use it for anything you'd rather not keep. It isn't in your history or used for training. The company may still keep a copy for weeks, to check for misuse.
 
-With these off
-Everything you type still goes to the company that runs the app, and at some companies people who work there can still see some chats. Keep private details out of your chats either way.
+Your old chats
+- Delete chats you don't need. Some companies keep chats for months.
+- The company's policy says how long it keeps chats, including ones a person has read.
+- Feedback may be used to train the model, and some companies also have people review chats.
+- If you shared a chat by link, delete the link too. Deleting the chat may not remove it.
