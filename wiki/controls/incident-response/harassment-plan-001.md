@@ -76,6 +76,14 @@ sources:
     title: "Home | Coalition Against Online Violence"
     type: primary
     accessed: '2026-09-27'
+  - url: https://www.techsafety.org/documentationtips
+    title: "Documentation tips for survivors: NNEDV Safety Net"
+    type: supporting
+    accessed: '2026-12-07'
+  - url: https://support.google.com/youtube/answer/2802268
+    title: "Harassment and cyberbullying policies: YouTube Help"
+    type: supporting
+    accessed: '2026-12-07'
 emotional_register: null
 tags:
   - free
@@ -96,7 +104,7 @@ changelog:
 When many people target you online at once, it can move fast: many accounts, your home address or employer posted, messages sent to people you know. Deciding in advance what you will do means you act straight away instead of working it out while it happens. A plan does not stop harassment, but it keeps the evidence and gets you help sooner.
 
 ## What
-Decide now what you would do if many people targeted you online at once. Targeted harassment often follows the same pattern: many accounts at once, posts written to spread, your address posted, messages sent to your work. Write down who you would tell and what you would save, while you are calm.
+Decide now what you would do if many people targeted you online at once. It can include many accounts at once, posts meant to be shared widely, your address posted, or messages sent to your work. Write down who you would tell and what you would save, while you are calm.
 ## How
 ### all
 Before you start
@@ -107,16 +115,16 @@ Do this
 Decide what you will do now, so you are not deciding it while it is happening.
 
 Your plan, in order
-1. Record first. A dated folder of screenshots, with the link to each post, is enough to start.
-2. Lock your accounts. These campaigns often come with attempts to get into your accounts, so check that two-factor authentication is on for your email and social media, and that you have saved their backup codes.
-3. When several accounts are involved, report it as coordinated harassment where the platform offers that, not as a single incident.
-4. Do not reply. Replying usually brings more of it.
-5. If your home address or phone number is posted, report the post to the platform as private information, which many platforms remove, and tell the people you live with.
+1. Start by saving a record. A dated folder of screenshots, with the link to each post, is enough to begin.
+2. Lock your accounts. Check that two-factor authentication is on for your email and social media, and that you have saved their backup codes.
+3. When several accounts are involved, report each account, and say in the report that several accounts are working together.
+4. Do not reply. Replying can bring more of it.
+5. If your home address or phone number is posted, report the post to the platform as private information, which some platforms remove, and tell the people you live with.
 
 Where to get help
-If you are in danger now, call your local emergency number, and tell someone you trust what is happening.
-PEN America's Online Harassment Field Manual explains how to prepare for and respond to online harassment: onlineharassmentfieldmanual.pen.org
-If you are a journalist, the Coalition Against Online Violence has a help hub: onlineviolenceresponsehub.org
+- If you are in danger now, call your local emergency number, and tell someone you trust what is happening.
+- PEN America's Online Harassment Field Manual explains how to prepare for and respond to online harassment: onlineharassmentfieldmanual.pen.org
+- If you are a journalist, the Coalition Against Online Violence has a help hub: onlineviolenceresponsehub.org
 ## Law
 ### global
 Laws on harassment, posting someone's address and threats differ from country to country. A lawyer who works on online abuse can explain your options where you live. This is general information, not legal advice.
