@@ -10,11 +10,13 @@
 
 
   export let incidentScenario: string | null;
-  export let isSimpleMode: boolean;
   export let graph: ContentGraph;
   export let implemented: Record<string, boolean>;
   export let onScrollToItem: (id: string, category?: string) => void;
   export let onToChecklist: () => void;
+  export let onOpenGuide: (id: string) => void = id => { incidentScenario = id; };
+  export let onCloseGuide: () => void = () => { incidentScenario = null; };
+  export let onContinue: () => void = () => { incidentScenario = null; onToChecklist(); };
 
   $: isImplemented = (id: string) => !!implemented[id];
 </script>
@@ -28,13 +30,14 @@
       <p class="text-body mt-5">
         {text(note, 'lead')}
       </p>
+      <p class="text-bright font-semibold mt-3" data-danger>{text(note, 'danger')}</p>
     </div>
 
-    <div class="grid gap-3 mb-8">
+    <div class="grid grid-cols-1 gap-3 mb-8">
       {#each INCIDENT_PLAYBOOKS as pb}
         <button type="button"
-          on:click={() => incidentScenario = pb.id}
-          class="panel text-left p-5 hover:border-teal transition-colors duration-150 group">
+          on:click={() => onOpenGuide(pb.id)}
+          class="panel text-left p-5 break-words hover:border-teal transition-colors duration-150 group">
           <div class="flex items-center gap-4">
             <div class="flex-1 min-w-0">
               <h2 class="text-lg font-semibold text-bright mb-1">{pb.title}</h2>
@@ -58,7 +61,7 @@
     {#if pb}
 
     <button type="button"
-      on:click={() => incidentScenario = null}
+      on:click={onCloseGuide}
       class="inline-flex items-center min-h-[44px] text-sm text-body hover:text-bright transition-colors mb-4">
       {text(note, 'back-to-scenarios')}
     </button>
@@ -80,27 +83,9 @@
     </div>
 
     <div class="panel p-5 mb-6">
-      <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
-        <h2 class="text-lg font-semibold text-bright">{text(note, 'right-now')}</h2>
-        <div class="flex items-center gap-1 rounded-full border border-border bg-surface-2 p-1">
-          <button type="button"
-            on:click={() => isSimpleMode = true}
-            aria-pressed={isSimpleMode}
-            class="px-4 min-h-[36px] text-sm font-semibold rounded-full transition-colors duration-150
-                   {isSimpleMode ? 'bg-surface text-bright shadow-sm' : 'text-body hover:text-bright'}">
-            {text(note, 'plain')}
-          </button>
-          <button type="button"
-            on:click={() => isSimpleMode = false}
-            aria-pressed={!isSimpleMode}
-            class="px-4 min-h-[36px] text-sm font-semibold rounded-full transition-colors duration-150
-                   {!isSimpleMode ? 'bg-surface text-bright shadow-sm' : 'text-body hover:text-bright'}">
-            {text(note, 'technical')}
-          </button>
-        </div>
-      </div>
+      <h2 class="text-lg font-semibold text-bright mb-4">{text(note, 'right-now')}</h2>
       <ol class="space-y-4">
-        {#each (isSimpleMode ? pb.simpleSteps : pb.immediateSteps) as step, i}
+        {#each pb.steps as step, i}
           <li class="flex items-start gap-4">
             <span class="flex-shrink-0 w-7 h-7 rounded-full bg-teal-dim
                          flex items-center justify-center text-sm text-bright font-semibold tabular-nums">
@@ -120,8 +105,7 @@
         {#each pb.relatedItemIds as id}
           {@const item = graph.items.get(id)}
           {#if item}
-            <button type="button"
-              on:click={() => onScrollToItem(id, item.category)}
+            <a href="/checklist/{id}"
               class="w-full text-left flex items-center gap-3 p-3 min-h-[48px] rounded-xl border border-border
                      hover:border-teal transition-colors group">
               <div class="w-4 h-4 rounded border flex-shrink-0
@@ -149,7 +133,7 @@
                   {text(note, 'open')}
                 </span>
               {/if}
-            </button>
+            </a>
           {/if}
         {/each}
       </div>
@@ -158,12 +142,12 @@
 
     <div class="flex flex-wrap gap-3">
       <button type="button"
-        on:click={() => { incidentScenario = null; onToChecklist(); }}
+        on:click={onContinue}
         class="btn-primary">
         {text(note, 'continue')}
       </button>
       <button type="button"
-        on:click={() => incidentScenario = null}
+        on:click={onCloseGuide}
         class="btn-ghost">
         {text(note, 'back')}
       </button>
