@@ -3,7 +3,7 @@
 Family setup
 
 ## family-lead
-Showing the steps for looking after someone, and for when someone they know may be a risk, beside the steps everyone needs. This is a view only. Your own playbook is unchanged, and leaving this view brings it back.
+This view shows the steps for looking after someone, and the steps for when someone you know could be a risk to you, next to the steps everyone needs. Your own playbook is unchanged, and leaving this view brings it back.
 
 ## incident-heading
 Most urgent first
@@ -45,7 +45,7 @@ Something happened
 Family setup
 
 ## progress
-{done} of {total} things done
+{done} of {total} steps done
 
 ## progress-skipped
 · {count} skipped
@@ -82,6 +82,9 @@ everything you picked
 
 ## start-here
 Up next
+
+## next-here
+Next in this chapter
 
 ## chapters-heading
 Chapters
@@ -138,7 +141,7 @@ Worried about something in particular?
 Say it in your own words…
 
 ## ask-lead
-Plain sentences work. If nothing here covers it, you will be told that rather than handed the closest thing.
+Plain sentences work. If nothing here covers what you wrote, we will say so instead of showing you a step that does not fit.
 
 ## queue-count
 {count} more, ordered for you
@@ -171,7 +174,7 @@ Mark as not done
 Mark as done
 
 ## needs-review
-Worth a re-read
+Worth re-checking
 
 ## critical
 Critical
@@ -220,7 +223,7 @@ Doesn't apply
 ↑ Less
 
 ## how-to-do-this
-↓ How to do this
+How to do this →
 
 ## why-matters
 Why this matters
@@ -232,7 +235,7 @@ The tricks this step protects you from
 When one of these tricks gets past you in Real or scam or the quiz, this step moves up your playbook.
 
 ## how-to-implement
-How to implement
+How to do it
 
 ## environment
 Based on your environment
@@ -250,10 +253,10 @@ Because of your situation
 Technical effort
 
 ## workflow-change
-Workflow change
+Changes your routine
 
 ## reversibility
-Reversibility
+Can you undo it?
 
 ## protects-against
 Protects against
@@ -292,13 +295,13 @@ No step matches that. Try other words, or clear the box to see every step.
 Show all steps
 
 ## outside-list-also-one
-Spectra also covers this in a step that is not in your playbook with your current setup.
+Spectra also covers this in a step, but with your current setup that step is not in your playbook.
 
 ## outside-list-also-many
 Spectra also covers this in steps that are not in your playbook with your current setup.
 
 ## outside-list
-Spectra covers this, but it is not in your playbook with your current setup.
+Spectra covers this, but with your current setup it is not in your playbook.
 
 ## no-match
 Nothing in your playbook matches this.
