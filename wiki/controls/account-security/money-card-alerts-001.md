@@ -1,7 +1,7 @@
 ---
 id: money-card-alerts-001
 schema_version: 1.0.0
-version: 1.0.0
+version: 1.1.0
 title: Turn on payment alerts for your cards
 category: account_security
 subcategory: card_fraud
@@ -32,7 +32,7 @@ threat_model_multipliers:
   opportunistic: 1.3
   criminal_org: 1.3
 multiplier_reasons:
-  opportunistic: 'Card details taken in website break-ins are tested on many websites at once, often with a small payment first, and an alert shows you that payment as soon as it happens.'
+  opportunistic: 'Card details taken in website break-ins are tested on many websites at once, often with a small payment first, and an alert, if your bank offers one, can show you that payment sooner.'
   criminal_org: 'Criminal groups buy stolen card details and spend as much as they can before the card is stopped, so the sooner you notice, the less they can take.'
 compensating_controls: []
 depends_on: []
@@ -71,6 +71,10 @@ created_at: '2026-10-19'
 created_by: github:KashishOO7
 changelog:
   - version: 1.1.0
+    date: '2026-11-27'
+    changes: Rewritten in the comic voice after a gap pass and five readers; one thing at a time.
+    author: github:@KashishOO7
+  - version: 1.1.0
     date: '2026-10-21'
     changes: Rewritten so each block opens on the reader's situation, then what to do, then an example.
     author: github:@KashishOO7
@@ -81,24 +85,33 @@ changelog:
 ---
 
 ## Why
-If a website you once paid is broken into, your card details can be stolen while the card is still in your wallet. Whoever has them often makes a small payment first to see if the card works, then takes more, and this can happen months after the details were taken. For example, say a thief makes a small payment with your card number: without an alert you may not see it until your statement, and by then they have tried bigger ones.
+When a website you once paid gets hacked, your card details can be stolen while the card is still in your wallet. Whoever has your card details often tries a tiny payment first, to see if the card works. Then they take more. This can happen months later. Without an alert, you might not see that tiny payment until your statement.
 ## What
-If someone uses your card details, you want to hear about the first payment, not the tenth. So turn on payment alerts for your cards, so you see a payment you did not make as soon as it happens. For example, if a thief tries a small payment on your debit card, the alert shows it at once and you can tell your bank before they take more. The sooner your bank knows, the less you are likely to lose, and that matters most with a debit card, because the money leaves your account at once.
+If someone uses your card details, you want to hear about the first payment, not the tenth. So check your account often, and turn on alerts if your bank offers them. Then you may see a payment you didn't make sooner. The sooner your bank knows, the less you're likely to lose. That matters most with a debit card, because the money leaves your account at once.
 ## How
 ### all
 Do this
-Open the notification settings in your bank's app, or your card provider's app, and switch on payment alerts for each card you use, for every payment if your bank offers that. If your bank has no app, ask it for payment alerts by text or email.
+Open your bank's app, or your card company's app, and find its notification settings. Turn on payment alerts for each card you use, if your bank offers an alert for every payment. If you don't have the app, ask your bank for alerts by text or email.
 
-If you see a payment you did not make
-Report it to your bank or card provider straight away, in its app or on the number on the back of your card, even if the amount is small.
-Ask for the card to be cancelled and a new one sent. When it arrives, give the new number to anyone who takes regular payments from the card, such as subscriptions.
+Keep opening your statements and checking your account activity too, not only the alerts.
+
+Switch off what you don't use
+Many banking apps let you switch a card's payments on and off by kind: online, abroad, contactless (tap to pay), paying with your phone, and cash machines. Turn off the kinds you never use. This can block some payments, but not every one. Switch it back on when you need it.
+If your bank offers spending limits, set one that fits what you really spend.
+Switching off online payments may not stop subscriptions you already have, so check them after.
+
+If you see a payment you didn't make
+Tell your bank or card company right away, in its app or on the number on the back of your card, even if it's tiny.
+Ask your bank to cancel the card and send a new one. When it arrives, give the new number to anything that takes regular payments from it, like subscriptions.
+
+If you were tricked into making the payment yourself, tell your bank and report it as a scam.
 
 If your card goes missing
-Freeze or lock the card in your bank's app as soon as you notice it is missing, if the app offers that. If you then find the card, unfreeze it in the app and use it as before.
-If you do not find the card or think it was stolen, report it lost or stolen so the bank cancels it and sends a new one. Do the same if your app cannot freeze cards.
+Freeze the card in your bank's app as soon as you notice, if the app offers that. A freeze can stop new payments, but ask your bank what it covers. If you find the card again, unfreeze it.
+If it's really gone, or you think it was stolen, report it lost or stolen so the bank cancels it and sends a new one. Do the same if your app can't freeze cards.
 
 Save your bank's number
-Save your bank's phone number in your contacts now, from the back of your card or the bank's official website, so you do not have to search for it when the card is gone.
+Save your bank's phone number in your contacts now, from the back of your card or the bank's own website. Then you don't have to search for it when the card is gone.
 
 Calls and messages about your card
-If someone calls, texts or emails saying they are from your bank's fraud team and asks for your PIN, a code sent to your phone or your full card number, give them nothing. Stop the call or the conversation, and call the number on your card yourself.
+Someone calls or messages and says they are from your bank's fraud team. They ask for your PIN, a code sent to your phone, or your full card number. Don't give them any of those details. Hang up, and call the number on your card yourself.
