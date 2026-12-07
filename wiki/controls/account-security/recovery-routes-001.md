@@ -1,7 +1,7 @@
 ---
 id: recovery-routes-001
 schema_version: 1.0.0
-version: 1.1.0
+version: 1.2.0
 title: Check you can get back into your accounts
 category: account_security
 subcategory: recovery
@@ -70,6 +70,10 @@ created_at: '2026-09-06'
 created_by: github:@KashishOO7
 changelog:
   - version: 1.2.0
+    date: '2026-11-27'
+    changes: Rewritten in the comic voice after a gap pass and five readers; one thing at a time.
+    author: github:@KashishOO7
+  - version: 1.2.0
     date: '2026-10-21'
     changes: Rewritten so each block opens on the reader's situation, then what to do, then an example.
     author: github:@KashishOO7
@@ -84,31 +88,27 @@ changelog:
 ---
 
 ## Why
-If you change your phone number and forget to tell your accounts, the next code they send goes to the old number and you cannot get in. Two-factor authentication makes an account harder for other people to get into, and easier for you to lose: losing your phone, changing your number, or travelling somewhere your number does not work can lock you out, and nobody attacked you. For example, say your bank still holds your old number: it texts its code there and you are locked out of your own bank. Backup codes are for exactly that, and they help only if you saved them where you can still reach them.
+Change your phone number, forget to tell your bank, and the next code it sends goes to your old number. You're locked out of your own bank, and nobody even attacked you. Losing your phone or travelling somewhere your number doesn't work can do the same.
 ## What
-If an account still holds your old phone number or email address, it sends your recovery message there and you are locked out. So check that each important account holds an address and a phone number that reach you. For example, if your email still lists the phone number you had three years ago, the code it sends to recover it goes to a number you no longer have. Most accounts keep a second way in for the day the normal one fails: they send a link to an address, text a number, or ask for a code you saved. An old address or number gives no warning when it stops working, and you find out on the day you need it.
+If an account still has your old phone number or email address, its recovery message goes there and you're locked out. So check that each important account has a number and an address that still reach you. An old number or address doesn't warn you when it stops working.
 ## How
 ### all
 Do this
-For each account you would hate to lose, open its security settings and check that the recovery address, number and codes it holds are still yours and still work.
-
-What to look at
-The recovery address. If it is an old work address or one you closed, change it to one you read every week.
-The recovery number. If you have changed number, the account is still holding the old one.
-The one-time codes. Each of these works once and then stops working, so if you have used a few, generate a fresh set.
+Start with your email, the one your other accounts send resets to. Open its security settings and check three things:
+1. The recovery email address. If it's an old work address or one you closed, change it to one you read every week.
+2. The recovery phone number. If you've changed number, the account still has the old one.
+3. The backup codes, the spare codes for when you don't have your phone. Each works once, so if you've used a few, make a fresh set.
+Then do the same for the other accounts that matter most to you.
 
 Where to keep the codes
-Somewhere you can reach without the phone, because the phone is what you have lost in the situation they are for. On paper in a drawer counts. In a note on the same phone does not.
-
-Start with one
-The address your other accounts send a reset link to when you press forgot password. That one first, because the rest are reached through it.
-
+Keep the codes somewhere you can reach without your phone, because you need them when the phone is lost. Keep the paper copy somewhere only you can reach. If someone shares your home, use a place they cannot search. A note on the same phone isn't a good place.
 
 Test it
-Press forgot password on one account and see where the message arrives. If it goes to an address you no longer read, change the recovery address in that account's security settings to one you read.
+Tap "forgot password" on one account and see where the message arrives. If it goes to an address you no longer read, change the recovery address in that account's security settings. If someone else may see your messages, do this test only from an account and device they cannot see.
+
 ## By situation
 ### known_person_risk
 Before you change anything
 If the person you are worried about has had your passwords, shares a plan with you, or has used your unlocked phone, then changing these settings changes what they can reach.
-Think through how they might respond first, and plan for it. A domestic abuse service does this every day and will help you decide the order.
+Think through how they might respond first, and plan for it. A domestic abuse service does this every day and can help you decide which changes to make first.
 If you think someone is reading your accounts already, make the changes from a device that person has never had access to.
