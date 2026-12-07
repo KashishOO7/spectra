@@ -59,13 +59,33 @@ verified_by:
   - org:privacyguides.org
 sources:
   - url: https://privacyguides.org/en/dns/
-    title: Encrypted DNS Resolvers — Privacy Guides
+    title: 'Encrypted DNS Resolvers: Privacy Guides'
     type: primary
     accessed: '2026-03-01'
   - url: https://support.microsoft.com/en-us/windows/experience/connectivity-networking/essential-network-settings-and-tasks-in-windows
     title: Essential Network Settings and Tasks in Windows | Microsoft Support
     type: supporting
     accessed: '2026-10-18'
+  - url: https://support.google.com/chrome/answer/10468685
+    title: "Manage Chrome safety and security | Google Chrome Help"
+    type: supporting
+    accessed: '2026-12-04'
+  - url: https://support.google.com/android/answer/9654714
+    title: "Manage advanced network settings on your Android phone | Android Help"
+    type: supporting
+    accessed: '2026-12-04'
+  - url: https://support.apple.com/guide/personal-safety/ips327569a75/web
+    title: "Review and delete configuration profiles | Apple Support"
+    type: supporting
+    accessed: '2026-12-04'
+  - url: https://ssd.eff.org/module/understanding-and-circumventing-network-censorship
+    title: "Understanding and Circumventing Network Censorship | EFF Surveillance Self-Defense"
+    type: supporting
+    accessed: '2026-12-04'
+  - url: https://www.eff.org/deeplinks/2025/09/opt-out-october-daily-tips-protect-your-privacy-and-security
+    title: "Opt Out October: Daily Tips to Protect Your Privacy and Security | EFF"
+    type: supporting
+    accessed: '2026-12-04'
 emotional_register: null
 tags:
   - free_options
@@ -83,8 +103,8 @@ changelog:
   - version: 2.0.0
     date: '2026-03-01'
     changes: |
-      Major rewrite. Removed Google (8.8.8.8) — privacy-hostile, logs queries, incompatible
-      with framework values. Removed Cloudflare (1.1.1.1) as primary recommendation — mixed
+      Major rewrite. Removed Google (8.8.8.8), privacy-hostile, logs queries, incompatible
+      with framework values. Removed Cloudflare (1.1.1.1) as primary recommendation, mixed
       posture, logs retained. New tiered recommendation: Quad9 (everyone, default),
       NextDNS (power users wanting custom filtering), AdGuard DNS (ad/tracker-blocking focus),
       Mullvad DNS (Mullvad VPN users). Expanded platform notes with specific setup steps.
@@ -98,26 +118,26 @@ lookups:
 ---
 
 ## Why
-Before a website opens, your device looks up the site's name to find its numeric address, which is called a DNS lookup, and that lookup is often sent unencrypted, even when the page itself is encrypted. Say you open a clinic's website at a cafe: your internet provider, or whoever runs the Wi-Fi, can read the lookup and keep a list of the sites you visit. In some countries providers are also ordered to change the answers to block sites. Encrypted DNS scrambles the lookup. It does not hide the addresses you connect to, and a site's name can still show when the connection opens, so it removes one record of your browsing, not all of them.
+Before a website opens, your device looks up the site's name to find its numeric address, which is called a DNS lookup, and that lookup can be sent unencrypted, even when the page itself is encrypted. Say you open a clinic's website at a cafe: your internet provider, or whoever runs the Wi-Fi, can read the lookup and keep a list of the sites you visit. In some countries providers are also ordered to change the answers to block sites. Encrypted DNS scrambles the lookup. It does not hide the addresses you connect to, and a site's name can still show when the connection opens, so it removes one record of your browsing, not all of them.
 
 ## What
-Before a site opens, your device looks up its name to get a numeric address, which is called a DNS lookup, and that lookup often goes out unencrypted. So your internet provider, or whoever runs the network you are on, can read which sites you visit. Turn on private DNS, also called encrypted DNS, which scrambles the lookup so they can no longer read it. It does not hide the addresses your device then goes to, and the site's name can often still be seen, so it removes one record of your browsing, not all of them. The DNS provider you switch to can still read your lookups, so choose one you trust.
+Turn on private DNS, also called encrypted DNS, which scrambles the lookup so your internet provider, or whoever runs the network you are on, can no longer read it. It does not hide the addresses your device then goes to, and the site's name can often still be seen, so it removes one record of your browsing, not all of them. The DNS provider you switch to can still read your lookups, so choose one you trust.
 ## How
 ### all
 Do this
-Switch on private DNS, so the company providing your internet can no longer read the site names your device looks up.
+Switch on private DNS, so the company providing your internet can no longer read the site names in your DNS lookups.
 
 Where to look
 - Android: search Settings for Private DNS, choose Private DNS provider hostname, enter the hostname from your provider, and save.
-- iPhone and Mac: there is no switch to type a provider into. Install the configuration profile or app your provider offers, then turn it on. On an iPhone, installed profiles are listed in Settings under VPN & Device Management. Install a profile only from the provider's own website, because a profile can change your device's settings. The guide below shows which providers offer a profile.
+- iPhone and Mac: there is no switch to type a provider into. Install the configuration profile or app your provider offers, then turn it on. On an iPhone, installed profiles are listed in Settings under General > VPN & Device Management. Install a profile only from the provider's own website, because a profile can change your device's settings. The guide below shows which providers offer a profile.
 - Windows 11: in the DNS settings of your network connection, choose Manual, enter the provider's address, turn DNS over HTTPS on, and turn Fallback to plaintext off, so Windows does not send a lookup unencrypted when the encrypted one fails. If Windows does not recognise the provider, choose the manual template and enter the DNS over HTTPS address from the provider's site. Windows 10 has no such setting, so use your browser's setting there.
 Your browser may have its own setting, which covers only what you open in that browser. In Chrome it is Use secure DNS, and choosing a provider there stops it falling back to unencrypted lookups.
 
-You will need an address
+You will need the provider's details
 Android asks for the provider's hostname, and Windows for its numeric address. The provider's own site gives what you need. The guide below lists recommended providers and what each says it keeps.
 
 Test it
-Go back to the setting and check it now shows your provider, then open a few sites. If pages stop loading, the hostname or address is wrong, or the provider cannot be reached encrypted. Fix it, or switch the setting off, which sends your lookups unencrypted again. Some providers also have a page on their site that confirms your lookups are reaching them encrypted.
+Go back to the setting and check it now shows your provider, then open a few sites. If pages stop loading, the hostname or address may be wrong, or the provider may not work encrypted. Correct the setting, or switch it off, though that sends your lookups unencrypted again.
 ## Where
 ### res-guide-dns-001
 lists recommended DNS providers.
@@ -125,7 +145,7 @@ lists recommended DNS providers.
 ### govt_monitors_traffic
 What this setting does not hide
 Encrypted DNS encrypts the lookups your device makes. It does not hide that your device is using encrypted DNS, and someone inspecting your traffic closely can still see that much.
-Where traffic is inspected in that kind of detail, and few people around you use encrypted DNS, using it can itself stand out.
+If your traffic is inspected that closely and few people around you use encrypted DNS, using it can make you stand out.
 
 What helps
 If you use a VPN, use the VPN's own DNS, so your lookups travel encrypted with the rest of your traffic and are not visible on their own.
