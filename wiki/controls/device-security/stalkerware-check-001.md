@@ -63,12 +63,8 @@ last_verified: '2026-03-04'
 verified_by:
   - org:eff.org
 sources:
-  - url: https://stopstalkerware.org/information-for-survivors/
-    title: Information for Survivors — Coalition Against Stalkerware
-    type: primary
-    accessed: '2026-03-06'
   - url: https://stopstalkerware.org/resources/
-    title: Resources — Coalition Against Stalkerware
+    title: 'Resources: Coalition Against Stalkerware'
     type: supporting
     accessed: '2026-03-04'
   - url: https://support.apple.com/guide/personal-safety/safety-check-iphone-ios-16-ips2aad835e1/web
@@ -79,6 +75,26 @@ sources:
     title: See devices with account access - Google Account Help
     type: primary
     accessed: '2026-09-27'
+  - url: https://stopstalkerware.org/stalkerware-detection-removal-and-prevention/
+    title: "Stalkerware detection, removal and prevention: Coalition Against Stalkerware"
+    type: supporting
+    accessed: '2026-12-07'
+  - url: https://www.techsafety.org/spyware-and-stalkerware-phone-surveillance
+    title: "Spyware and stalkerware: phone surveillance: NNEDV Safety Net"
+    type: supporting
+    accessed: '2026-12-07'
+  - url: https://consumer.ftc.gov/articles/stalkerware-what-know
+    title: "Stalkerware: what to know: FTC"
+    type: supporting
+    accessed: '2026-12-07'
+  - url: https://support.apple.com/guide/personal-safety/ips327569a75/web
+    title: "Manage configuration profiles: Apple Personal Safety User Guide"
+    type: supporting
+    accessed: '2026-12-07'
+  - url: https://support.google.com/accessibility/android/answer/6376570?hl=en
+    title: "Get started on Android with TalkBack and Accessibility settings: Android Accessibility Help"
+    type: supporting
+    accessed: '2026-12-07'
 emotional_register: null
 tags:
   - sensitive
@@ -95,35 +111,31 @@ changelog:
 ---
 
 ## Why
-Stalkerware lets someone else see your messages, calls, location and photos, usually with no sign on the phone. It is usually put there by someone who had your unlocked phone in their hands, or who knows your account password. It is built to stay hidden, so it is hard to find. If it is there, someone has chosen to watch you without telling you, and that can be part of wider abuse.
+Stalkerware is a spy app someone puts on your phone to see your messages, calls, location and photos, often with no sign on the phone. It is usually put there by someone who had your unlocked phone in their hands, or who knows your account password. If it is there, someone is watching you in secret, and that can be part of other abuse.
 ## What
-Check your phone for an app you never put there, and for apps with more access than they need. Stalkerware hides on the phone and sends your location, messages and calls to someone else. It is usually put on by someone who had your unlocked phone in their hands.
+Check your phone for apps you never put there, and for apps with more access than they need. Also check who is signed in to your accounts, because someone who has your password doesn't need an app at all.
 ## How
 ### all
 Before you start
-If you think you may be in danger, do not look into this on the device you suspect.
-Use a friend's phone.
-Whoever is watching the phone can see what you look up on it.
+If you think you may be in danger, don't search the web about spy apps on the phone you suspect. Use a friend's phone: if a spy app is on yours, the person watching you can see what you search.
+Removing or changing anything may alert the person, so wait until you have help.
 
 Do this
 Look for apps you did not install, and for permissions that give an app more reach than it needs.
 
-What to look for
-Apps you do not recognise. Look at the full list, not the home screen, because anything meant to hide will not have an icon there.
-- iPhone: search Settings for iPhone Storage.
-- Android: search Settings for Apps, open the full list, and choose to show system apps from its menu.
-On Android, any app holding accessibility permission that you did not grant. That permission is how an app reads your messages, so these tools nearly always ask for it. Search Settings for Accessibility to see which apps have it.
-On Android, any app listed as a device admin app, which is how these tools resist being deleted. Search Settings for Device admin apps.
-A device management profile or work profile you did not set up. On iPhone, search Settings for VPN & Device Management.
-A shared account. Someone who knows your Apple or Google password can see your location, photos and messages without any app on your phone.
-- iPhone: Safety Check shows who can see your location and which devices are signed in to your Apple Account. Search Settings for Safety Check, and look before you change anything.
-- Google account: in your Google Account's security settings, open Your devices to see every phone and computer signed in.
+Apps to look for
+- Look for apps you don't recognise in the full list of apps, not just on the home screen. A spy app can have a plain, ordinary name. iPhone: search Settings for iPhone Storage. Android: open the full list of apps in Settings. The names differ between phones, so if there is an option to show system apps, turn it on.
+- Android: search Settings for Accessibility, and look for an app there that you didn't turn on yourself.
+- iPhone: look for a profile you didn't set up. Search Settings for VPN & Device Management.
 
-Do not rush to delete it
-Removing it tells whoever installed it that you know.
-If whoever installed it could become dangerous, talk to a domestic abuse service before you change anything. Its staff help people whose phones are watched every day, and can help you plan what to change first.
-The same goes for stopping sharing in Safety Check or signing someone out of your account, because the other person may notice.
-The Coalition Against Stalkerware lists organisations that can help: stopstalkerware.org
+Who is in your accounts
+- iPhone: search Settings for Safety Check, and open Manage Sharing & Access to see who can see your location. Don't tap Emergency Reset yet: it stops all sharing at once, and the person may notice.
+- Google: open Your devices in your Google Account's security settings.
+
+Don't remove anything yet
+Finding nothing doesn't prove the phone is clean. Note anything you find. A screenshot may sync to an account the person can see, so ask whoever is helping you where to keep it.
+If the person watching you could become dangerous, talk to a domestic abuse service before you change anything. Its staff help people whose phones are watched every day, and can help you plan what to change first. The Coalition Against Stalkerware lists organisations that can help: stopstalkerware.org
+
 ## Law
 ### global
 In some countries, putting monitoring software on someone's device without their consent is a crime.
