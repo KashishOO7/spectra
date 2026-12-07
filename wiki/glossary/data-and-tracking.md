@@ -2,7 +2,7 @@
 ## data breach
 also: breach, breaches, data breaches
 
-Personal records held by a company or organisation are stolen or exposed, so that people who should not have them get copies.
+A data breach is when personal records held by a company or organisation are stolen, lost or exposed to people who should not have them.
 
 ## session token
 also: session tokens
@@ -22,7 +22,7 @@ A website where anyone can type in a name and see that person's address, phone n
 ## credit freeze
 also: credit freezes
 
-In some countries, a block on your credit file. While it is on, lenders cannot check the file, so a loan or card applied for in your name is usually refused.
+In some countries, a block on your credit file. While it is on, lenders see that the file is frozen and usually refuse new credit.
 
 ## opt-out
 also: opt-outs, opt out
@@ -54,16 +54,16 @@ A company recording what you do on different websites and joining it into one re
 ## content blocker
 also: content blockers
 
-A browser add-on, or a setting built into some browsers, that stops ads and trackers from loading on the pages you visit.
+A browser add-on, or a setting built into some browsers, that blocks many ads and trackers from loading on the pages you visit.
 
 ## ad personalisation
 also: ad personalization
 
-Choosing which ads to show you from what a company has recorded about you, such as your searches, the videos you watched and your general area.
+Choosing which ads to show you based on what a company has recorded about you, such as your searches, the videos you watched and your general area.
 
 ## privacy dashboard
 
-The page in an account's settings that shows what is saved about you, and where you can delete it or turn some of the saving off.
+The page in an account's settings that shows some of the activity saved about you, with controls to delete it or limit some of it.
 
 ## browser extension
 also: browser extensions
