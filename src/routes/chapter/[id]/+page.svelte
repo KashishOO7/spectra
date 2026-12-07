@@ -42,7 +42,7 @@
     class="inline-flex items-center min-h-[44px] text-sm text-dim hover:text-body transition-colors mb-4" />
 
   <p class="text-sm font-semibold text-teal-light">{text(chapters, 'label')}</p>
-  <h1 class="text-3xl font-bold text-white mt-1 mb-6">{data.name}</h1>
+  <h1 class="text-3xl font-bold text-white mt-1 mb-6" data-iris="heading">{data.name}</h1>
 
   <ChapterStory chapter={data.id} />
 
@@ -53,7 +53,7 @@
     <div class="mt-2 grid gap-1.5" style="grid-template-columns: repeat({shown.length}, 1fr)" aria-hidden="true">
       {#each shown as s}<i class="block h-1.5 rounded-full {done.has(s.id) ? 'bg-teal' : 'bg-viz-off'}"></i>{/each}
     </div>
-    <ul class="mt-4 panel p-2 divide-y divide-border">
+    <ul class="mt-4 panel p-2 divide-y divide-border" data-iris="steps">
       {#each shown as s (s.id)}
         {@const isDone = done.has(s.id)}
         <li data-chapter-step={s.id}>
@@ -81,6 +81,6 @@
   {/if}
 
   <div class="mt-8">
-    <a href={openList.href} class="btn-ghost">{openList.text}</a>
+    <a href={openList.href} class="btn-ghost" data-iris="open-list">{openList.text}</a>
   </div>
 </div>
