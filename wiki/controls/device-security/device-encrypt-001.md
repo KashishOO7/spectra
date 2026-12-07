@@ -52,9 +52,9 @@ multiplier_reasons:
   opportunistic: 'A lost or stolen device is about the same risk for anyone.'
   targeted_individual: 'A person after you who takes the device wants what is on it, and encryption keeps it unreadable while the device is locked. Was 1.6 until 2026-10-19.'
   intimate_partner: 'A partner usually reaches the phone unlocked or knows the PIN, and encryption does not help then; the screen lock step does. Was 2.0 until 2026-10-19.'
-  domestic_government: 'A seized device that is encrypted cannot be read without the password.'
+  domestic_government: 'A seized device that is off and encrypted cannot be read without the password.'
   foreign_government: 'Devices are taken or copied at borders and in hotels, and encryption is what keeps a copy unreadable.'
-  criminal_org: 'Thieves who sell devices and the data on them are stopped by encryption, so a small rise.'
+  criminal_org: 'Thieves cannot read the data on a device that is off and encrypted, so a small rise.'
 compensating_controls: []
 depends_on: []
 related_items:
@@ -69,11 +69,11 @@ verified_by:
   - org:anonymousplanet.org
 sources:
   - url: https://privacyguides.org/en/encryption/
-    title: Encryption — Privacy Guides
+    title: 'Encryption: Privacy Guides'
     type: primary
     accessed: '2026-03-04'
   - url: https://ssd.eff.org/module/how-encrypt-your-windows-device
-    title: How to Encrypt Your Windows, Mac, or Linux Computer — EFF Surveillance Self-Defense
+    title: 'How to Encrypt Your Windows, Mac, or Linux Computer: EFF Surveillance Self-Defense'
     type: supporting
     accessed: '2026-03-06'
 emotional_register: null
@@ -94,31 +94,27 @@ changelog:
 ---
 
 ## Why
-Say an unencrypted laptop is stolen from a car, or seized at a border. Nobody needs your password to read it: they can start it from a USB drive instead of its own system, or take its drive out and connect it to another computer, and copy your files. Full-disk encryption scrambles the drive, so without your password the thief has only scrambled data. The protection holds while the laptop is switched off. Once it is on and you have logged in, anyone at the keyboard can read your files. So turn encryption on before a laptop goes missing, because once it is gone you cannot turn it on.
+If a laptop with no encryption is stolen from a car, the thief doesn't need your password. They can take out the drive, where the files are kept, connect it to another computer and copy everything. Full-disk encryption encrypts everything on the drive, so without your password nobody can read it while the laptop is off. While the laptop is on and you're signed in, the files are unlocked.
 ## What
-If someone steals your laptop, they can read your files unless the drive is encrypted. So turn on full-disk encryption, which scrambles everything on the drive, so no one can read what is on a lost or stolen device without your password. Most phones do this already once a screen lock is set. On a computer it may be on already, it may be a setting you switch on, or it may not be offered at all, so check. Save the recovery key somewhere you can reach without that computer, because without it the encryption locks you out too.
+Phones can be encrypted too. This step is about your computer, so check it now, because you can't turn encryption on after the laptop is gone. Then save the computer's recovery key, a long code that opens the drive if you forget your password.
 ## How
 ### all
 Do this
 Turn encryption on, so a lost or stolen device cannot be read.
+Back up the files you cannot lose before you start.
 
-What to look for
-- Phones: Android phones and iPhones encrypt by themselves once a screen lock is set. What you control is the lock, so set a PIN or passcode.
-- Windows: search Settings for Device encryption and turn it on. On the Pro, Education and Enterprise editions of Windows it can be called BitLocker instead. You need to be signed in with an administrator account. If neither appears, Windows cannot encrypt this computer by itself, and the guide below lists what you can do instead.
+Where to look
+- Windows: search Settings for Device encryption and turn it on. On Pro, Enterprise or Education editions, search the Start menu for BitLocker. You need an administrator account. If you don't see either one, the guide linked below lists what you can do.
 - Mac: search System Settings for FileVault and turn it on.
-- Linux: encryption is chosen when Linux is installed. If it was not chosen, turning it on means backing up your files, wiping the drive and installing Linux again.
+- Linux: encryption is chosen when Linux is installed. If you did not choose it then, you may need to reinstall to turn it on.
 
 The recovery key
-Save the recovery key somewhere you can reach without that computer: in your password manager, or on paper kept away from the computer.
-- Windows: if the computer turned on Device encryption itself and you signed in with a Microsoft account, the key was saved to that account, and you can see it from another device at aka.ms/myrecoverykey. If someone else set up the computer, the key may be in their account instead.
-- Mac: FileVault asks whether your iCloud account or a recovery key should unlock the disk if you forget your password. If you choose the key, save it as above.
+Keep it in your password manager, or on paper away from the computer. Without it, a forgotten password can lock you out.
+- Windows: if you're signed in with a Microsoft account, the key may already be saved there, at aka.ms/myrecoverykey.
+- Mac: FileVault offers your iCloud account or a recovery key. If you pick the key, save it.
 
 Test it
-Go back to the same setting and read what it says.
-- Windows: Device encryption should say On, or BitLocker on the editions that have it.
-- Mac: FileVault should say On.
-- Phones: restart the phone. If it asks for your PIN or passcode before your face or fingerprint will work, the lock that protects the encrypted storage is set.
-Do not judge a computer by its start-up screen. With encryption on, most computers start up looking exactly as they did before.
+Open the same setting again. Device encryption, BitLocker or FileVault should say On. Don't judge by the start-up screen: an encrypted computer starts up looking the same as before.
 ## Where
 ### res-guide-eff-ssd-001
 has a guide to encrypting Windows, Mac and Linux computers, including what to do when Windows offers no encryption.
@@ -126,8 +122,8 @@ has a guide to encrypting Windows, Mac and Linux computers, including what to do
 ### border_device_inspection
 What encryption covers here, and what it does not
 Encryption protects what is on a device that is taken from you while it is switched off. It protects nothing on a device you have been made to unlock.
-In many countries officers at a crossing can require you to unlock, and what happens if you refuse differs by country and by whether you are a citizen of it.
+In many countries officers at a crossing can require you to unlock your device. What happens if you refuse depends on the country, and on whether you are a citizen there.
 
 What actually helps
-Travel with less on the device. That is the only protection here that does not depend on what you are asked to do.
-Power the device fully off before you arrive, so the first unlock has to be your code rather than your face or your finger.
+Take less on the device when you travel. Nobody can ask to see what isn't on it.
+Power the device fully off before you arrive, so on most phones the first unlock after a restart needs your code.
