@@ -55,7 +55,7 @@ sources:
     type: primary
     accessed: '2026-09-29'
   - url: https://www.techsafety.org/resources-survivors/technology-safety-plan
-    title: Technology Safety Plan — Safety Net Project
+    title: 'Technology Safety Plan: Safety Net Project'
     type: supporting
     accessed: '2026-09-29'
 emotional_register: null
@@ -72,36 +72,27 @@ changelog:
 ---
 
 ## Why
-A Bluetooth tracker is a small tag, such as an AirTag, that people attach to their keys or bag so their phone can show where it is. Hidden in someone else's bag, coat or car, the same tag shows its owner where that person goes. iPhones and Android phones can alert you when a tracker that is away from its owner keeps moving with you, and the alerts work between the two kinds of phone.
+A Bluetooth tracker is a small tag, such as an AirTag, that people attach to their keys or bag so their phone can show where it is. Hidden in someone else's bag, coat or car, the same tag shows its owner where that person goes. iPhones and Android phones can alert you when someone else's tracker keeps moving with you.
 ## What
-Check that your phone alerts you when an unknown Bluetooth tracker is moving with you. If an alert arrives, find the tracker before you decide what to do with it, and if you think someone you know put it there, talk to the police, a domestic abuse service or someone you trust before you turn it off.
+Check that your phone's tracker alerts are on. If an alert arrives, find the tracker before you decide what to do. If someone you know may have put it there, get help before you turn it off.
 ## How
 ### all
 Before you start
 If you think you are in danger now, go to a safe public place and contact the police.
 
 Do this
-- iPhone: search Settings for Tracking Notifications and check that Allow Notifications is on. Bluetooth and Location Services need to be on too, and Airplane Mode off.
-- Android: the alerts are on unless someone turned them off. Search Settings for Unknown tracker alerts to check, and tap Scan now to look for a tracker near you at any time.
+- iPhone: search Settings for Tracking Notifications and check that Allow Notifications is on. Bluetooth and Location Services need to be on too.
+- Android: search Settings for Unknown tracker alerts and check that Allow alerts is on. Scan now looks for a tracker near you.
 
-What an alert does and does not tell you
-The alerts cover only trackers made to work with them, and one arrives only after a tracker has moved with you for a while. No alert is not proof that nothing is there.
-An alert is not proof that someone is following you either. It can come from something you borrowed, or from a tracker carried by someone you are travelling with.
-Turning off Bluetooth or location on your phone, or turning on Airplane Mode, does not stop the tracker sharing where it is.
+What an alert means
+- Alerts come only after a tracker has moved with you for a while, and only for trackers that work with your phone's alerts. Even with no alert, a tracker can be there.
+- An alert does not prove you are being followed.
+- Turning off Bluetooth or location on your phone does not stop the tracker.
 
 When an alert arrives
-Tap the alert to open a map of where the tracker has been with you.
-Tap Play sound to make the tracker ring, then follow the sound. On Android, playing the sound does not tell the owner.
-If the tracker does not ring, search your things: jacket pockets, the outer pockets of a bag, and your car.
-On iPhone, the Find My app lists every tracker you were alerted about: open Items and scroll to the bottom.
+Tap it to see a map of where the tracker has been with you. Tap Play sound and follow the sound. On Android, playing it does not tell the owner. If you can't hear a sound, search the pockets of your jackets and bags, and check your car, including the outside, but only where it is safe to look. If the tracker might belong to someone you know, or you feel unsafe, get help before you search for it. On iPhone, Find My lists past alerts at the bottom of Items.
+If you find it, take a screenshot of what your phone shows about it first. With an AirTag, hold the top of a phone that has NFC near its white side. A page opens with its serial number and the last four digits of the phone number of whoever registered it.
 
-If you find the tracker
-Before you turn the tracker off, take a screenshot of what your phone shows about it.
-With an AirTag, hold the top of your iPhone, or of an Android phone that has NFC, near the AirTag's white side. A page opens with its serial number and the last four digits of the phone number of the person who registered it.
+Before you turn it off
+If someone you know may have put it there, get help before you turn it off. Once it is off, they stop seeing where you are and may notice, and some people become more dangerous then. Keep the tracker and its serial number for the police. Then follow your phone's steps: Instructions to Disable on iPhone, Next steps on Android.
 
-If you think someone you know put it there
-Once the tracker is off, whoever put it there stops seeing where you are, and they may notice. Some people become more dangerous when they can no longer see where you are.
-Talk to the police, a domestic abuse service or someone you trust before you turn it off. They can help you decide what to do and in what order. Keep the tracker and its serial number for the police. With an AirTag, they can ask the company that made it for information about it.
-
-To turn it off
-To turn the tracker off, follow the steps your phone shows: Instructions to Disable on iPhone, Next steps on Android. Its owner then stops seeing where it is now, but may still see the last place it was.
