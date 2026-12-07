@@ -100,7 +100,7 @@
 </div>
 
 <style>
-  .topics { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .topics { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
   .topics .topic { border-radius: 14px; text-align: left; }
   .topics .topic:last-child { grid-column: 1 / -1; }
   @media (min-width: 640px) {
@@ -108,9 +108,11 @@
     .topics .topic { justify-content: center; border-radius: 999px; }
   }
   .topic {
-    display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px;
+    display: inline-flex; align-items: center; gap: 8px; min-width: 0; max-width: 100%;
+    min-height: 44px; padding: 0 16px;
     border-radius: 999px; border: 1px solid rgb(var(--c-muted)); background: rgb(var(--c-surface));
-    color: rgb(var(--c-bright)); font-weight: 600; font-size: 15px;
+    color: rgb(var(--c-bright)); font-weight: 600; font-size: var(--fs-sm);
+    overflow-wrap: anywhere;
   }
   .topic:hover { border-color: rgb(var(--c-teal)); }
   .topic[aria-pressed='true'] { background: rgb(var(--c-teal-dim)); border-color: rgb(var(--c-teal)); color: rgb(var(--c-teal-light)); }
