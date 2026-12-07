@@ -204,7 +204,7 @@ if (findings.length === 0) {
   process.exit(0);
 }
 
-console.log(`${R}${BOLD}✗ I5 violated — ${findings.length} internal(s) rendering to a person${X}\n`);
+console.log(`${R}${BOLD}✗ I5 violated: ${findings.length} internal(s) rendering to a person${X}\n`);
 const byFile = new Map<string, Finding[]>();
 for (const f of findings) {
   if (!byFile.has(f.file)) byFile.set(f.file, []);
@@ -212,7 +212,7 @@ for (const f of findings) {
 }
 for (const [file, list] of byFile) {
   console.log(`  ${D}${file}${X}`);
-  for (const f of list) console.log(`    ${R}✗${X} line ${f.line}: ${f.what} — ${D}${f.snippet}${X}`);
+  for (const f of list) console.log(`    ${R}✗${X} line ${f.line}: ${f.what}: ${D}${f.snippet}${X}`);
 }
 console.log(`\n${D}Allowed surfaces: ${[...ALLOWED_FILES, ...ALLOWED_NOTES].join(', ')} and the /graph percentage.${X}\n`);
 process.exit(1);
