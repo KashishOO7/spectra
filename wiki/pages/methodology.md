@@ -83,7 +83,7 @@ priority = score_weight
 (when you have already done a stronger step)
 
 ## formula-note
-Two of your own answers come before the formula. A step you answered No or Not sure to in the five questions on the start page goes first, in the order the questions were asked, and a step you put off with Not now goes to the end. Among the rest, a round of Real or scam or the quiz can move a scam step earlier, never later, as explained below under Social-engineering weight.
+Two of your own answers come before the formula. If you answered No or Not sure to a step's question in the five questions on the start page, that step goes first, in the order the questions were asked, and a step you put off with Not now goes to the end. Among the rest, a round of Real or scam or the quiz can move a scam step earlier, never later, as explained below under Social-engineering weight.
 
 ## rubric-heading
 score_weight, and the rubric
@@ -174,7 +174,7 @@ opportunistic: 0.1
 Social-engineering weight
 
 ## se-body
-A round of Real or scam, or the social engineering quiz, can move a scam step earlier in your playbook. It never moves one later, and never changes a count or the weighted figure. A scam that got past you, or a high answer in the quiz, raises the step for the kind of manipulation that scam used by {formula}, where score is your result for that kind from 0 to 100. The value is never below 1.0, so it runs from 1.0 to 1.4.
+A round of Real or scam, or the social engineering quiz, can move a scam step earlier in your playbook. It never moves one later, and never changes a count or the weighted figure. A scam that got past you, or a high answer in the quiz, raises the step for the kind of manipulation that scam used. The step is raised by {formula}, where score is your result for that kind from 0 to 100. The value is raised to at least 1.0, so it runs from 1.0 to 1.4.
 ### formula
 0.8 + score/100 × 0.6
 
