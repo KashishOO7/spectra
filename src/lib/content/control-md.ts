@@ -1,7 +1,7 @@
 
 import yaml from 'js-yaml';
 
-const BODY_FIELDS = [
+export const BODY_FIELDS = [
   'threat_narrative', 'description', 'platform_notes', 'resources',
   'track_notes', 'environment_notes', 'legal_notes'
 ] as const;
