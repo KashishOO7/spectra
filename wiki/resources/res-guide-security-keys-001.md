@@ -22,4 +22,4 @@ sources:
 
 # Privacy Guides: security keys
 
-Privacy Guides' recommended security keys, for people who want a sign-in that a fake website cannot trick. Most people do not need one.
+Privacy Guides' recommended security keys, for people who want a sign-in that is much harder for a fake website to trick. Most people do not need one.
