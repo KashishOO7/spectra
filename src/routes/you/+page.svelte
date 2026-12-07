@@ -86,7 +86,7 @@
 </svelte:head>
 
 <div class="max-w-3xl mx-auto px-4 sm:px-6 py-8" data-ready={ready ? 'true' : null}>
-  <BackLink parent={home} class="inline-flex items-center min-h-[44px] text-sm text-dim hover:text-body transition-colors mb-4" />
+  <BackLink parent={home} class="inline-flex items-center min-h-[48px] sm:min-h-[44px] text-sm text-dim hover:text-body transition-colors mb-4" />
   <h1 class="text-3xl font-bold text-white">{text(you, 'heading')}</h1>
   <p class="mt-2 text-lg text-body max-w-[52ch]">{text(you, 'lead')}</p>
 
@@ -112,7 +112,7 @@
       <p class="mt-5 text-sm text-dim">{text(you, 'last-open')}</p>
       <p class="mt-0.5 text-base font-semibold text-bright">{lastStep.title}</p>
     {/if}
-    <a href={continueHref} class="btn-primary btn-sm mt-4" data-you-continue>
+    <a href={continueHref} class="btn-primary btn-sm mt-4 min-h-[48px] sm:min-h-[44px]" data-you-continue>
       {resumable || (result && result.total_implemented > 0) ? text(you, 'continue') : text(you, 'start')}
     </a>
   </section>
@@ -144,8 +144,8 @@
       </ul>
     {/if}
     <div class="mt-4 flex flex-wrap gap-3">
-      <a href={pastGame.href} class="btn-ghost btn-sm">{pastGame.text}</a>
-      <a href={pastQuiz.href} class="btn-ghost btn-sm">{pastQuiz.text}</a>
+      <a href={pastGame.href} class="btn-ghost btn-sm min-h-[48px] sm:min-h-[44px]">{pastGame.text}</a>
+      <a href={pastQuiz.href} class="btn-ghost btn-sm min-h-[48px] sm:min-h-[44px]">{pastQuiz.text}</a>
     </div>
   </details>
 
@@ -170,7 +170,7 @@
       {/each}
     </ul>
     <p class="mt-4 text-sm text-dim">{COVERED_MEANS}</p>
-    <a href={openMap.href} class="mt-3 inline-flex min-h-[44px] items-center text-base font-semibold text-teal-light link-inline">{openMap.text}</a>
+    <a href={openMap.href} class="mt-3 inline-flex min-h-[48px] sm:min-h-[44px] items-center text-base font-semibold text-teal-light link-inline">{openMap.text}</a>
   </details>
 
   <details class="panel p-5 sm:p-6 mt-4 group" bind:open={opened.setup} data-you-section="setup">
@@ -188,8 +188,8 @@
       <span class="text-dim sm:hidden transition-transform group-open:rotate-90" aria-hidden="true">›</span>
     </summary>
     <ul class="mt-3 space-y-1">
-      <li><a href={journey.href} class="inline-flex min-h-[44px] items-center text-base text-teal-light link-inline">{journey.text}</a></li>
-      <li><a href={print.href} class="inline-flex min-h-[44px] items-center text-base text-teal-light link-inline">{print.text}</a></li>
+      <li><a href={journey.href} class="inline-flex min-h-[48px] sm:min-h-[44px] items-center text-base text-teal-light link-inline">{journey.text}</a></li>
+      <li><a href={print.href} class="inline-flex min-h-[48px] sm:min-h-[44px] items-center text-base text-teal-light link-inline">{print.text}</a></li>
     </ul>
   </details>
   {/if}
