@@ -25,14 +25,14 @@ Any software made to cause harm on a device, such as stealing data, spying on it
 An app or program put on someone's phone without their knowledge or consent, which lets another person secretly see their location, messages, photos, calls and searches.
 
 ## voice cloning
-also: deepfake, deepfakes
+also: cloned voice, deepfake, deepfakes
 
 Using AI to make audio or video that copies a real person's voice or face, from recordings of them. It can be convincing enough to fool people who know them.
 
 ## AI language model
-also: language model, large language model, LLM
+also: AI model, language model, large language model, LLM
 
-An AI trained on very large amounts of text, so that it can write, summarise and translate text. AI chat apps are built on this kind of AI.
+An AI trained on very large amounts of text, so that it can write, summarise and translate text. Chatbots are built on language models.
 
 ## exploit
 also: exploited, exploiting
@@ -47,7 +47,7 @@ Searching the web with a picture instead of words, to find other websites where 
 ## cryptocurrency
 also: crypto
 
-Digital money that is usually not issued by a bank or a government, kept in a digital wallet and sent from one wallet to another. Once you pay with it, you can usually get the money back only if the person you paid sends it back.
+Digital money that is usually not issued by a bank or a government, kept in a digital wallet and sent from one wallet to another. Once you pay with it, the payment is hard to reverse. You get the money back only if the person you paid chooses to send it.
 
 ## remote access app
 also: remote access apps
