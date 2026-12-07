@@ -97,14 +97,14 @@ changelog:
 ---
 
 ## Why
-Most lockouts have an ordinary cause: a forgotten password, a lost phone that received the codes, or an old email address or number the account still sends to. Sometimes someone else has changed the password. Either way, only the service can let you back in, and only once you prove the account is yours.
+A lockout often has an ordinary cause: a forgotten password, a lost phone that received the codes, or an old email address or number the account still sends to. Sometimes someone else has changed the password. Either way, only the service can let you back in, and only once you prove the account is yours.
 ## What
 Start from the service's own sign-in page and its forgot password link, and have your backup codes ready if you saved any. The service may ask questions to check it is you, and some services make you wait several days. Support staff cannot skip those checks for you, and nobody outside the service can.
 ## How
 ### all
 Start here
 Type the service's web address yourself, or open its app, and use the forgot password link on its sign-in page.
-A search can put adverts and look-alike sites above the real page.
+Search results can include adverts for paid services that promise to get you back in.
 
 Use a device that is still signed in
 If a phone, tablet or computer is still signed in to the account, change the password from there. Some services let a device that is already signed in do this without the full recovery process.
@@ -129,16 +129,16 @@ An account from work or school is recovered through whoever runs it there.
 There is no guarantee you get the account back, and a service that cannot confirm the account is yours is right to refuse.
 
 While you wait
-While a recovery request is open, leave the account alone on your other devices, because on some services using it during the wait cancels the recovery. Do not send a second recovery request either, because on some services that interrupts or cancels the first.
-Any other account that sends its password reset emails to this one cannot be reset by email while you are locked out, and if someone else has this account, they can reset those too. On each one you can still sign in to, change the recovery email to an address you control.
-If someone else has the account, tell the people you usually talk to through it not to trust messages from it for now, because whoever has it can write to them as you.
-Do not pay anyone who offers to get the account back, and never give anyone your password or a code.
+- While a recovery request is open, leave the account alone on your other devices, because on some services using it during the wait cancels the recovery. Do not send a second recovery request either, because on some services that makes the wait longer.
+- Other accounts may send their password reset emails to this one. You can't reset those by email while you're locked out, and if someone else has this account, they can reset them. On each one you can still sign in to, change the recovery email to an address you control.
+- If someone else has the account, tell the people you usually talk to through it not to trust messages from it for now, because whoever has it can write to them as you.
+- Do not pay anyone who offers to get the account back, and never give anyone your password or a code.
 
 Afterwards
-Whether you get in or not, check the other accounts you can still sign in to now: the recovery address, the number and the backup codes. The step linked below, Check you can get back into your accounts, goes through each one.
+Whether you get in or not, check the other accounts you can still sign in to now: the recovery address, the number and the backup codes. The step [Check you can get back into your accounts](/checklist/recovery-routes-001) goes through each one.
 ## By situation
 ### known_person_risk
 If a person you know may be behind it
-Somebody who took the account, or who set it up and chose its recovery address and number, may still be able to reach it, and the service's form cannot see that.
+Someone who took the account, or who set it up and chose its recovery address and number, may still be able to get into it, and the recovery form may not be able to tell you who is behind it.
 If the person behind it could be dangerous, talk to a domestic abuse service before you try to take the account back, because some people react badly when they lose access. The abuse service can help you decide what to do first.
 Use a device the person behind it has never had access to, even though the service is more likely to accept a recovery request from your usual one.
