@@ -6,6 +6,7 @@ import yaml from 'js-yaml';
 import { HARMS, TRACK_OPTIONS } from '../src/lib/audit/constants.js';
 import type { Asset, AttackVector, Harm } from '../src/lib/types.js';
 import { readControls } from '../src/lib/content/controls.ts';
+import { BODY_FIELDS } from '../src/lib/content/control-md.ts';
 import { readResources } from '../src/lib/content/resources.ts';
 import { readLookups } from '../src/lib/content/lookups.ts';
 import { WIKI_FOLDERS } from '../src/lib/wiki/read.ts';
@@ -201,7 +202,7 @@ const allIds = new Map<string, string>();
 
 for (const { file, item } of allContent) {
   if (!item || typeof item !== 'object') {
-    fail('YAML_STRUCTURE', file, 'Parsed item is not an object — check YAML format');
+    fail('YAML_STRUCTURE', file, 'Parsed item is not an object: check YAML format');
     continue;
   }
 
@@ -216,7 +217,7 @@ for (const { file, item } of allContent) {
   }
 
   if (allIds.has(item.id)) {
-    fail('UNIQUE_IDS', file, `Duplicate ID '${item.id}' — also declared in ${allIds.get(item.id)}`);
+    fail('UNIQUE_IDS', file, `Duplicate ID '${item.id}': also declared in ${allIds.get(item.id)}`);
   } else {
     allIds.set(item.id, file);
   }
@@ -260,19 +261,19 @@ for (const { file, item } of allChecklistItems) {
 
   if (typeof item.description !== 'string' || item.description.trim() === '') {
     fail('DESCRIPTION_PRESENT', file,
-      `description must be a non-empty string — it is the action card headline, the list row, ` +
+      `description must be a non-empty string: it is the action card headline, the list row, ` +
       `the step page h1 and the search blurb, all taken from its first sentence`, id);
   }
 
   for (const adv of (item.adversaries ?? [])) {
     if (!VALID_ADVERSARIES.has(adv)) {
-      fail('VALID_TAXONOMY_VALUES', file, `Invalid adversary '${adv}' — valid: ${[...VALID_ADVERSARIES].join(', ')}`, id);
+      fail('VALID_TAXONOMY_VALUES', file, `Invalid adversary '${adv}', valid: ${[...VALID_ADVERSARIES].join(', ')}`, id);
     }
   }
 
   for (const vec of (item.attack_vectors ?? [])) {
     if (!VALID_ATTACK_VECTORS.has(vec)) {
-      fail('VALID_TAXONOMY_VALUES', file, `Invalid attack_vector '${vec}' — valid: ${[...VALID_ATTACK_VECTORS].join(', ')}`, id);
+      fail('VALID_TAXONOMY_VALUES', file, `Invalid attack_vector '${vec}', valid: ${[...VALID_ATTACK_VECTORS].join(', ')}`, id);
     }
   }
 
@@ -299,7 +300,7 @@ for (const { file, item } of allChecklistItems) {
   }
 
   if (item.maturity_level !== undefined && !VALID_MATURITY.has(item.maturity_level)) {
-    fail('VALID_TAXONOMY_VALUES', file, `Invalid maturity_level '${item.maturity_level}' — must be 1–5`, id);
+    fail('VALID_TAXONOMY_VALUES', file, `Invalid maturity_level '${item.maturity_level}': must be 1–5`, id);
   }
 
   if (item.score_weight !== undefined) {
@@ -331,7 +332,7 @@ for (const { file, item } of allChecklistItems) {
   for (const [adv, mult] of Object.entries(item.threat_model_multipliers ?? {})) {
     if (typeof mult === 'number' && mult > 2.0) {
       warn('NO_MULTIPLIER_ABOVE_TWO', file,
-        `threat_model_multipliers.${adv} = ${mult} > 2.0 — consider escalating to critical alert`, id);
+        `threat_model_multipliers.${adv} = ${mult} > 2.0: consider escalating to critical alert`, id);
     }
   }
 
@@ -353,6 +354,42 @@ for (const { file, item } of allChecklistItems) {
   for (const source of (item.sources ?? [])) {
     if (source?.url && TRACKING_PARAMS.some(p => source.url.includes(p))) {
       fail('NO_TRACKING_URLS', file, `Source URL contains tracking parameter: ${source.url}`, id);
+    }
+  }
+}
+
+
+const stepIds = new Set(
+  allChecklistItems
+    .map(({ item }) => item.id)
+    .filter((id): id is string => typeof id === 'string')
+);
+const STEP_LINK = /\[([^\]\n]+)\]\(\/checklist\/([a-z0-9][a-z0-9-]*)\)/g;
+const STEP_LINK_ANY = /\[[^\]\n]+\]\(\/checklist\/[a-z0-9][a-z0-9-]*\)/;
+const STEP_MENTION = /\bstep\s+linked\s+below\b|\blinked\s+step\b|\bstep\s+below\b|\bthe\s+(?:[a-z0-9][a-z0-9'’-]*\s+){1,6}step\s+(?:shows|says|explains)\b/i;
+
+console.log(`${B}Validating step links…${X}`);
+
+for (const { file, item } of allChecklistItems) {
+  const id = item.id ?? '?';
+
+  for (const { path, value } of stringsIn(item)) {
+    for (const m of value.matchAll(STEP_LINK)) {
+      if (!stepIds.has(m[2])) {
+        fail('STEP_LINK_TARGET', file,
+          `field '${path}' links "${m[1]}" to /checklist/${m[2]}, but no step has the id "${m[2]}"`, id);
+      }
+    }
+  }
+
+  for (const field of BODY_FIELDS) {
+    for (const { path, value } of stringsIn(item[field], field)) {
+      for (const raw of value.split(/(?<=[.!?])\s+|\n/)) {
+        const sentence = raw.trim();
+        if (!sentence || !STEP_MENTION.test(sentence) || STEP_LINK_ANY.test(sentence)) continue;
+        fail('STEP_MENTION_UNLINKED', file,
+          `field '${path}' points at another step but holds no link: "${sentence.slice(0, 180)}"`, id);
+      }
     }
   }
 }
@@ -392,7 +429,7 @@ for (const { file, item } of allThreats) {
 
   if (item.prevalence && !VALID_PREVALENCE.has(item.prevalence)) {
     fail('VALID_TAXONOMY_VALUES', file,
-      `Invalid prevalence '${item.prevalence}' — valid: ${[...VALID_PREVALENCE].join(', ')}`, id);
+      `Invalid prevalence '${item.prevalence}', valid: ${[...VALID_PREVALENCE].join(', ')}`, id);
   }
 
   if (item.likelihood_without_controls && !VALID_LIKELIHOOD.has(item.likelihood_without_controls)) {
@@ -402,7 +439,7 @@ for (const { file, item } of allThreats) {
 
   if (item.sophistication_required !== undefined && !VALID_SOPHISTICATION.has(item.sophistication_required)) {
     fail('VALID_TAXONOMY_VALUES', file,
-      `Invalid sophistication_required '${item.sophistication_required}' — must be 1–5`, id);
+      `Invalid sophistication_required '${item.sophistication_required}': must be 1–5`, id);
   }
 
   for (const track of (item.tracks ?? [])) {
@@ -1077,6 +1114,30 @@ for (const { file, item } of allChecklistItems) {
 }
 
 {
+  const KEEP = new Set(['src/lib/types.ts', 'src/lib/content/control-md.ts']);
+  const walk = (dir: string, acc: string[] = []): string[] => {
+    for (const entry of readdirSync(join(ROOT, dir))) {
+      const rel = `${dir}/${entry}`;
+      if (statSync(join(ROOT, rel)).isDirectory()) walk(rel, acc);
+      else if (/\.(svelte|ts)$/.test(entry) && !KEEP.has(rel)) acc.push(rel);
+    }
+    return acc;
+  };
+  const uncomment = (s: string) => s.replace(/<!--[\s\S]*?-->/g, '').replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '').replace(/\s\/\/.*$/gm, '');
+  for (const rel of walk('src')) {
+    if (/\btime_estimate\b/.test(uncomment(readFileSync(join(ROOT, rel), 'utf-8'))))
+      fail('NO_TIME_SHOWN', rel, 'reads time_estimate; no page says how long a step takes');
+  }
+  const TIME = /\{min(?:utes)?\}|\bminutes? left\b|\bhours? left\b/i;
+  for (const f of readdirSync(join(ROOT, 'wiki/pages')).filter(f => f.endsWith('.md'))) {
+    const rel = `wiki/pages/${f}`;
+    readFileSync(join(ROOT, rel), 'utf-8').replace(/%%[\s\S]*?%%/g, m => m.replace(/[^\n]/g, '')).split('\n').forEach((line, i) => {
+      if (TIME.test(line)) fail('NO_TIME_SHOWN', rel, `line ${i + 1} shows a time left: "${line.trim()}"`);
+    });
+  }
+}
+
+{
   const rel = 'src/lib/audit/chapters.ts';
   const active = allChecklistItems.map(({ item }) => item).filter(i => i && i.status === 'active').map(i => i!.id);
   const known = new Set(allChecklistItems.map(({ item }) => item?.id));
@@ -1117,7 +1178,7 @@ if (warnings.length > 0) {
 }
 
 if (errors.length > 0) {
-  console.log(`${R}${BOLD}FAILURES (${errors.length}) — blocking${X}`);
+  console.log(`${R}${BOLD}FAILURES (${errors.length}): blocking${X}`);
 
   const byFile = new Map<string, ValidationResult[]>();
   for (const e of errors) {
@@ -1134,7 +1195,7 @@ if (errors.length > 0) {
   }
 
   console.log('');
-  console.log(`${R}${BOLD}✗ Validation failed — ${errors.length} error(s) across ${byFile.size} file(s).${X}`);
+  console.log(`${R}${BOLD}✗ Validation failed: ${errors.length} error(s) across ${byFile.size} file(s).${X}`);
   console.log(`${D}Fix all blocking errors before deploying.${X}\n`);
   process.exit(1);
 } else {
