@@ -13,6 +13,18 @@ Main
 ## side-door
 - [Get help](/incident)
 
+## more
+More
+
+## more-label
+More pages
+
+## more-links
+- [Your map](/graph)
+- [Your journey](/timeline)
+- [Print your playbook](/playbook)
+- [Guides](/resources)
+
 ## your-setup
 You
 
@@ -54,6 +66,12 @@ How it works
 Method and sources
 ### about
 About
+### faq
+FAQ
+### reporting
+Reporting it
+### tour
+the tour
 ### step
 the step
 
@@ -91,12 +109,13 @@ Open source
 - [Open source on GitHub](https://github.com/KashishOO7/spectra)
 
 ## footer-licence
-Spectra v2.1.0 · AGPL-3.0 · CC BY-SA 4.0 (content)
+Spectra v3.0.0 · AGPL-3.0 · CC BY-SA 4.0 (content)
 
 ## footer-groups
 ### Help
 - [FAQ](/faq)
 - [Guides](/resources)
+- [Reporting it](/reporting)
 ### About Spectra
 - [How it works](/how-it-works)
 - [Method and sources](/methodology)
