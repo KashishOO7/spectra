@@ -8,7 +8,7 @@ Family setup | Spectra
 Your playbook | Spectra
 
 ## description
-Your playbook, ordered for you. Plain steps with sources. What you choose in Your setup changes the order, and choosing nothing still gets you the steps.
+This is your playbook, put in order for you, with plain steps and their sources. What you choose in Your setup changes the order, and choosing nothing still gets you the steps.
 
 ## loading
 Loading your playbook…
