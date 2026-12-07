@@ -42,7 +42,7 @@ multiplier_reasons:
   opportunistic: 'Harmful software spread in bulk uses known holes that updates close.'
   criminal_org: 'Groups that lock up files and demand money get in through holes that updates have already fixed.'
   targeted_individual: 'A skilled person after you may use a known hole, but most get in other ways, so a smaller rise.'
-  ai_automated: 'This kind is scam messages, copied voices and faked video, which do not use software holes, so no rise. Was 1.2 until 2026-10-19.'
+  ai_automated: 'This kind is scam messages, cloned voices and deepfake video, which do not use software flaws, so no rise. Was 1.2 until 2026-10-19.'
 compensating_controls: []
 depends_on: []
 related_items: []
@@ -80,23 +80,24 @@ changelog:
 ---
 
 ## Why
-Some security updates fix flaws that attackers are already using, and the maker says so when it releases the update. Say your phone shows an update and you tap "later" for months: if it fixed one of those flaws, your phone still has it, and the flaw has been announced. A device that has not installed the update still has the flaw, and flaws like these are one of the ways ransomware gets onto computers.
+Some security updates fix flaws that hackers may already be using. If you tap "later" for months, your phone keeps that flaw long after the fix came out.
 ## What
-When a maker releases a security update, it publishes what the update fixed, so attackers know the flaw exists from that day. So turn on automatic updates for your phone and your computer: the device then installs the fix without you having to remember to.
+So turn on automatic updates on your phone and computer. The fix then goes in as soon as it's out, without you having to remember.
 ## How
 ### all
 Do this
-Turn on automatic updates everywhere: phone, computer, browser and apps.
+Turn on automatic updates for your phone, computer and apps, and restart your browser now and then.
 
-Where to look
-- iPhone: search Settings for Software Update, tap Automatic Updates and turn on Automatically Install. The phone then installs updates overnight while it is charging and on Wi-Fi.
-- Android: search Settings for Software update. Many phones install updates on their own; others wait for you to tap Install. If there is a switch to download them automatically, such as Auto download over Wi-Fi, turn it on, and restart the phone when an update asks.
-- Windows: updates install on their own. Open Windows Update in Settings, check that updates are not paused, and restart when it asks, because an update finishes only after the restart.
-- Mac: search for Software Update, click the info button next to Automatic Updates, and turn on every option there.
-- Apps: on iPhone, App Updates in the App Store settings is on unless you turned it off. On Android, set Auto-update apps in the Play Store's settings. On a Mac, turn on Automatic Updates in the App Store's settings.
-- Browser: most browsers update themselves when you close them and open them again, so close yours fully now and then. If it shows an update or relaunch button, click it.
-If your mobile data is limited, choose Update over Wi-Fi only in the Play Store's Auto-update apps.
+On your phone
+- iPhone: search Settings for Software Update. If the screen offers automatic updates, turn them on.
+- Android: search Settings for Software update. If there's a switch to download updates automatically, turn it on. Restart when an update asks.
+- Apps: on iPhone, turn on App Updates in the App Store settings. On Android, turn on Auto-update apps in the Play Store's settings. If your mobile data is limited, choose the Wi-Fi-only option in the same setting.
+
+On a computer
+- Windows: open Windows Update in Settings, check that updates aren't paused, and restart when asked. An update finishes only after the restart.
+- Mac: search for Software Update, click the info button next to Automatic Updates, and turn on every option.
+- Browser: close it fully now and then so it updates. Click its update button if it shows one.
 
 Test it
-Open the update screen and check for updates. It should say the device is up to date. If it offers an update instead, install it, then check that the automatic setting is still on.
-On Android, About phone in Settings also shows the date of the last security update. If that date is old and the phone offers no update, ask its maker or your mobile network whether it still gets security updates.
+Open the update screen and check for updates. It should say the device is up to date. If it offers one, install it.
+On Android, About phone shows the date of the last security update. If it's old and no update comes, check the maker's support page to see whether the phone still gets updates.
