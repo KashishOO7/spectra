@@ -1,7 +1,7 @@
 ---
 id: incident-breach-monitor-001
 schema_version: 1.0.0
-version: 1.2.0
+version: 1.3.0
 title: Get a warning when your email is in a leak
 category: incident_response
 subcategory: breach_detection
@@ -53,7 +53,7 @@ verified_by:
   - org:eff.org
 sources:
   - url: https://haveibeenpwned.com/FAQs
-    title: Have I Been Pwned FAQ — How breach monitoring works
+    title: 'Have I Been Pwned FAQ: How breach monitoring works'
     type: primary
     accessed: '2026-08-26'
 emotional_register: null
@@ -65,6 +65,10 @@ tags:
 created_at: '2025-01-01'
 created_by: github:@KashishOO7
 changelog:
+  - version: 1.3.0
+    date: '2026-11-27'
+    changes: Rewritten in the comic voice after a gap pass and five readers; one thing at a time.
+    author: github:@KashishOO7
   - version: 1.2.0
     date: '2026-10-21'
     changes: Rewritten so each block opens on the reader's situation, then what to do, then an example.
@@ -82,25 +86,23 @@ lookups:
 ---
 
 ## Why
-If a forum you joined years ago is broken into, the email addresses and passwords taken from it can end up in lists that other people use to try those logins on other sites. For example, say your address and password are on such a list. If you are told, you can change the password before anyone tries it on your email; if you are never told, nothing warns you.
+When a website you joined years ago gets hacked, the email addresses and passwords stolen from it end up on lists. Other people use those lists to try the logins on other sites. If someone tells you your address is on one, you can change that password, and every other account that used it, before anyone tries them. A breach warning is one of the few ways to find out early.
 ## What
-If your email address and password turn up in a leak, someone can try them on your other accounts before you know. So ask to be told when your email address shows up in a data breach, and change that password straight away. For example, if a forum you joined years ago is broken into, an alert lets you change that password before anyone tries it on your email. A breach checking service can tell you about leaks it already knows of and email you about new ones.
+If your email address and password show up in a leak, a hacker can try them on your other accounts before you know. So ask to be told when your email address shows up in a data breach, then change the password on the leaked site and on every account that used it.
 ## How
 ### all
 Do this
-Set up an alert so you hear about it when your email turns up in a leak.
+Go to haveibeenpwned.com and type in your email address. It's free and shows which known leaks included your address. For sensitive breaches, you must first sign in and prove you can open the email address. It can't tell you which password leaked, so change the one you used on that leaked site. If you do not know the password, check the ones you might have used with the password checker, then change them everywhere.
+To hear about future leaks, use the "notify me" option on the same site, then tap the link in the email it sends you. Do it for each email address you use, one at a time.
+The warning goes to the address being watched, so use addresses you can still open.
+If you use a password manager, look there too: some can check the accounts they hold.
 
-Set it up
-Go to haveibeenpwned.com and put in each address you use. Searching is free, needs no account, and tells you which known leaks already include you.
-Searching does not sign you up for anything. To be told about future leaks, use the notify option on the same site, give the address, and click the link in the mail it sends you. Do that for each address, because one signup covers one address.
-The alert goes only to the address being watched, so you need to be able to open that inbox.
-Many password managers run the same check on the accounts they hold, so look there too if you use one.
-
-When one arrives
-Change that password, then give every other account where you used the same one its own new password, because a leaked password can be tried on every account that shares it.
+When a warning arrives
+Change the password you used on the leaked site. Then give every other account where you used the same password a new one of its own, because a leaked password gets tried everywhere.
 
 Test it
-Search an address you have had for a long time and see which leaks it was in. Not appearing does not prove it was never leaked, only that no leak the service knows of includes it.
+Search an address you've had for a long time and see which leaks it was in. If your address isn't found, that only means the site knows of no leak with it.
+
 ## Where
 ### res-guide-passwords-001
 lists managers, some of which check for breaches for you.
