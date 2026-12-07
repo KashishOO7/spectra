@@ -9,6 +9,9 @@ const PROFILE_STORE = 'profile';
 const RESULTS_STORE = 'results';
 const PROFILE_KEY = 'user_default';
 
+type LifeEventAdditions = Record<string, { adversaries?: AdversaryType[]; tracks?: Track[] }>;
+type ProfileWithLifeEventAdditions = UserProfile & { life_event_additions?: LifeEventAdditions };
+
 let dbHandle: Promise<IDBDatabase> | null = null;
 
 function openDB(): Promise<IDBDatabase> {
@@ -55,9 +58,10 @@ async function idbPut<T>(store: string, item: T): Promise<void> {
   const db = await openDB();
   return new Promise((resolve, reject) => {
     const tx = db.transaction(store, 'readwrite');
-    const req = tx.objectStore(store).put(item);
-    req.onsuccess = () => resolve();
-    req.onerror = () => reject(req.error);
+    tx.oncomplete = () => resolve();
+    tx.onerror = () => reject(tx.error);
+    tx.onabort = () => reject(tx.error ?? new Error('write aborted'));
+    tx.objectStore(store).put(item);
   });
 }
 
@@ -80,41 +84,66 @@ export function migrate(stored: UserProfile): { profile: UserProfile; changed: b
   const manual = (stored.adversaries ?? []).filter(a => !derived.has(a));
 
   if (manual.length > 0) stored.adversariesManual = manual;
-  return { profile: stored, changed: true };
+  return { profile: stored, changed: manual.length > 0 };
 }
 
 export async function backfillImplementedVersions(
   versionOf: (itemId: string) => string | undefined
 ): Promise<void> {
-  const profile = await loadProfile();
-  if (!profile) return;
+  await updateProfile(profile => {
+    const done = Object.entries(profile.implemented ?? {}).filter(([, v]) => v).map(([id]) => id);
+    const known = profile.implemented_versions ?? {};
+    const missing = done.filter(id => !known[id]);
+    if (missing.length === 0) return false;
 
-  const done = Object.entries(profile.implemented ?? {}).filter(([, v]) => v).map(([id]) => id);
-  const known = profile.implemented_versions ?? {};
-  const missing = done.filter(id => !known[id]);
-  if (missing.length === 0) return;
+    profile.implemented_versions = { ...known };
+    for (const id of missing) {
+      const v = versionOf(id);
+      if (v) profile.implemented_versions[id] = v;
+    }
+  }, { create: false });
+}
 
-  profile.implemented_versions = { ...known };
-  for (const id of missing) {
-    const v = versionOf(id);
-    if (v) profile.implemented_versions[id] = v;
-  }
-  await saveProfile(profile);
+function prepare(stored: UserProfile): { profile: UserProfile; changed: boolean } {
+  const repaired = stored.harms !== undefined && !Array.isArray(stored.harms);
+  if (repaired) stored.harms = [];
+  const { profile, changed } = migrate(stored);
+  profile.adversaries = computeAdversaries(profile);
+  return { profile, changed: changed || repaired };
 }
 
 export async function loadProfile(): Promise<UserProfile | null> {
   const stored = await idbGet<UserProfile>(PROFILE_STORE, PROFILE_KEY);
   if (!stored) return null;
-
-  const { profile, changed } = migrate(stored);
-  if (changed) await idbPut(PROFILE_STORE, stripComputed(profile));
-
-  profile.adversaries = computeAdversaries(profile);
+  const { profile, changed } = prepare(stored);
+  if (changed) await updateProfile(() => {}, { create: false, touch: false });
   return profile;
 }
 
-async function loadOrCreateProfile(): Promise<UserProfile> {
-  return (await loadProfile()) ?? createDefaultProfile();
+async function updateProfile(
+  change: (profile: UserProfile) => void | false,
+  { create = true, touch = true }: { create?: boolean; touch?: boolean } = {}
+): Promise<void> {
+  const db = await openDB();
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction(PROFILE_STORE, 'readwrite');
+    tx.oncomplete = () => resolve();
+    tx.onerror = () => reject(tx.error);
+    tx.onabort = () => reject(tx.error ?? new Error('write aborted'));
+    const store = tx.objectStore(PROFILE_STORE);
+    const req = store.get(PROFILE_KEY);
+    req.onsuccess = () => {
+      try {
+        const profile = req.result ? prepare(req.result as UserProfile).profile : create ? createDefaultProfile() : null;
+        if (!profile || change(profile) === false) return;
+        if (touch) profile.last_active = new Date().toISOString();
+        store.put(stripComputed(profile));
+      } catch (error) {
+        reject(error);
+        tx.abort();
+      }
+    };
+  });
 }
 
 function stripComputed(profile: UserProfile): Omit<UserProfile, 'adversaries'> {
@@ -128,99 +157,142 @@ export async function saveProfile(profile: UserProfile): Promise<void> {
   await idbPut(PROFILE_STORE, stripComputed(profile));
 }
 
+const STEP_EVENT_TYPES = ['implemented', 'unimplemented', 'skipped', 'unskipped'];
+const STEP_EVENT_WINDOW_MS = 5000;
+
+function stepEventNear(
+  profile: UserProfile, type: string, itemId: string, at: number
+): TimelineEvent | undefined {
+  if (!STEP_EVENT_TYPES.includes(type)) return undefined;
+  let latest: TimelineEvent | undefined;
+  let latestAt = -Infinity;
+  for (const e of profile.timeline ?? []) {
+    if (e.item_id !== itemId || !STEP_EVENT_TYPES.includes(e.type)) continue;
+    const t = new Date(e.timestamp).getTime();
+    if (t >= latestAt) { latest = e; latestAt = t; }
+  }
+  if (!latest || latest.type !== type) return undefined;
+  if (Math.abs(at - latestAt) > STEP_EVENT_WINDOW_MS) return undefined;
+  return latest;
+}
+
+function recordStepEvent(profile: UserProfile, type: string, itemId: string): void {
+  if (!profile.timeline) profile.timeline = [];
+  const at = Date.now();
+  if (stepEventNear(profile, type, itemId, at)) return;
+  profile.timeline.unshift({
+    id: crypto.randomUUID(),
+    timestamp: new Date(at).toISOString(),
+    type,
+    item_id: itemId
+  } as TimelineEvent);
+}
+
 export async function markImplemented(
   itemId: string,
   isImplemented: boolean,
   itemVersion?: string
 ): Promise<void> {
-  const profile = await loadOrCreateProfile();
-  if (!profile.implemented) profile.implemented = {};
-  profile.implemented[itemId] = isImplemented;
+  await updateProfile(profile => {
+    if (!profile.implemented) profile.implemented = {};
+    profile.implemented[itemId] = isImplemented;
 
-  if (!profile.implemented_versions) profile.implemented_versions = {};
-  if (isImplemented) {
-    if (itemVersion) profile.implemented_versions[itemId] = itemVersion;
-  } else {
-    delete profile.implemented_versions[itemId];
-  }
-  if (profile.skipped) delete profile.skipped[itemId];
-  if (profile.snoozed) delete profile.snoozed[itemId];
-  await saveProfile(profile);
+    if (!profile.implemented_versions) profile.implemented_versions = {};
+    if (isImplemented) {
+      if (itemVersion) profile.implemented_versions[itemId] = itemVersion;
+    } else {
+      delete profile.implemented_versions[itemId];
+    }
+    if (profile.skipped) delete profile.skipped[itemId];
+    if (profile.snoozed) delete profile.snoozed[itemId];
+    recordStepEvent(profile, isImplemented ? 'implemented' : 'unimplemented', itemId);
+  });
 }
 
 export async function markSnoozed(itemId: string, isSnoozed: boolean): Promise<void> {
-  const profile = await loadOrCreateProfile();
-  if (!profile.snoozed) profile.snoozed = {};
-  if (isSnoozed) {
-    profile.snoozed[itemId] = new Date().toISOString();
-  } else {
-    delete profile.snoozed[itemId];
-  }
-  await saveProfile(profile);
+  await updateProfile(profile => {
+    if (!profile.snoozed) profile.snoozed = {};
+    if (isSnoozed) {
+      profile.snoozed[itemId] = new Date().toISOString();
+    } else {
+      delete profile.snoozed[itemId];
+    }
+  });
 }
 
 export async function markSkipped(itemId: string, reason: string): Promise<void> {
-  const profile = await loadOrCreateProfile();
-  if (!profile.skipped) profile.skipped = {};
-  if (reason) {
-    profile.skipped[itemId] = reason;
-    if (profile.implemented) profile.implemented[itemId] = false;
-    if (profile.snoozed) delete profile.snoozed[itemId];
-  } else {
-    delete profile.skipped[itemId];
-  }
-  await saveProfile(profile);
+  await updateProfile(profile => {
+    if (!profile.skipped) profile.skipped = {};
+    if (reason) {
+      profile.skipped[itemId] = reason;
+      if (profile.implemented) profile.implemented[itemId] = false;
+      if (profile.snoozed) delete profile.snoozed[itemId];
+    } else {
+      delete profile.skipped[itemId];
+    }
+    recordStepEvent(profile, reason ? 'skipped' : 'unskipped', itemId);
+  });
 }
 
 export async function saveNote(itemId: string, note: string): Promise<void> {
-  const profile = await loadOrCreateProfile();
-  if (!profile.notes) profile.notes = {};
-  profile.notes[itemId] = note;
-  await saveProfile(profile);
+  await updateProfile(profile => {
+    if (!profile.notes) profile.notes = {};
+    profile.notes[itemId] = note;
+  });
 }
 
 export async function addTimelineEvent(event: Omit<TimelineEvent, 'timestamp' | 'id'> & { timestamp?: string, id?: string }): Promise<void> {
-  const profile = await loadOrCreateProfile();
-  if (!profile.timeline) profile.timeline = [];
-  
-  const fullEvent = {
-    ...event,
-    id: event.id || crypto.randomUUID(),
-    timestamp: event.timestamp || new Date().toISOString()
-  } as TimelineEvent;
+  await updateProfile(profile => {
+    if (!profile.timeline) profile.timeline = [];
 
-  profile.timeline.unshift(fullEvent);
-  await saveProfile(profile);
+    const fullEvent = {
+      ...event,
+      id: event.id || crypto.randomUUID(),
+      timestamp: event.timestamp || new Date().toISOString()
+    } as TimelineEvent;
+
+    if (fullEvent.item_id) {
+      const same = stepEventNear(
+        profile, fullEvent.type, fullEvent.item_id, new Date(fullEvent.timestamp).getTime()
+      );
+      if (same) {
+        const { id: _id, ...rest } = fullEvent;
+        Object.assign(same, rest);
+        return;
+      }
+    }
+
+    profile.timeline.unshift(fullEvent);
+  });
 }
 
 export async function saveSEQuizResult(result: SEQuizResult): Promise<void> {
-  const profile = await loadOrCreateProfile();
-  profile.se_quiz = result;
-  await saveProfile(profile);
+  await updateProfile(profile => {
+    profile.se_quiz = result;
+  });
 }
 
 export async function saveStart(start: NonNullable<UserProfile['start']>): Promise<void> {
-  const profile = await loadOrCreateProfile();
-  profile.start = start;
-  await saveProfile(profile);
+  await updateProfile(profile => {
+    profile.start = start;
+  });
 }
 
 export async function saveLastOpen(id: string): Promise<void> {
-  const profile = await loadOrCreateProfile();
-  profile.last_open = { id, at: new Date().toISOString() };
-  await saveProfile(profile);
+  await updateProfile(profile => {
+    profile.last_open = { id, at: new Date().toISOString() };
+  });
 }
 
 type Progress = NonNullable<UserProfile['in_progress']>;
 
 export async function saveProgress<K extends keyof Progress>(kind: K, state: Progress[K] | null): Promise<void> {
-  const profile = state ? await loadOrCreateProfile() : await loadProfile();
-  if (!profile) return;
-  const next: Progress = { ...(profile.in_progress ?? {}) };
-  if (state) next[kind] = state;
-  else delete next[kind];
-  profile.in_progress = next;
-  await saveProfile(profile);
+  await updateProfile(profile => {
+    const next: Progress = { ...(profile.in_progress ?? {}) };
+    if (state) next[kind] = state;
+    else delete next[kind];
+    profile.in_progress = next;
+  }, { create: !!state });
 }
 
 export async function applyLifeEvent(
@@ -230,24 +302,26 @@ export async function applyLifeEvent(
   trackDelta: Track[],
   sensitive = false
 ): Promise<void> {
-  const profile = await loadOrCreateProfile();
+  await updateProfile(profile => {
+    if (!profile.adversariesManual) profile.adversariesManual = [];
+    if (!profile.tracks) profile.tracks = ['general'];
+    const manual = profile.adversariesManual;
+    const tracks = profile.tracks;
 
-  if (!profile.adversariesManual) profile.adversariesManual = [];
-  if (!profile.tracks) profile.tracks = ['general'];
+    const addedAdversaries = adversaryDelta.filter(a => !manual.includes(a));
+    const addedTracks = trackDelta.filter(t => !tracks.includes(t));
+    for (const adv of addedAdversaries) manual.push(adv);
+    for (const track of addedTracks) tracks.push(track);
 
-  for (const adv of adversaryDelta) {
-    if (!profile.adversariesManual.includes(adv)) profile.adversariesManual.push(adv);
-  }
-  for (const track of trackDelta) {
-    if (!profile.tracks.includes(track)) profile.tracks.push(track);
-  }
+    if (!profile.life_events_applied) profile.life_events_applied = [];
+    if (!profile.life_events_applied.includes(eventId)) {
+      profile.life_events_applied.push(eventId);
+      const stored = profile as ProfileWithLifeEventAdditions;
+      const additions = (stored.life_event_additions ??= {});
+      additions[eventId] = { adversaries: addedAdversaries, tracks: addedTracks };
+    }
 
-  if (!profile.life_events_applied) profile.life_events_applied = [];
-  if (!profile.life_events_applied.includes(eventId)) {
-    profile.life_events_applied.push(eventId);
-  }
-
-  await saveProfile(profile);
+  });
 
   await addTimelineEvent({
     type: 'life_event',
@@ -262,24 +336,29 @@ export async function revertLifeEvent(
   trackDelta: Track[],
   stillNeeded: { adversaries: AdversaryType[]; tracks: Track[] }
 ): Promise<void> {
-  const profile = await loadOrCreateProfile();
+  await updateProfile(profile => {
+    const stored = profile as ProfileWithLifeEventAdditions;
+    const added = stored.life_event_additions?.[eventId];
+    const withdrawAdversaries = added?.adversaries ?? adversaryDelta;
+    const withdrawTracks = added?.tracks ?? trackDelta;
 
-  profile.adversariesManual = (profile.adversariesManual ?? []).filter(
-    a => !adversaryDelta.includes(a) || stillNeeded.adversaries.includes(a)
-  );
-  profile.tracks = (profile.tracks ?? ['general']).filter(
-    t => t === 'general' || !trackDelta.includes(t) || stillNeeded.tracks.includes(t)
-  );
-  profile.life_events_applied = (profile.life_events_applied ?? []).filter(id => id !== eventId);
+    profile.adversariesManual = (profile.adversariesManual ?? []).filter(
+      a => !withdrawAdversaries.includes(a) || stillNeeded.adversaries.includes(a)
+    );
+    profile.tracks = (profile.tracks ?? ['general']).filter(
+      t => t === 'general' || !withdrawTracks.includes(t) || stillNeeded.tracks.includes(t)
+    );
+    profile.life_events_applied = (profile.life_events_applied ?? []).filter(id => id !== eventId);
+    if (stored.life_event_additions) delete stored.life_event_additions[eventId];
 
-  await saveProfile(profile);
+  });
 }
 
 export async function deleteTimelineEvent(eventId: string): Promise<void> {
-  const profile = await loadOrCreateProfile();
-  if (!profile.timeline) return;
-  profile.timeline = profile.timeline.filter(e => e.id !== eventId);
-  await saveProfile(profile);
+  await updateProfile(profile => {
+    if (!profile.timeline) return false;
+    profile.timeline = profile.timeline.filter(e => e.id !== eventId);
+  });
 }
 
 export function createDefaultProfile(): UserProfile {
@@ -347,7 +426,7 @@ export async function clearAllData(): Promise<void> {
 }
 
 export async function exportProfile(): Promise<string> {
-  return serializeProfile(await loadProfile());
+  return serializeProfile((await loadProfile()) ?? createDefaultProfile());
 }
 
 export function serializeProfile(profile: UserProfile | null): string {
