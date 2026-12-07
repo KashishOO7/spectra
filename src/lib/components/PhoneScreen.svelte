@@ -7,7 +7,7 @@
   const ADDRESS = /([a-z0-9-]+(?:\.[a-z0-9-]+)*\.[a-z]{2,})/i;
   $: parts = m.body.split(ADDRESS).map((t, i) => ({ t, address: i % 2 === 1 }));
   $: initial = m.sender.trim().charAt(0).toUpperCase();
-  const TIME = '9:41';
+  const TIME = '10:08';
 </script>
 
 <div class="bezel" data-message={m.id}>
