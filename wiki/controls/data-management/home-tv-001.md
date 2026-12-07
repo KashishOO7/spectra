@@ -52,6 +52,10 @@ sources:
     title: "How to Turn Off Smart TV Snooping Features - Consumer Reports"
     type: supporting
     accessed: '2026-10-19'
+  - url: https://www.consumerreports.org/electronics-computers/streaming-media/netflix-will-stop-working-on-some-older-samsung-vizio-smart-tvs-roku-streaming-devices-a3512344253/
+    title: "Netflix Will Stop Working on Older Smart TVs | Consumer Reports"
+    type: supporting
+    accessed: '2026-12-04'
 emotional_register: null
 tags:
   - free
@@ -74,7 +78,7 @@ changelog:
 Many smart TVs use automatic content recognition, which identifies what is on the screen, whether it comes from cable, an aerial, a streaming app or a disc, and keeps a record of what you watch. Say you watch a film from a streaming app on your smart TV: the TV identifies it and adds it to the record. The TV's maker or its partners can use that record to recommend shows and to target ads at you and your family, and it is not always easy to see or delete later.
 
 ## What
-A smart TV can identify everything on its screen and keep a record of what you watch. So turn off automatic content recognition in your TV's settings. You cannot stop a smart TV collecting every kind of data while it is online, but this is the feature that tries to identify everything you watch.
+A smart TV can identify everything on its screen and keep a record of what you watch. So turn off automatic content recognition in your TV's settings. You cannot stop a smart TV collecting every kind of data while it is online, but this is the main feature that tries to identify what you watch.
 
 ## How
 ### all
@@ -82,7 +86,7 @@ Do this
 Open your TV's settings and look under privacy, or in the list of terms and agreements you accepted when you set up the TV.
 
 Its name on your TV
-Each make of TV names automatic content recognition differently, for example Viewing Information, Viewing Data or Use info from TV inputs. Turn it off, or withdraw your agreement to it in the list of terms.
+Many makes use different names for automatic content recognition, for example Viewing Information, Viewing Data or Use Info from TV Inputs. Turn it off, or withdraw your agreement to it in the list of terms. You may get less useful recommendations, because the TV uses that record to suggest shows.
 
 While you are there
 - Turn off personalised or interest-based ads, and reset the advertising ID. You still see ads, but they are less tied to what you watch.
@@ -90,7 +94,7 @@ While you are there
 - Remove the apps you do not use, where the TV lets you, because apps on it can collect data even if you never sign in to them.
 
 If you watch through a box or stick
-If you watch everything through a streaming box, stick or games console plugged into the TV, you can remove your Wi-Fi network in the TV's network settings and leave its network cable unplugged. It then sends nothing while it stays offline, but it also stops getting software updates, and its own apps stop working. The device you plug in has its own privacy settings to check.
+If you watch everything through a streaming box, stick or games console plugged into the TV, you can remove your Wi-Fi network in the TV's network settings and leave its network cable unplugged. Then the TV cannot send anything over your network. The downside is that it stops getting software updates, and its own apps stop working. The device you plug in has its own privacy settings to check.
 
 After an update or a reset
-A software update or a factory reset can turn automatic content recognition back on, so check the setting again after either.
+Check the setting again after a software update or a factory reset, in case automatic content recognition is back on.
