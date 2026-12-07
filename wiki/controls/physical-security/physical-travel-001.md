@@ -58,11 +58,11 @@ verified_by:
   - org:eff.org
 sources:
   - url: https://www.eff.org/wp/digital-privacy-us-border-2017
-    title: Digital Privacy at the US Border — EFF
+    title: 'Digital Privacy at the US Border: EFF'
     type: primary
     accessed: '2026-03-04'
   - url: https://www.cbsa-asfc.gc.ca/travel-voyage/edd-ean-eng.html
-    title: Examining personal digital devices at the Canadian border — CBSA
+    title: 'Examining personal digital devices at the Canadian border: CBSA'
     type: supporting
     accessed: '2026-09-25'
   - url: https://ssd.eff.org/module/how-enable-two-factor-authentication
@@ -87,32 +87,28 @@ changelog:
 ---
 
 ## Why
-In some countries, border officers have the power to search your phone or laptop, and some can require your password. Refusing can mean the device is kept. Say an officer asks you to unlock your phone at the airport: once it is unlocked, they can read whatever is on it, however strong its encryption is. Encryption stops protecting what is on a device once you have unlocked it, so what protects you at a border is what you leave off the device before you travel.
-
+In some countries, border officers can search your phone or laptop, and some can require your password. Refusing can mean the device is kept. Once you unlock it, they can read whatever is on it, even if it's encrypted.
 ## What
-In some countries, officers at a border can look through a phone without a warrant or any reason, and once you unlock it they can read everything on it. So before you cross a border, remove from your phone and laptop anything you would not want an officer to read, and turn them fully off.
+So carry less: before you cross a border, remove from your phone and laptop any app you wouldn't want an officer to read, clear its data, and sign out of that account.
 ## How
 ### all
 Do this
-Before you travel, at home: back up your devices, remove what you do not need on the trip, and sign out of the apps you would not want read. Then turn the devices fully off before the border.
+Before you travel, at home: back up your devices and remove what you don't need on the trip. Then turn them fully off before the border.
 
 Before you go
-Back up at home first. Then remove from the device anything you will not need on the trip, since the backup is what makes removing it safe.
-A deleted file can sometimes still be recovered from the device with the right tools, so for anything that must not be found, leave that device at home and travel with one that never held it.
-Sign out of the apps and websites you would not want read, including your password manager, so they cannot be opened from the device.
-Before you sign out, check that you can sign back in during the trip without anything you are leaving at home: your password manager's password from memory, and a second step that works abroad, such as an authenticator app, because text-message codes may not arrive if your phone has no service there.
+- A deleted file can sometimes be recovered. If you have a spare phone, carry that one for anything that must not be found.
+- If you use a password manager or an authenticator app, check first that you can sign in to them abroad. Text codes may not arrive there.
+- Then remove the apps you wouldn't want read, or clear their data, and sign out of the accounts.
 
 At the crossing
-Turn your phone and laptop fully off shortly before you reach the border. On a laptop, shut it down, because closing the lid only puts it to sleep.
-When a phone is switched back on, it asks for your code before it will accept your face or fingerprint, so it cannot be opened by holding it up to your face or pressing your finger on it.
+Turn your phone and laptop fully off shortly before the border: Power off on a phone, Shut down on a laptop. Closing a laptop's lid leaves it on, asleep. When a phone is switched back on, it asks for your code before your face or finger will work.
 
-Worth knowing
-Decide before you travel what you will do if an officer asks you to unlock a device. In some countries, refusing can mean the device is kept, or you are held for longer or refused entry.
-If an officer made you unlock a device or give a password, change the passwords of the accounts on it once you are through.
+If an officer asks you to unlock it
+Decide before you travel whether you would unlock a device or give a password. If you're not a citizen there, refusing can mean being refused entry. If you are a citizen of the country you are entering, they may keep your device or hold you for hours. If you had to unlock a device or give a password, change those passwords afterwards from a device you trust.
 ## Where you are
 ### border_device_inspection
 Do this before you leave
-Back up at home, then take the sensitive apps and accounts off the devices travelling with you. Put them back once you have arrived.
+Back up at home, then remove the apps and sign out of the accounts on the devices travelling with you. Put the apps back and sign in again once you have arrived.
 In some countries, officers can ask for access to a device without a warrant, and refusing can carry a penalty.
 
 Why remove it rather than rely on the lock
