@@ -9,10 +9,10 @@ A map of who might try to reach parts of your life, the steps that stand in the 
 Your map
 
 ## orientation
-Left to right: who might try, the steps that help, and what those steps protect. Click or tap anything to see what to do.
+Left to right: who might try, the steps that help, and what those steps protect. Click or tap anything to see what to do. One step can protect more than one thing, so it is counted under each.
 
 ## orientation-list
-Who might try, each with the steps that help against them, and then what those steps protect. Click or tap a step to see what to do.
+Who might try, each with the steps that help against them, and then what those steps protect. Click or tap a step to see what to do. One step can protect more than one thing, so it is counted under each.
 
 ## showing-tapped
 Showing what you chose
@@ -45,7 +45,7 @@ Reset view
 - [Go to your playbook →](/audit)
 
 ## because-tapped
-Here because you chose: {harms}.
+This is here because you chose: {harms}.
 
 ## steps-done
 steps done
@@ -105,7 +105,7 @@ in your setup
 not in your setup
 
 ## node-protect
-{name}: {covered} of {total} of its steps done
+{name}: you have done {covered} of its {total} steps
 
 ## node-step
 {name}, {state}
